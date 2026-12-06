@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsh — Business Tools</title>
+<meta name="description" content="Harsh builds simple tools that replace the Excel sheets and WhatsApp threads behind a business: orders, quotations, payment follow-ups and client reports.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, confident, a working engineer talking to a busy owner.
+   IDEA: a company's year-end report page — figures first, one solid vermilion mass carrying the result.
+   PICTURE: the hero is a working tool: a messy WhatsApp order becomes a clean order sheet on a vermilion field.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; night = vermilion on #120d0b. Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: title band, then a full-width demo strip bleeding right; three more demos stacked; offer, process, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5552,#b3a8a2);--line:light-dark(#e6e1de,#33281f);--soft:light-dark(#f6f3f1,#1d1512);--v:#ff4a1c;--vink:#fff;--paper:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}p{margin:0 0 12px;max-width:66ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:17px}.note{font-size:13px;color:var(--mute)}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 18px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-weight:600}
+button.go{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+input,select,textarea{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 10px;width:100%}
+table{border-collapse:collapse;width:100%}th,td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:500}.r{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:18px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font:800 24px "Sofia Sans Condensed",sans-serif}nav div{display:flex;flex-wrap:wrap;gap:4px 20px}nav div a{text-decoration:none;color:var(--mute);padding:8px 0}nav div a:hover{color:var(--ink)}
+</style>
+<nav><b>Harsh</b><div><a href="#demos">Live demos</a><a href="#offer">What I build</a><a href="#process">How it works</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero h1{font-size:clamp(40px,6vw,72px);max-width:20ch}
+.hero .lede{margin-top:18px;max-width:52ch}
+.strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:clamp(24px,3vw,40px)}
+.chat{padding:clamp(18px,2.4vw,32px) clamp(16px,2vw,28px) clamp(18px,2.4vw,32px) max(5vw,16px);background:var(--soft)}
+.chat .who{display:flex;align-items:center;gap:12px;margin-bottom:14px}.chat .av{width:44px;height:44px;border-radius:50%;background:var(--v);color:#fff;display:grid;place-items:center;font:800 20px "Sofia Sans Condensed",sans-serif;flex:none}
+.chat .who b{display:block}.chat .who span{font-size:13px;color:var(--mute)}.typing{color:var(--v)!important;font-weight:600}
+.chat label{display:block;font-weight:600;margin-bottom:8px}
+.chat textarea{min-height:250px;border-radius:4px 14px 14px 14px;line-height:1.6;resize:vertical;border:0;box-shadow:0 1px 0 var(--line),0 10px 30px -20px #0005}
+@keyframes rowin{from{opacity:0;transform:translateX(16px);background:#ffe2d8}}#ot tr.new td{animation:rowin .45s ease-out}
+.replay{min-height:36px;padding:0 12px;font-size:14px;border-width:1px;margin-left:auto}
+.sheet{background:var(--v);color:var(--vink);padding:clamp(18px,2.4vw,32px) max(5vw,16px) clamp(18px,2.4vw,32px) clamp(16px,2vw,28px)}
+.sheet .card{background:var(--paper);color:var(--ink);border-radius:6px;padding:16px;box-shadow:0 18px 40px -18px #5a1300}
+.sheet h3{color:#fff;margin-bottom:12px}.flag td{background:light-dark(#fff1ec,#3a1a10)}.flag small{color:var(--v);font-weight:600;display:block}
+.tot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:12px}.tot strong{font:800 clamp(40px,5.2vw,64px)/1 "Sofia Sans Condensed",sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+@media(max-width:860px){.strip{grid-template-columns:minmax(0,1fr)}.chat,.sheet{padding-inline:max(5vw,16px)}}
+</style>
+<header class="hero" id="demos">
+  <div class="band wrap" style="padding-bottom:0">
+    <h1>A WhatsApp order goes in. A priced bill comes out.</h1>
+    <p class="lede">I build small, fixed-price tools around the way your business already works: orders, quotations, payment follow-ups and client reports. Watch this one, then type your own order.</p>
+  </div>
+  <div class="strip">
+    <div class="chat">
+      <div class="who"><span class="av" aria-hidden="true">G</span><div><b>Gupta General Stores</b><span id="wstat">online</span></div><button class="replay" id="replay">Replay</button></div>
+      <label for="wa" class="sr" style="position:absolute;left:-9999px">Order message from a customer</label>
+      <textarea id="wa" spellcheck="false">Bhaiya kal ke liye bhej dena
+10 box parle g
+5 ctn maggi
+tata salt 20 pkt
+2 surf excel 1kg
+fortune oil 15 ltr
+aur 3 dozen colgate
+1 kg kaju bhi</textarea>
+      <p class="note" style="margin-top:8px">Sample customer, message and price list. Type your own order: the sheet updates as you type.</p>
+    </div>
+    <div class="sheet">
+      <h3>Order sheet, ready for billing</h3>
+      <div class="card">
+        <div class="scroll"><table class="stack" id="ot"><thead><tr><th>Item</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead><tbody></tbody></table></div>
+        <div class="tot"><span id="osum" class="note"></span><strong id="otot"></strong></div>
+        <div class="tot"><button class="go" id="ocopy">Copy rows for Excel or Tally</button><span id="omsg" class="note" aria-live="polite"></span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.demo{border-top:1px solid var(--line)}
+.demo .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;margin-bottom:28px;align-items:end}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px}
+@media(max-width:860px){.demo .head,.two{grid-template-columns:minmax(0,1fr)}}
+.buckets{display:grid;gap:10px;margin-bottom:22px}.bk{display:grid;grid-template-columns:8.5em minmax(0,1fr) 7.5em;gap:12px;align-items:center}
+.bk i{display:block;height:28px;background:var(--v);border-radius:2px;transition:width .5s}.bk i.ok{background:var(--line)}
+#rt tbody tr{cursor:pointer}#rt tbody tr.sel td{background:var(--soft);font-weight:600}
+.panel{background:var(--soft);border-radius:8px;padding:20px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.seg button[aria-pressed=true]{background:var(--v);border-color:var(--v);color:#fff}
+.msg{background:var(--paper);border-radius:4px 14px 14px 14px;padding:14px;white-space:pre-wrap;min-height:120px;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--v);color:#fff;text-decoration:none;font-weight:600}
+</style>
+<section class="demo band"><div class="wrap">
+  <div class="head"><h2>Who owes you money, and the message that gets it paid</h2>
+  <p class="lede" style="margin:0">Every unpaid invoice sorted by how late it is, with a polite, firm or final WhatsApp reminder one tap away. Click any party to write their reminder.</p></div>
+  <div class="two">
+    <div>
+      <div class="buckets" id="bk"></div>
+      <div class="scroll"><table class="stack" id="rt"><thead><tr><th>Party</th><th>Invoice</th><th class="r">Amount</th><th class="r">Days late</th></tr></thead><tbody></tbody></table></div>
+      <p class="note" style="margin-top:8px">Sample parties and amounts. 30-day credit terms assumed.</p>
+    </div>
+    <div class="panel">
+      <h3 id="rname">Reminder</h3>
+      <div class="seg" role="group" aria-label="Tone"><button data-t="soft" aria-pressed="true">Polite</button><button data-t="firm" aria-pressed="false">Firm</button><button data-t="final" aria-pressed="false">Final notice</button></div>
+      <div class="msg" id="rmsg"></div>
+      <div class="row"><a class="btn" id="rwa" href="https://wa.me/">Open in WhatsApp</a><button id="rcopy">Copy text</button><span class="note" id="rnote" aria-live="polite"></span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.qform{display:grid;gap:14px}.qform label{font-weight:600;font-size:15px;display:grid;gap:6px}
+.qi{display:grid;grid-template-columns:minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.qi span small{display:block;color:var(--mute)}
+.paper{background:var(--paper);border:1px solid var(--line);box-shadow:0 24px 50px -30px #0006;padding:clamp(18px,3vw,36px);border-top:8px solid var(--v)}
+.paper .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:18px}
+.paper .gt td{font:800 22px "Sofia Sans Condensed",sans-serif;border-bottom:0}.words{font-size:14px;color:var(--mute);margin-top:6px}
+</style>
+<section class="demo band"><div class="wrap">
+  <div class="head"><h2>A correct quotation in one minute, not one afternoon</h2>
+  <p class="lede" style="margin:0">Your items and rates are already inside. Choose quantities, set the discount, and GST splits itself into CGST and SGST or IGST. The quote is ready to send.</p></div>
+  <div class="two" style="grid-template-columns:minmax(0,5fr) minmax(0,7fr)">
+    <div class="qform">
+      <label>Customer<input id="qc" value="Sen Builders, Salt Lake"></label>
+      <label>Delivery to<select id="qs"><option value="in">Within West Bengal (CGST + SGST)</option><option value="out">Another state (IGST)</option></select></label>
+      <label>Discount %<input id="qd" type="number" min="0" max="50" step="0.5" value="5"></label>
+      <div id="qi"></div>
+      <p class="note">Sample electrical supplies and rates, 18% GST used for illustration.</p>
+    </div>
+    <div>
+      <div class="paper" id="qp"></div>
+      <div class="row" style="margin-top:12px"><button class="go" id="qcopy">Copy quote as text</button><span class="note" id="qnote" aria-live="polite"></span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rgrid{display:grid;grid-template-columns:8em repeat(2,minmax(0,1fr));gap:8px 12px;align-items:center}.rgrid b{font-size:13px;color:var(--mute);font-weight:500}
+.report{border-left:8px solid var(--v);padding:4px 0 4px clamp(16px,2.5vw,28px)}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}.kpis div{border-top:1px solid var(--line);padding-top:8px}
+.kpis strong{display:block;font:800 clamp(26px,3vw,34px) "Sofia Sans Condensed",sans-serif}.kpis span{font-size:13px;color:var(--mute)}
+.cmp{display:grid;gap:10px;margin:4px 0 18px}.cmp div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 12px;align-items:center;font-size:14px}
+.cmp i{display:block;height:12px;border-radius:2px;background:var(--line);transition:width .5s}.cmp i.t{background:var(--v)}.cmp em{grid-column:2;font-style:normal;font-size:12px;color:var(--mute);margin-top:-2px}
+</style>
+<section class="demo band"><div class="wrap">
+  <div class="head"><h2>For agencies: client reports that write themselves</h2>
+  <p class="lede" style="margin:0">Enter two months of numbers and get the summary your client actually reads: what changed, why it matters, and what happens next. I deliver work like this under your brand.</p></div>
+  <div class="two" style="grid-template-columns:minmax(0,5fr) minmax(0,7fr)">
+    <div>
+      <div class="rgrid" style="margin-bottom:12px"><b>Client</b><input id="rc" value="Northside Dental" style="grid-column:span 2"><b>Currency</b><select id="rcur" style="grid-column:span 2"><option>£</option><option>$</option><option>₹</option></select></div>
+      <div class="rgrid" id="rg"><b></b><b>Last month</b><b>This month</b></div>
+      <p class="note" style="margin-top:8px">Sample campaign figures.</p>
+    </div>
+    <div class="report" id="rep"></div>
+  </div>
+</div></section>
+
+<style>
+#offer{background:var(--ink);color:var(--bg)}#offer .lede,#offer .note{color:light-dark(#c9c1bc,#5c5552)}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:32px}
+.offers ul{padding-left:18px;margin:12px 0 18px}.offers li{margin-bottom:6px}.price{font:800 30px "Sofia Sans Condensed",sans-serif;color:var(--v)}
+@media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="offer"><div class="wrap">
+  <h2>What I build</h2>
+  <div class="offers">
+    <div><h3>For traders, distributors and contractors</h3>
+      <ul><li>Order sheets from WhatsApp messages</li><li>Quotation and BOQ makers with your rates and GST</li><li>Payment follow-up boards with reminder messages</li><li>Dispatch, stock and commission trackers on Google Sheets</li></ul>
+      <div class="price">From ₹15,000, fixed price</div><p class="note">50% to start, 50% when it works on your real data. Yours to keep, no monthly fee.</p></div>
+    <div><h3>For marketing and consulting agencies</h3>
+      <ul><li>Monthly client reports and performance summaries</li><li>Competitor and market research briefs</li><li>Landing page prototypes</li><li>Onboarding documents and internal process guides</li></ul>
+      <div class="price">From $150 per deliverable</div><p class="note">Delivered under your brand, ready for your client. Happy to sign your NDA.</p></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:12px}.steps li::before{content:counter(s);font:800 40px "Sofia Sans Condensed",sans-serif;color:var(--v);display:block}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="process"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>A 15-minute call</h3><p>You show me the sheet or chat that eats your time. I tell you honestly whether a tool will help.</p></li>
+    <li><h3>A first version in 3 days</h3><p>Built on a sample of your own data, so you judge it on your real work.</p></li>
+    <li><h3>Handover and training</h3><p>Your team gets a short walkthrough and a one-page guide.</p></li>
+    <li><h3>30 days of fixes</h3><p>Anything that breaks or needs a tweak in the first month is fixed free.</p></li>
+  </ol>
+</div></section>
+
+<style>
+#about{border-top:1px solid var(--line)}#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px}
+#contact{background:var(--v);color:#fff}#contact h2{font-size:clamp(36px,5vw,60px);max-width:16ch}#contact a{font-weight:600}
+.cgrid{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px;font-size:19px}
+@media(max-width:760px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <h2>Who you're working with</h2>
+  <div><p>I'm Harsh, an engineer in Kolkata finishing my B.Tech in Computer Science with a focus on AI and machine learning. I build with modern AI tools, which is why the work is fast, and I test every tool on real data before it reaches you.</p>
+  <p>I take a small number of projects at a time so each one gets my full attention.</p></div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap">
+  <h2>Show me the sheet that wastes your week.</h2>
+  <div class="cgrid" id="cg"></div>
+</div></section>
+
+<style>
+.dock{display:none}
+@media(max-width:700px){.dock{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:5;gap:8px;padding:8px;background:var(--ink);border-radius:12px;box-shadow:0 12px 30px -10px #0008}
+.dock a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:8px;text-decoration:none;font-weight:600;color:var(--bg)}.dock a.p{background:var(--v);color:#fff}body{padding-bottom:80px}}
+</style>
+<div class="dock" id="dock"><a href="#demos">Try the demos</a><a class="p" id="dmail" href="#contact">Email me</a></div>
+<footer class="band note" style="padding-block:20px">© <span id="yr"></span> Harsh. The demos on this page use sample data.</footer>
+
+<script>
+{
+// Fill these in before putting the site live.
+const CONFIG={email:'ha9329187@gmail.com',whatsapp:''}; // whatsapp: country code + number, digits only, e.g. 9198XXXXXXXX
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const today=new Date();
+const fmtD=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+function copy(text,el){const ok=()=>{el.textContent='Copied';setTimeout(()=>el.textContent='',2000)};
+  if(navigator.clipboard)navigator.clipboard.writeText(text).then(ok,()=>fallback());else fallback();
+  function fallback(){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){el.textContent='Select and copy manually'}t.remove()}}
+
+// 1. WhatsApp order to order sheet
+const CAT=[{n:'Parle-G 800g',a:['parle g','parleg','parle-g','parle'],u:'box',r:1150},{n:'Maggi 70g, carton of 96',a:['maggi','magi'],u:'ctn',r:1180},
+ {n:'Tata Salt 1kg',a:['tata salt','salt'],u:'pkt',r:28},{n:'Surf Excel 1kg',a:['surf excel','surf'],u:'pkt',r:135},{n:'Fortune Soyabean Oil',a:['fortune oil','fortune','oil'],u:'ltr',r:142},
+ {n:'Aashirvaad Atta 10kg',a:['aashirvaad','ashirvad','atta'],u:'bag',r:455},{n:'Colgate 100g',a:['colgate'],u:'dozen',r:600},{n:'Dettol Soap 75g',a:['dettol'],u:'dozen',r:480}];
+const UNIT=/^(box|boxes|ctn|carton|cartons|pkt|packet|packets|pcs|pc|piece|pieces|kg|ltr|litre|liter|dozen|dz|bag|bags)$/;
+function match(l){let best=null,sc=0;for(const it of CAT)for(const a of it.a)if(l.includes(a)&&a.length>sc){best=it;sc=a.length}return best}
+function parseOrder(txt){const rows=[];
+  txt.split(/\n|,|;/).forEach(raw=>{const l=raw.toLowerCase().trim();if(!l)return;const t=l.split(/\s+/);let q=null,u=null;
+    for(let i=0;i<t.length;i++){if(/^\d+(\.\d+)?$/.test(t[i])){if(t[i+1]&&UNIT.test(t[i+1])){q=+t[i];u=t[i+1];break}if(q===null)q=+t[i]}}
+    const it=match(l);if(q===null&&!it)return;
+    rows.push({raw:raw.trim(),it,q:q??1,u:it?it.u:(u||''),flag:!it?'Not in your price list. Check with the customer.':(q===null?'No quantity given. 1 assumed.':'')})});
+  return rows}
+let prevKeys=[],shown=0,tw;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function countTo(v){cancelAnimationFrame(tw);const from=shown,t0=performance.now(),d=RM?0:450;
+  const step=t=>{const k=d?Math.min(1,(t-t0)/d):1;shown=from+(v-from)*(1-(1-k)**3);$('#otot').textContent=inr(shown);if(k<1)tw=requestAnimationFrame(step)};tw=requestAnimationFrame(step)}
+function renderOrder(src){const rows=parseOrder(src??$('#wa').value);let tot=0,n=0;const keys=rows.map(r=>(r.it?r.it.n:r.raw)+'|'+r.q);
+  $('#ot tbody').innerHTML=rows.map((r,k)=>{const nw=prevKeys.includes(keys[k])?'':' new';if(!r.it)return `<tr class="flag${nw}"><td>${esc(r.raw)}<small>${r.flag}</small></td><td class="r">${r.q}</td><td class="r">–</td><td class="r">–</td></tr>`;
+    const amt=r.q*r.it.r;tot+=amt;n++;return `<tr class="${r.flag?'flag':''}${nw}"><td>${esc(r.it.n)}${r.flag?`<small>${r.flag}</small>`:''}</td><td class="r">${r.q} ${r.u}</td><td class="r">${inr(r.it.r)}</td><td class="r">${inr(amt)}</td></tr>`}).join('')
+    ||'<tr><td colspan="4">Type an order on the left, for example "10 box parle g".</td></tr>';
+  prevKeys=keys;
+  const fl=rows.filter(r=>r.flag).length;$('#osum').textContent=`${n} item${n==1?'':'s'} matched`+(fl?`, ${fl} to check`:'');countTo(tot);
+  window._rows=rows}
+$('#wa').addEventListener('input',()=>{stopType();renderOrder()});
+const FULL=$('#wa').value;let typer=null;
+function stopType(){if(typer){clearInterval(typer);typer=null;$('#wstat').textContent='online';$('#wstat').classList.remove('typing')}}
+function play(){stopType();if(RM){$('#wa').value=FULL;renderOrder();return}
+  $('#wa').value='';prevKeys=[];renderOrder();let i=0;$('#wstat').textContent='typing…';$('#wstat').classList.add('typing');
+  typer=setInterval(()=>{i+=2;$('#wa').value=FULL.slice(0,i);{const v=$('#wa').value,c=v.lastIndexOf('\n');if(c>=0&&(FULL[i-1]=='\n'||FULL[i-2]=='\n'))renderOrder(v.slice(0,c))}if(i>=FULL.length){stopType();renderOrder()}},32)}
+$('#wa').addEventListener('focus',()=>{if(typer){stopType();$('#wa').value=FULL;renderOrder()}});
+$('#replay').addEventListener('click',play);
+renderOrder();setTimeout(play,500);
+$('#ocopy').addEventListener('click',()=>copy(['Item\tQty\tUnit\tRate\tAmount',...window._rows.filter(r=>r.it).map(r=>[r.it.n,r.q,r.u,r.it.r,r.q*r.it.r].join('\t'))].join('\n'),$('#omsg')));
+
+// 2. Payment follow-ups
+const P=[['Shree Ganesh Traders','INV-2291',12,48500],['Maa Tara Hardware','INV-2264',38,126000],['Kundu Electricals','INV-2240',67,82300],['Bose and Sons','INV-2198',124,215000],
+ ['New Bharat Stores','INV-2287',21,36750],['Saha Distributors','INV-2215',85,94200],['Roy Enterprises','INV-2302',5,58900],['Ghosh Paints','INV-2251',52,41300]]
+ .map(([p,no,age,amt])=>{const d=new Date(today);d.setDate(d.getDate()-age);return{p,no,amt,date:d,late:age-30}}).sort((a,b)=>b.late-a.late);
+const B=[['Not due yet',x=>x<=0],['1 to 30 days late',x=>x>0&&x<=30],['31 to 60 days late',x=>x>30&&x<=60],['Over 60 days late',x=>x>60]].map(([l,f])=>({l,s:P.filter(i=>f(i.late)).reduce((a,i)=>a+i.amt,0)}));
+const mx=Math.max(...B.map(b=>b.s));
+$('#bk').innerHTML=B.map((b,i)=>`<div class="bk"><span>${b.l}</span><i class="${i?'':'ok'}" style="width:${Math.max(2,b.s/mx*100)}%"></i><span class="r">${inr(b.s)}</span></div>`).join('');
+let sel=0,tone='soft';
+const MSG={soft:i=>`Namaskar ${i.p} ji,\n\nA gentle reminder that invoice ${i.no} for ${inr(i.amt)}, dated ${fmtD(i.date)}, ${i.late>0?`is ${i.late} days past its due date`:'falls due soon'}. Kindly arrange the payment at your convenience. Bank and UPI details are on the invoice.\n\nThank you for your continued business.`,
+ firm:i=>`Dear ${i.p},\n\nInvoice ${i.no} for ${inr(i.amt)}, dated ${fmtD(i.date)}, is now ${Math.max(i.late,0)} days overdue. Please confirm the date of payment by tomorrow so we can keep your account running smoothly.`,
+ final:i=>`Dear ${i.p},\n\nDespite our earlier reminders, invoice ${i.no} for ${inr(i.amt)} remains unpaid ${Math.max(i.late,0)} days past its due date. Please clear the amount within 7 days. After that, further supplies on credit will be paused until the account is settled.`};
+function renderR(){$('#rt tbody').innerHTML=P.map((i,k)=>`<tr data-k="${k}" tabindex="0" class="${k==sel?'sel':''}"><td>${esc(i.p)}</td><td>${i.no}</td><td class="r">${inr(i.amt)}</td><td class="r">${i.late>0?i.late:'Not due'}</td></tr>`).join('');
+  const i=P[sel],m=MSG[tone](i);$('#rname').textContent=`Reminder for ${i.p}`;$('#rmsg').textContent=m;$('#rwa').href='https://wa.me/?text='+encodeURIComponent(m);
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==tone))}
+$('#rt tbody').addEventListener('click',e=>{const tr=e.target.closest('tr');if(tr){sel=+tr.dataset.k;renderR()}});
+$('#rt tbody').addEventListener('keydown',e=>{if(e.key=='Enter'){const tr=e.target.closest('tr');if(tr){sel=+tr.dataset.k;renderR()}}});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{tone=b.dataset.t;renderR()}));
+$('#rcopy').addEventListener('click',()=>copy(MSG[tone](P[sel]),$('#rnote')));renderR();
+
+// 3. Quotation
+const QI=[['MCB 32A double pole','piece',520,4],['LED panel light 18W','piece',340,12],['Copper wire 2.5 sq mm, 90 m coil','coil',2650,3],['Modular switchboard, 8 module','piece',410,6],['Installation labour','point',250,20]];
+$('#qi').innerHTML=QI.map((q,k)=>`<div class="qi"><span>${q[0]}<small>${inr(q[2])} per ${q[1]}</small></span><input type="number" min="0" value="${q[3]}" data-k="${k}" aria-label="Quantity of ${q[0]}"></div>`).join('');
+function words(n){const a=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'],
+  t=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];const two=x=>x<20?a[x]:t[Math.floor(x/10)]+(x%10?' '+a[x%10]:'');
+  const three=x=>(x>=100?a[Math.floor(x/100)]+' Hundred'+(x%100?' ':''):'')+(x%100?two(x%100):'');
+  if(n===0)return'Zero';let s='';const cr=Math.floor(n/1e7),l=Math.floor(n/1e5)%100,th=Math.floor(n/1e3)%100,r=n%1000;
+  if(cr)s+=three(cr)+' Crore ';if(l)s+=two(l)+' Lakh ';if(th)s+=two(th)+' Thousand ';if(r)s+=three(r);return s.trim()}
+function quote(){const qty=[...document.querySelectorAll('#qi input')].map(i=>Math.max(0,+i.value||0));const lines=QI.map((q,k)=>({n:q[0],u:q[1],r:q[2],q:qty[k],a:q[2]*qty[k]})).filter(l=>l.q>0);
+  const sub=lines.reduce((s,l)=>s+l.a,0),d=Math.min(50,Math.max(0,+$('#qd').value||0)),disc=sub*d/100,tax=sub-disc,g=tax*.18,inS=$('#qs').value=='in',grand=Math.round(tax+g);
+  const no='Q-'+today.getFullYear().toString().slice(2)+String(today.getMonth()+1).padStart(2,'0')+String(today.getDate()).padStart(2,'0')+'-01',vd=new Date(today);vd.setDate(vd.getDate()+15);
+  const taxRows=inS?[['CGST 9%',g/2],['SGST 9%',g/2]]:[['IGST 18%',g]];
+  return{lines,sub,d,disc,tax,taxRows,grand,no,vd,c:$('#qc').value||'Customer'}}
+function renderQ(){const q=quote();
+  $('#qp').innerHTML=`<div class="top"><div><h3>Quotation</h3><div class="note">${q.no}</div></div><div class="note" style="text-align:right">Date ${fmtD(today)}<br>Valid until ${fmtD(q.vd)}</div></div>
+  <p><strong>To:</strong> ${esc(q.c)}</p><div class="scroll"><table class="stack"><thead><tr><th>Item</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead><tbody>
+  ${q.lines.map(l=>`<tr><td>${l.n}</td><td class="r">${l.q} ${l.u}${l.q>1?'s':''}</td><td class="r">${inr(l.r)}</td><td class="r">${inr(l.a)}</td></tr>`).join('')||'<tr><td colspan="4">Add a quantity to any item.</td></tr>'}</tbody></table></div>
+  <table style="margin-top:8px"><tr><td>Subtotal</td><td class="r">${inr(q.sub)}</td></tr>${q.d?`<tr><td>Discount ${q.d}%</td><td class="r">−${inr(q.disc)}</td></tr>`:''}
+  ${q.taxRows.map(([l,v])=>`<tr><td>${l}</td><td class="r">${inr(v)}</td></tr>`).join('')}<tr class="gt"><td>Total</td><td class="r">${inr(q.grand)}</td></tr></table>
+  <div class="words">Rupees ${words(q.grand)} only</div>`}
+['#qc','#qs','#qd'].forEach(s=>$(s).addEventListener('input',renderQ));$('#qi').addEventListener('input',renderQ);renderQ();
+$('#qcopy').addEventListener('click',()=>{const q=quote();copy([`Quotation ${q.no}`,`To: ${q.c}`,`Date: ${fmtD(today)}, valid until ${fmtD(q.vd)}`,'',...q.lines.map(l=>`${l.n}: ${l.q} ${l.u} x ${inr(l.r)} = ${inr(l.a)}`),'',`Subtotal: ${inr(q.sub)}`,...(q.d?[`Discount ${q.d}%: -${inr(q.disc)}`]:[]),...q.taxRows.map(([l,v])=>`${l}: ${inr(v)}`),`Total: ${inr(q.grand)} (Rupees ${words(q.grand)} only)`].join('\n'),$('#qnote'))});
+
+// 4. Agency report
+const RF=[['Ad spend','s',4200,4500],['Clicks','c',9800,11200],['Leads','l',162,201],['Revenue','v',15400,19800]];
+$('#rg').insertAdjacentHTML('beforeend',RF.map(f=>`<span>${f[0]}</span><input type="number" min="0" id="r0${f[1]}" value="${f[2]}" aria-label="${f[0]} last month"><input type="number" min="0" id="r1${f[1]}" value="${f[3]}" aria-label="${f[0]} this month">`).join(''));
+const ch=(a,b)=>b?((a-b)/b*100):0,pc=x=>(x>=0?'up ':'down ')+Math.abs(x).toFixed(0)+'%';
+function renderRep(){const v=(m,k)=>Math.max(0,+$('#r'+m+k).value||0),cur=$('#rcur').value,m=n=>cur+Math.round(n).toLocaleString(cur=='₹'?'en-IN':'en-GB');
+  const s0=v(0,'s'),s1=v(1,'s'),c0=v(0,'c'),c1=v(1,'c'),l0=v(0,'l'),l1=v(1,'l'),r0=v(0,'v'),r1=v(1,'v');
+  const cpl0=l0?s0/l0:0,cpl1=l1?s1/l1:0,ro0=s0?r0/s0:0,ro1=s1?r1/s1:0,cr0=c0?l0/c0*100:0,cr1=c1?l1/c1*100:0;
+  const next=cr1<cr0-0.2?'Clicks are coming in but fewer are turning into enquiries, so next month we will test a shorter landing page form and a clearer offer above the fold.'
+    :(cpl1<=cpl0&&ro1>=ro0)?'Both cost per lead and return improved, so next month we recommend raising budget by 10 to 15% on the best two campaigns while watching cost per lead weekly.'
+    :'Results softened, so next month we will pause the weakest ad groups, tighten targeting and move that budget to the campaigns with the lowest cost per lead.';
+  $('#rep').innerHTML=`<h3>${esc($('#rc').value||'Client')}: monthly performance</h3>
+  <div class="kpis"><div><strong>${l1.toLocaleString()}</strong><span>Leads, ${pc(ch(l1,l0))}</span></div><div><strong>${m(cpl1)}</strong><span>Cost per lead, was ${m(cpl0)}</span></div><div><strong>${ro1.toFixed(1)}x</strong><span>Return on ad spend, was ${ro0.toFixed(1)}x</span></div></div>
+  <div class="cmp" aria-label="Last month compared with this month">${[['Leads',l0,l1,x=>x.toLocaleString()],['Revenue',r0,r1,m],['Ad spend',s0,s1,m]].map(([n,a,b,f])=>{const mx=Math.max(a,b)||1;return `<div><span>${n}</span><i style="width:${a/mx*100}%"></i><span></span><i class="t" style="width:${b/mx*100}%"></i><em>${f(a)} last month, ${f(b)} this month</em></div>`}).join('')}</div>
+  <p>Leads were ${pc(ch(l1,l0))} at ${l1.toLocaleString()}, while spend was ${pc(ch(s1,s0))} at ${m(s1)}. Each lead therefore cost ${m(cpl1)}, against ${m(cpl0)} last month.</p>
+  <p>Revenue linked to ads reached ${m(r1)}, ${pc(ch(r1,r0))}, a return of ${ro1.toFixed(1)} times spend. ${cr1.toFixed(1)}% of clicks became leads (last month ${cr0.toFixed(1)}%).</p>
+  <p><strong>Next month.</strong> ${next}</p>`}
+['#rc','#rcur','#rg'].forEach(s=>$(s).addEventListener('input',renderRep));renderRep();
+
+// Contact
+const cg=[];if(CONFIG.email)cg.push(`<span>Email <a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a></span>`);
+if(CONFIG.whatsapp)cg.push(`<span>WhatsApp <a href="https://wa.me/${esc(CONFIG.whatsapp)}">+${esc(CONFIG.whatsapp)}</a></span>`);
+$('#cg').innerHTML=cg.join('')||'<span>Contact details will appear here once the email and WhatsApp number are set.</span>';
+$('#yr').textContent=today.getFullYear();
+if(CONFIG.email)$('#dmail').href='mailto:'+CONFIG.email+'?subject='+encodeURIComponent('Saw your demos');
+}
+</script>
+</body>
+</html>
