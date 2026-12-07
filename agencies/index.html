@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harsh — For Agencies</title>
+<meta name="description" content="White-label client reports, competitor research, audits and landing page drafts for UK agencies. Send it by 6pm, have it by 9am.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a reliable back-office partner talking to a busy agency owner.
+   IDEA: the overnight hand-off — work leaves the UK at 6pm and comes back finished at 9am.
+   PICTURE: a live client report writer on a vermilion field; the report is the proof.
+   COLOUR and TYPE: same system as the main site: white, black, vermilion #ff4a1c. Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: title band, live report strip, sample deliverables, prices, how it works, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5552,#b3a8a2);--line:light-dark(#e6e1de,#33281f);--soft:light-dark(#f6f3f1,#1d1512);--v:#ff4a1c;--paper:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}p{margin:0 0 12px;max-width:66ch}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:17px}.note{font-size:13px;color:var(--mute)}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 18px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;cursor:pointer;font-weight:600}
+button.go{background:var(--ink);color:var(--bg)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+input,select{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 10px;width:100%}
+table{border-collapse:collapse;width:100%}th,td{padding:9px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mute);font-weight:500}.r{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:18px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font:800 24px "Sofia Sans Condensed",sans-serif}nav div{display:flex;flex-wrap:wrap;gap:4px 20px}nav div a{text-decoration:none;color:var(--mute);padding:8px 0}nav div a:hover{color:var(--ink)}
+</style>
+<nav><b>Harsh <span style="color:var(--v)">for agencies</span></b><div><a href="#samples">Sample work</a><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero h1{font-size:clamp(40px,6vw,72px);max-width:18ch}
+.clock{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px}
+.clock span{display:inline-flex;align-items:baseline;gap:8px}.clock strong{font:800 clamp(30px,4vw,44px)/1 "Sofia Sans Condensed",sans-serif}
+.clock i{flex:0 1 120px;height:3px;background:linear-gradient(90deg,var(--ink),var(--v));border-radius:2px}
+.strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:clamp(24px,3vw,40px)}
+.inp{padding:clamp(18px,2.4vw,32px) clamp(16px,2vw,28px) clamp(18px,2.4vw,32px) max(5vw,16px);background:var(--soft)}
+.out{background:var(--v);padding:clamp(18px,2.4vw,32px) max(5vw,16px) clamp(18px,2.4vw,32px) clamp(16px,2vw,28px)}
+.out>h3{color:#fff;margin-bottom:12px}
+.paper{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(18px,2.4vw,28px);box-shadow:0 18px 40px -18px #5a1300}
+.rgrid{display:grid;grid-template-columns:7.5em repeat(2,minmax(0,1fr));gap:8px 12px;align-items:center}.rgrid b{font-size:13px;color:var(--mute);font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}.kpis div{border-top:1px solid var(--line);padding-top:8px}
+.kpis strong{display:block;font:800 clamp(26px,3vw,36px) "Sofia Sans Condensed",sans-serif}.kpis span{font-size:13px;color:var(--mute)}
+.cmp{display:grid;gap:10px;margin:4px 0 18px}.cmp div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 12px;align-items:center;font-size:14px}
+.cmp i{display:block;height:12px;border-radius:2px;background:var(--line);transition:width .5s}.cmp i.t{background:var(--v)}.cmp em{grid-column:2;font-style:normal;font-size:12px;color:var(--mute);margin-top:-2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+@media(max-width:860px){.strip{grid-template-columns:minmax(0,1fr)}.inp,.out{padding-inline:max(5vw,16px)}}
+</style>
+<header class="hero">
+  <div class="band wrap" style="padding-bottom:0">
+    <h1>Your client reports, research and audits, finished overnight.</h1>
+    <p class="lede" style="margin-top:18px">White-label support for UK agencies. You send the numbers or the brief at the end of your day; the finished work is in your inbox when you start the next one, in your format and under your name.</p>
+    <div class="clock" aria-label="Send by 6pm UK, receive by 9am UK"><span><strong>18:00</strong> you send</span><i aria-hidden="true"></i><span><strong>09:00</strong> it's done</span></div>
+  </div>
+  <div class="strip">
+    <div class="inp">
+      <div class="rgrid" style="margin-bottom:12px"><b>Client</b><input id="rc" value="Northside Dental" style="grid-column:span 2" aria-label="Client name"><b>Month</b><input id="rm" value="November" style="grid-column:span 2" aria-label="Report month"></div>
+      <div class="rgrid" id="rg"><b></b><b>October</b><b>November</b></div>
+      <p class="note" style="margin-top:10px">Sample Google Ads figures for a fictional practice. Change any number and the report rewrites itself.</p>
+    </div>
+    <div class="out">
+      <h3>The report your client actually reads</h3>
+      <div class="paper" id="rep"></div>
+      <div class="row"><button class="go" id="rcopy" style="background:#111;color:#fff;border-color:#111">Copy report text</button><span id="rnote" class="note" style="color:#fff" aria-live="polite"></span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:28px}
+.doc{border:1px solid var(--line);border-top:6px solid var(--ink);padding:clamp(16px,2.4vw,26px);background:var(--paper)}
+.doc h3{margin-bottom:4px}.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--soft)}
+.sev{font-weight:600;white-space:nowrap}.hi{color:var(--v)}
+@media(max-width:860px){.samples{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="samples" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>What lands in your inbox</h2>
+  <p class="lede">Two more examples of the work, shown with sample data for fictional businesses.</p>
+  <div class="samples">
+    <div class="doc">
+      <h3>Competitor ad research</h3>
+      <p class="note">Sample brief: cosmetic dentists in Leeds, Google search ads</p>
+      <div class="scroll"><table class="stack"><thead><tr><th>Competitor</th><th>Main offer in ads</th><th>Gap you can use</th></tr></thead><tbody>
+        <tr><td>Kirkgate Smile Studio</td><td>Free consultation, 0% finance</td><td>No prices shown, no reviews in ads</td></tr>
+        <tr><td>Headingley Dental Care</td><td>Invisalign from £2,400</td><td>Landing page is the homepage</td></tr>
+        <tr><td>Aire Valley Dentistry</td><td>Same-week appointments</td><td>Not bidding on whitening terms</td></tr>
+      </tbody></table></div>
+      <p style="margin-top:12px"><strong>Recommendation.</strong> Lead with a visible starting price and review count, and test a whitening campaign where no rival is bidding.</p>
+    </div>
+    <div class="doc">
+      <h3>SEO audit summary</h3>
+      <p class="note">Sample site: a plumbing firm in Reading, 38 pages</p>
+      <div class="scroll"><table class="stack"><thead><tr><th>Issue</th><th>Pages</th><th>Priority</th></tr></thead><tbody>
+        <tr><td>Service pages share one title tag</td><td class="r">12</td><td class="sev hi">Fix first</td></tr>
+        <tr><td>No area pages for nearby towns</td><td class="r">0</td><td class="sev hi">Fix first</td></tr>
+        <tr><td>Images without alt text</td><td class="r">27</td><td class="sev">This month</td></tr>
+        <tr><td>Slow mobile load on the homepage</td><td class="r">1</td><td class="sev">This month</td></tr>
+      </tbody></table></div>
+      <p style="margin-top:12px"><strong>Plain-English version for the client.</strong> Google can't tell your services apart, and you're invisible in the towns next door. Both are fixable within a month.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#prices{background:var(--ink);color:var(--bg)}#prices .note,#prices .lede{color:light-dark(#c9c1bc,#5c5552)}
+.plist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.plist div{border-top:3px solid var(--v);padding-top:12px}.plist strong{display:block;font:800 clamp(34px,4vw,46px)/1 "Sofia Sans Condensed",sans-serif;margin:8px 0}
+@media(max-width:860px){.plist{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.plist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="prices"><div class="wrap">
+  <h2>Simple per-piece prices</h2>
+  <p class="lede">No retainer and no minimum. Your first piece is free, so you judge the quality before paying anything.</p>
+  <div class="plist">
+    <div><h3>Monthly client report</h3><strong>£30</strong><p class="note">Per client, in your template. Google Ads, Meta or SEO.</p></div>
+    <div><h3>SEO audit write-up</h3><strong>£50</strong><p class="note">Your findings turned into a prioritised, client-ready document.</p></div>
+    <div><h3>Competitor research</h3><strong>£60</strong><p class="note">Up to 5 competitors: offers, ads, landing pages and gaps.</p></div>
+    <div><h3>Landing page draft</h3><strong>£90</strong><p class="note">Copy and a working HTML prototype, ready for your developer.</p></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:12px}.steps li::before{content:counter(s);font:800 40px "Sofia Sans Condensed",sans-serif;color:var(--v);display:block}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>Send the brief</h3><p>Numbers, a template or a past report you like. Anonymise client names if you prefer.</p></li>
+    <li><h3>I do the work overnight</h3><p>India is 5½ hours ahead of the UK, so your evening is my working day.</p></li>
+    <li><h3>You review and send</h3><p>It arrives in your format and voice. Your client never hears my name.</p></li>
+    <li><h3>Fixes are free</h3><p>If anything needs changing, I change it the same day.</p></li>
+  </ol>
+  <p class="note" style="margin-top:20px">Happy to sign your NDA. Payment by bank transfer or PayPal after each piece is approved.</p>
+</div></section>
+
+<style>
+#contact{background:var(--v);color:#fff}#contact h2{font-size:clamp(36px,5vw,60px);max-width:18ch}#contact a{font-weight:600}
+.cgrid{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px;font-size:19px}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <h2>Send me one report to do for free.</h2>
+  <div class="cgrid"><span>Email <a href="mailto:ha9329187@gmail.com?subject=Free%20sample%20report">ha9329187@gmail.com</a></span><span>I'm Harsh, a computer science and AI engineer in Kolkata, India.</span></div>
+</div></section>
+
+<footer class="band note" style="padding-block:20px">© <span id="yr"></span> Harsh. All businesses and figures on this page are samples. <a href="../">Tools for Indian businesses</a></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RF=[['Ad spend','s',4200,4500],['Clicks','c',9800,11200],['Leads','l',162,201],['Revenue','v',15400,19800]];
+$('#rg').insertAdjacentHTML('beforeend',RF.map(f=>`<span>${f[0]}</span><input type="number" min="0" id="r0${f[1]}" value="${f[2]}" aria-label="${f[0]} last month"><input type="number" min="0" id="r1${f[1]}" value="${f[3]}" aria-label="${f[0]} this month">`).join(''));
+const ch=(a,b)=>b?((a-b)/b*100):0,pc=x=>(x>=0?'up ':'down ')+Math.abs(x).toFixed(0)+'%',m=n=>'£'+Math.round(n).toLocaleString('en-GB');
+let txt='';
+function render(){const v=(k,f)=>Math.max(0,+$('#r'+k+f).value||0);
+  const s0=v(0,'s'),s1=v(1,'s'),c0=v(0,'c'),c1=v(1,'c'),l0=v(0,'l'),l1=v(1,'l'),r0=v(0,'v'),r1=v(1,'v');
+  const cpl0=l0?s0/l0:0,cpl1=l1?s1/l1:0,ro0=s0?r0/s0:0,ro1=s1?r1/s1:0,cr0=c0?l0/c0*100:0,cr1=c1?l1/c1*100:0;
+  const client=$('#rc').value||'Client',mon=$('#rm').value||'This month';
+  const next=cr1<cr0-0.2?'Clicks are coming in but fewer are turning into enquiries, so next month we will test a shorter booking form and a clearer offer at the top of the landing page.'
+    :(cpl1<=cpl0&&ro1>=ro0)?'Both cost per lead and return improved, so we recommend raising budget by 10 to 15% on the two best campaigns while watching cost per lead weekly.'
+    :'Results softened, so next month we will pause the weakest ad groups, tighten targeting and move that budget to the campaigns with the lowest cost per lead.';
+  const p1=`Leads were ${pc(ch(l1,l0))} at ${l1.toLocaleString()}, while spend was ${pc(ch(s1,s0))} at ${m(s1)}. Each lead therefore cost ${m(cpl1)}, against ${m(cpl0)} last month.`;
+  const p2=`Revenue linked to ads reached ${m(r1)}, ${pc(ch(r1,r0))}, a return of ${ro1.toFixed(1)} times spend. ${cr1.toFixed(1)}% of clicks became leads (last month ${cr0.toFixed(1)}%).`;
+  $('#rep').innerHTML=`<h3>${esc(client)}: ${esc(mon)} performance</h3>
+  <div class="kpis"><div><strong>${l1.toLocaleString()}</strong><span>Leads, ${pc(ch(l1,l0))}</span></div><div><strong>${m(cpl1)}</strong><span>Cost per lead, was ${m(cpl0)}</span></div><div><strong>${ro1.toFixed(1)}x</strong><span>Return on ad spend, was ${ro0.toFixed(1)}x</span></div></div>
+  <div class="cmp" aria-label="Last month compared with this month">${[['Leads',l0,l1,x=>x.toLocaleString()],['Revenue',r0,r1,m],['Ad spend',s0,s1,m]].map(([n,a,b,f])=>{const mx=Math.max(a,b)||1;return `<div><span>${n}</span><i style="width:${a/mx*100}%"></i><span></span><i class="t" style="width:${b/mx*100}%"></i><em>${f(a)} last month, ${f(b)} this month</em></div>`}).join('')}</div>
+  <p>${p1}</p><p>${p2}</p><p style="margin:0"><strong>Next month.</strong> ${next}</p>`;
+  txt=`${client}: ${mon} performance\n\n${p1}\n\n${p2}\n\nNext month. ${next}`}
+['#rc','#rm','#rg'].forEach(s=>$(s).addEventListener('input',render));render();
+$('#rcopy').addEventListener('click',()=>{const ok=()=>{$('#rnote').textContent='Copied';setTimeout(()=>$('#rnote').textContent='',2000)};
+  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(ok,()=>$('#rnote').textContent='Select the text and copy it manually');});
+$('#yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
