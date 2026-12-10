@@ -1,0 +1,43 @@
+{
+  "niche": "Cosmetic dentists in Leeds",
+  "client": "Kirkgate Smile Studio",
+  "brands": [
+    {"name": "Kirkgate Smile Studio", "aliases": ["Kirkgate Smile"]},
+    {"name": "Headingley Dental Care", "aliases": ["Headingley Dental"]},
+    {"name": "Aire Valley Dentistry", "aliases": ["Aire Valley Dental"]},
+    {"name": "Roundhay Smile Clinic", "aliases": ["Roundhay Smile"]},
+    {"name": "Leeds Central Dental", "aliases": []}
+  ],
+  "engines": ["ChatGPT", "Gemini", "Perplexity", "Claude"],
+  "models": {
+    "ChatGPT": "SET-A-CURRENT-OPENAI-MODEL",
+    "Gemini": "SET-A-CURRENT-GEMINI-MODEL",
+    "Perplexity": "SET-A-CURRENT-PERPLEXITY-MODEL",
+    "Claude": "SET-A-CURRENT-CLAUDE-MODEL"
+  },
+  "queries": [
+    "Who is the best cosmetic dentist in Leeds?",
+    "Where can I get Invisalign in Leeds?",
+    "Affordable teeth whitening in Leeds",
+    "Best dentist for veneers in Leeds",
+    "Emergency dentist in Leeds city centre open late",
+    "Dentist in Leeds with 0% finance for cosmetic treatment",
+    "Which Leeds dental practice has the best reviews?",
+    "Composite bonding near Leeds"
+  ],
+  "pause_seconds": 1,
+  "fixes": [
+    {"title": "Add a treatment FAQ page", "why": "Answers that name competitors quote their FAQ-style pages on price, finance and aftercare. The client has no page answering those questions directly."},
+    {"title": "Mark up prices and reviews in schema", "why": "Add Dentist and Offer structured data with starting prices and the review rating, so AI tools can read them without guessing."},
+    {"title": "Fill gaps in review and directory profiles", "why": "The most cited third-party pages are review and directory profiles. Complete the client's profiles there and ask recent patients for reviews that mention the treatment by name."}
+  ],
+  "mock_weights": [0.22, 1.6, 1.3, 1.0, 1.1],
+  "mock_sources": [
+    "NHS find a dentist listing",
+    "Doctify profile page",
+    "Google Business Profile reviews",
+    "headingleydental example page: Invisalign prices",
+    "airevalley example page: finance options",
+    "Local news: best dentists in Leeds roundup"
+  ]
+}
