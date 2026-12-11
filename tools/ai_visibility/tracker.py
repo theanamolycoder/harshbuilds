@@ -120,7 +120,7 @@ def or_call(key, body, cap):
 def resolve_models(cfg):
     """Fill openrouter_models from the live model list, keeping any set explicitly."""
     want = dict(cfg.get("openrouter_models") or {})
-    if all(v and "SET-" not in v for e, v in want.items() if e in cfg["engines"]):
+    if all(want.get(e) and "SET-" not in want[e] for e in cfg["engines"]):
         return want
     with urllib.request.urlopen("https://openrouter.ai/api/v1/models", timeout=60) as r:
         ids = [m["id"] for m in json.load(r)["data"] if ":" not in m["id"]]
@@ -131,6 +131,9 @@ def resolve_models(cfg):
         pick = next((i for pat in PREFER[e] for i in pool if i.startswith(pat) or pat in i.split("/")[1]), None)
         want[e] = pick
         print(f"{e}: using {pick}", file=sys.stderr)
+    if not any(want.get(e) for e in cfg["engines"]):
+        sys.exit("Could not find any matching OpenRouter models. Run with --list-models and set "
+                 "openrouter_models in the config.")
     return want
 
 
