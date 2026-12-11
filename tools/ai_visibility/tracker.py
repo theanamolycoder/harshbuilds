@@ -137,8 +137,11 @@ def resolve_models(cfg):
     for e in cfg["engines"]:
         if want.get(e) and "SET-" not in want[e]:
             continue
-        pool = [i for i in ids if i.startswith(PROVIDER[e])]
-        pick = next((i for pat in PREFER[e] for i in pool if i.startswith(pat) or pat in i.split("/")[1]), None)
+        bad = ("image", "audio", "tts", "vision", "search", "pro", "preview", "thinking", "deep", "reason", "online")
+        pool = [i for i in ids if i.startswith(PROVIDER[e]) and not any(b in i.split("/")[1] for b in bad)]
+        pick = next((i for pat in PREFER[e] if "/" in pat for i in pool if i == pat), None)  # exact id first
+        pick = pick or next((i for pat in PREFER[e] for i in pool
+                             if i.startswith(pat) or ("/" not in pat and pat in i.split("/")[1])), None)
         want[e] = pick
         print(f"{e}: using {pick}", file=sys.stderr)
     if not any(want.get(e) for e in cfg["engines"]):
