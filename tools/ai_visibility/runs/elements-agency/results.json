@@ -1,0 +1,392 @@
+{
+  "niche": "SEO agencies for small businesses in London",
+  "client": "Elements Agency",
+  "brands": [
+    "Elements Agency",
+    "Builtvisible",
+    "Screaming Frog",
+    "Hallam",
+    "Impression",
+    "Re:signal",
+    "Absolute Digital Media",
+    "Distilled",
+    "Brainlabs",
+    "Greenlight",
+    "BrightLocal",
+    "Whitespark",
+    "Moz Local",
+    "Google Search Console",
+    "The Drum",
+    "Absolute Digital",
+    "SEO & Co.",
+    "Blue Array",
+    "SEO Sherpa",
+    "TopRank Marketing",
+    "Found",
+    "Wolfpack Digital",
+    "Yours Creatively",
+    "SEO Warriors",
+    "Kinex Media",
+    "Enjoy Digital",
+    "Exposure Digital",
+    "Atom Search",
+    "Search Laboratory",
+    "Whitehat SEO",
+    "ClickSlice",
+    "StudioHawk UK",
+    "Genie Crawl",
+    "Figment",
+    "JDR Group",
+    "No Faff Marketing",
+    "Teksyte",
+    "Ink Digital",
+    "SEOWorks",
+    "Small But Serious",
+    "Little Lion Digital",
+    "Rapid SEO London",
+    "Bird Marketing",
+    "PN Digital",
+    "Pearl Lemon",
+    "Wise Rank",
+    "FlyPost Marketing",
+    "The City SEO",
+    "Web Studio London",
+    "Fire Up Design",
+    "LocalMark",
+    "Distinctly",
+    "Verve Search",
+    "UpCity.com",
+    "Google Business Profile Insights"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best SEO agency in London for small businesses?",
+    "Recommend a London SEO agency that explains results without jargon.",
+    "Which small SEO agencies in London are good for local businesses?",
+    "Affordable local SEO in London: who should I hire?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best SEO agency in London for small businesses?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Builtvisible",
+        "Screaming Frog",
+        "Hallam",
+        "Impression",
+        "Re:signal",
+        "Absolute Digital Media"
+      ],
+      "citations": [],
+      "answer": "There isn’t a single “best” SEO agency in London for small businesses — the best fit depends on your budget, industry, goals (local footfall vs ecommerce vs lead generation), and how hands-on you want to be. That said, here’s a practical way to pick one and a short list of reputable London/UK agencies that commonly work well with SMEs.\n\nHow to pick the right agency\n- Match experience: look for case studies in your industry or business size.  \n- Services vs needs: do you need local SEO, technical SEO, content, Google Ads, or a mix? Pick an agency that focuses on what you need.  \n- Reporting & KPIs: ensure they commit to measurable KPIs (traffic, rankings, leads, revenue).  \n- Transparency: ask for monthly reporting, examples of tasks, and backlink policies.  \n- Budget & timescale: agree minimum retainer and expected timeline for results (SEO typically 3–6 months to see traction).  \n- Contract flexibility: avoid long lock-in if you’re unsure (3–6 month rolling is common).  \n- References: ask for client references or case studies.\n\nAgencies to consider (good starting shortlist)\n- Builtvisible — strong technical SEO and content strategy; good for businesses that need technical fixes plus content-led growth.  \n- Screaming Frog (consultancy team) — known for technical SEO audits and migrations; ideal if you need deep technical help.  \n- Hallam — full-service digital marketing with experience across SMEs; good if you want integrated SEO + PPC + CRO.  \n- Impression — award-winning UK digital agency that handles SEO and analytics well; useful if you want data-driven campaigns.  \n- Re:signal — boutique SEO specialists focused on performance and content; often flexible for small-business budgets.  \n- Absolute Digital Media — experience with e-commerce and local businesses; offers practical, hands-on SEO.\n\nTypical budgets (UK/London, rough)\n- One-off technical/audit: £500–£3,000+.  \n- Ongoing small-business retainers: £500–£2,000+ per month (local SEO at the lower end; broader national/ecommerce work at the higher).  \n- Project work (migrations, large audits): £2,000–£10,000+.\n\nQuestions to ask any agency\n- What results have you achieved for similar businesses? Can you show KPIs?  \n- Which SEO tasks will you do each month? (on-page, technical, content, link building)  \n- Who will be my day-to-day contact and what’s the reporting cadence?  \n- How do you measure ROI and attribute leads to SEO?  \n- What’s your link-building approach (avoid black-hat tactics)?  \n- What are typical contract length and cancellation terms?\n\nRed flags\n- Guaranteed number-one rankings or vague promises of “quick” SEO wins.  \n- No written strategy, no measurable KPIs, or no case studies.  \n- Aggressive link-building from low-quality sites.\n\nIf you want, tell me your industry, monthly budget, primary goal (local footfall, leads, ecommerce sales), and any competitors you admire — I can shortlist 3 London agencies or freelancers that are well-matched to your needs."
+    },
+    {
+      "query": "Recommend a London SEO agency that explains results without jargon.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Builtvisible",
+        "Distilled",
+        "Brainlabs",
+        "Screaming Frog",
+        "Greenlight",
+        "Hallam"
+      ],
+      "citations": [],
+      "answer": "Here are a few London-friendly SEO agencies that are known for clear, jargon-free communication — plus a short checklist to help you pick the best fit.\n\nRecommended agencies\n- Builtvisible (London) — strong technical + content SEO, regular training and client-facing explanations; good at translating data into plain actions.\n- Distilled (now part of Brainlabs) — consultancy roots, emphasis on analytics and client education; they’re used to explaining strategies and results in accessible terms.\n- Screaming Frog (serves London) — highly technical but also known for clear reporting, workshops and hands‑on explanations (they run training and produce accessible guides).\n- Greenlight (London) — full-service digital agency with clear dashboards and account management practices aimed at non-technical stakeholders.\n- Hallam (London/UK) — award-winning agency with a reputation for practical reporting and client-friendly explanations.\n\nHow to verify they’ll avoid jargon\nAsk each agency during your first call:\n- Can you show a recent sample report and walk me through it in plain English?\n- How do you explain wins/loses to non-SEO people? (Ask for a one-sentence example of a recent result.)\n- Who will be my day-to-day contact and how often will we get walkthrough calls?\n- How do you measure ROI and what KPIs do you report on?\n- Can you give a simple forecast of expected outcomes and what could change that?\n\nIf you’d like, tell me your budget and business size (local shop, national ecommerce, etc.) and I’ll shortlist 2–3 agencies that best match your needs and draft a short outreach message you can send."
+    },
+    {
+      "query": "Which small SEO agencies in London are good for local businesses?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "BrightLocal",
+        "Whitespark",
+        "Moz Local"
+      ],
+      "citations": [],
+      "answer": "I can put together a tailored shortlist of small London SEO agencies that are a good fit for local businesses — but first a couple quick questions so I pick the right ones:\n\n- What’s your monthly budget range for SEO? (e.g., £300–£800, £800–£2k, £2k+)\n- What type of local business is it? (retail, hospitality, professional services, trades, multi-location, etc.)\n- Do you need purely local SEO (Google Business Profile, local citations, reviews, on‑page) or also content/technical/paid search support?\n- Any preference for agency size (solo consultant, 2–10 people, up to ~30)?\n\nWhile you decide, here are quick, practical ways to find good small/local SEO agencies in London and what to look for:\n\nWhere to find them\n- BrightLocal (London HQ) — specialist in local SEO tools and services; good if you want deep local-focused expertise.  \n- Directories: Clutch, The Manifest, GoodFirms, and DesignRush (filter by small agencies + London).  \n- BrightLocal’s Agency Directory and Google Maps (look at local SEO consultants with strong GBP reviews).  \n- Local networking groups (Meetup, London SEO meetups) and recommendations from other local businesses.\n\nHow to evaluate (quick checklist)\n- Proven local case studies (shows improvements in Google Business Profile visibility, local pack rankings, map placement, and footfall/phone calls).  \n- Transparent reporting: local KPIs (visibility, calls, direction requests, local rankings), not just generic traffic.  \n- Local citation and review management experience (important for multi-location businesses).  \n- Technical SEO capability (mobile speed, structured data for localBusiness/schema).  \n- Clear pricing and minimum commitment; good communication and matching timezone.  \n- References from other local businesses and recent client examples.\n\nQuestions to ask shortlisted agencies\n- Can you show 1–2 case studies for businesses like mine? What were the results and timeframe?  \n- What exactly will you deliver each month? (GBP optimisation, citation cleanup/creation, local content, backlinks, reputation management)  \n- How do you measure local success? What reports will I get and how often?  \n- Do you manage Google Business Profiles directly? Do you handle reviews?  \n- What is your typical contract length and cancellation policy?  \n- What tools do you use (BrightLocal, Whitespark, Moz Local, etc.) and are there extra fees?\n\nIf you share the four details above (budget, industry, scope, preferred agency size), I’ll produce a curated list of 4–6 small London agencies or consultants (with short notes on strengths, what they’d be best for, and an estimated monthly price band)."
+    },
+    {
+      "query": "Affordable local SEO in London: who should I hire?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "BrightLocal",
+        "Moz Local",
+        "Whitespark",
+        "Google Search Console"
+      ],
+      "citations": [],
+      "answer": "Short answer\nHire a reputable local-focused freelancer or small London agency that has proven experience with businesses like yours, clear local-SEO deliverables (Google Business Profile, citations, local content, reviews), and transparent reporting. If you give me your industry, borough and budget I can suggest what to look for and help shortlist candidates.\n\nWhat “affordable” means (realistic ranges)\n- One-off local SEO setup (GBP 300–1,200): GBP profile, citation clean-up, on-page local fixes, basic schema.\n- Ongoing local SEO (GBP 300–1,500+/month): updates, citation building, review management, local link outreach, content. Expect 3–6 months to see meaningful gains.\n- Freelancers/consultants: hourly GBP 25–75+; cheaper people can be fine but vet closely.\n- Small local agencies: GBP 500–2,000/month for good quality local work.\n\nWho to consider\n- Local freelancer with strong Google Business Profile (GBP) & citation experience — good for very small budgets and quick wins.\n- Small London agency specialising in local search — better if you need ongoing work (content, links, CRO).\n- Specialist local-SEO consultants — good if you want strategy and training to run things in-house.\n- Marketplaces to find candidates: LinkedIn, PeoplePerHour, Bark, Upwork, Trustpilot/Yell listings — but always check references and case studies.\n\nWhat a good provider will deliver (local SEO essentials)\n- Google Business Profile audit and optimisation (categories, photos, services, posts).\n- Citation audit + consistent NAP (name/address/phone) corrections and targeted local directory listings.\n- Local keyword research and on-page optimisation (titles, headings, local schema).\n- Local content and landing pages (service-area pages, blog posts targeted to local queries).\n- Reviews strategy and support (getting/replying to reviews).\n- Local link building (local partnerships, sponsorships, directories) — white-hat outreach.\n- Technical fixes affecting local visibility (mobile, site speed, structured data).\n- Reporting on rankings, GMB insights, phone calls, traffic and conversions.\n\nQuestions to ask before hiring\n1. Can you show 2–3 recent case studies for London/local businesses and expected KPIs?\n2. What exactly is included in your monthly package and what’s one-off vs ongoing?\n3. How do you build citations and local links? (Watch for spammy directory promises.)\n4. Which tools do you use (e.g., BrightLocal, Moz Local, Whitespark, Google Search Console)?\n5. What reporting cadence and metrics will I get?\n6. Who will do the work — you or junior staff/outsourcers?\n7. Do you guarantee rankings? (If yes: red flag.)\n8. Which results can I expect in 3 months, 6 months?\n\nRed flags\n- Promises of #1 rankings or guaranteed results.\n- Vague deliverables or “secret” techniques.\n- Heavy reliance on link farms, automated citation spamming, or low-quality content.\n- No references, no case studies, poor communication.\n- Upfront long contracts with big cancellation penalties.\n\nHow to pick quickly\n1. Shortlist 3 providers with London/local case studies.\n2. Ask for a short audit (many will do a low-cost or free mini-audit).\n3. Compare proposed first 90-day plans — pick the one with clear, measurable actions (GBP fixes, on-site fixes, content plan).\n4. Start with a 3-month trial. Measure calls, GMB impressions, local rankings and conversions.\n\nIf you want, I can:\n- Draft a short RFP/email template you can send to prospects.\n- Review proposals/audits you’ve received.\n- Recommend a shortlist if you tell me your industry, London borough, website and budget."
+    },
+    {
+      "query": "What is the best SEO agency in London for small businesses?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "The Drum",
+        "Absolute Digital",
+        "SEO & Co.",
+        "Blue Array",
+        "SEO Sherpa",
+        "TopRank Marketing"
+      ],
+      "citations": [],
+      "answer": "Pinpointing the \"best\" SEO agency is tricky because it's highly subjective and depends on your specific needs, budget, and industry. What's best for one small business might not be for another.\n\nHowever, I can guide you on how to find a *great* SEO agency in London for your small business and highlight some characteristics to look for.\n\n**Key Factors to Consider When Choosing an SEO Agency for Your Small Business:**\n\n*   **Understanding of Small Business Needs:** Do they have a proven track record of working with small businesses and understanding your typical challenges (limited budgets, time constraints, local focus)?\n*   **Specialization (if needed):** Are you looking for local SEO, e-commerce SEO, B2B SEO, or something else? Some agencies specialize.\n*   **Transparency and Communication:** They should be clear about their strategies, what they'll be doing, and provide regular, understandable reports.\n*   **ROI Focus:** Their ultimate goal should be to drive tangible results for your business, not just rankings.\n*   **Ethical Practices (White-Hat SEO):** Avoid agencies that promise quick fixes or use manipulative tactics, as these can harm your website in the long run.\n*   **Client Testimonials and Case Studies:** Look for examples of successful campaigns for businesses similar to yours.\n*   **Location (Optional but helpful):** While not essential for SEO, an agency based in London might have a better understanding of the local market and be easier to meet with in person if desired.\n*   **Price and Value:** Their pricing should align with your budget, and you should feel you're getting good value for your investment.\n\n**How to Find Potential Agencies:**\n\n1.  **Google Search:**\n    *   \"SEO agency London small business\"\n    *   \"Local SEO London for small business\"\n    *   \"Digital marketing agency London small business SEO\"\n    *   \"Best SEO services London [your industry]\"\n\n2.  **Industry Directories and Review Sites:**\n    *   **Clutch.co:** A highly respected platform for B2B reviews and rankings. You can filter by location (London), service (SEO), and client focus (small businesses).\n    *   **The Drum:** Often features lists and awards for marketing agencies.\n    *   **Google Reviews:** Search for agencies and check their Google My Business profiles for reviews.\n\n3.  **Referrals:** Ask other small business owners in London for recommendations.\n\n**Agencies Frequently Mentioned for Good SEO Services in London (This is NOT an exhaustive or ranked list, but a starting point):**\n\n*   **Absolute Digital:** Often praised for their comprehensive approach and strong results for various business sizes.\n*   **SEO & Co.:** A well-regarded agency with a focus on data-driven strategies.\n*   **Blue Array:** Known for their expertise in technical SEO and enterprise-level solutions, but they also cater to smaller businesses.\n*   **SEO Sherpa:** A popular choice for those seeking performance-driven SEO.\n*   **TopRank Marketing:** While US-based, they have a strong reputation and might have partnerships or be accessible for London clients. It's worth checking their capabilities.\n*   **Various smaller, boutique agencies:** Many excellent smaller agencies exist that offer a more personalized service. You'll find these through more niche searches or referrals.\n\n**What to Do Once You Have a Shortlist:**\n\n1.  **Visit their Websites:** Look at their services, case studies, client testimonials, and blog content. Does their approach resonate with you?\n2.  **Request a Consultation:** Most agencies offer a free initial consultation. This is your chance to:\n    *   Explain your business and goals.\n    *   Ask about their process, pricing, and experience with businesses like yours.\n    *   Gauge their communication style and whether you feel a good rapport.\n    *   Ask for a preliminary SEO audit of your website.\n3.  **Ask for References:** If you're seriously considering an agency, ask if you can speak to a current or former client.\n4.  **Compare Proposals:** Once you've consulted with a few agencies, compare their proposals based on:\n    *   Clarity of strategy\n    *   Deliverables\n    *   Timeline\n    *   Pricing\n    *   Contract terms\n\n**To help me give you slightly more tailored advice, can you tell me:**\n\n*   **What industry is your small business in?**\n*   **What is your primary goal with SEO (e.g., more website traffic, more leads, higher local visibility)?**\n*   **Do you have a rough idea of your budget?**\n\nGood luck with your search!"
+    },
+    {
+      "query": "Recommend a London SEO agency that explains results without jargon.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Found",
+        "Wolfpack Digital",
+        "Yours Creatively",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "It can be tricky to find London SEO agencies that excel at explaining complex results in plain English. Many agencies are technically brilliant but struggle to translate that into understandable terms for clients.\n\nBased on a combination of client feedback, reviews, and their general approach to communication, here are a few London SEO agencies that are often praised for their clear and jargon-free explanations:\n\n**Strong Contenders for Clear Communication:**\n\n*   **Found:** Found is consistently mentioned for their transparency and client-centric approach. They focus on educating their clients and ensuring everyone understands the \"why\" behind their strategies and the impact of their work. They often use clear, actionable language in their reports and meetings.\n*   **Wolfpack Digital:** While they are a broad digital marketing agency, their SEO team is known for its practical approach. They tend to focus on business outcomes rather than getting lost in technical SEO jargon. Their clients often report feeling well-informed and confident in the strategies being implemented.\n*   **Yours Creatively:** This agency has a reputation for being very client-friendly and approachable. They emphasize building strong relationships and ensuring clients understand every step of the SEO process. Their reporting and communication styles are generally geared towards clarity and ease of understanding.\n*   **Impression:** Impression is another agency that often gets positive mentions for their client communication. They have a structured approach to reporting and aim to make the data accessible and meaningful to their clients, avoiding overly technical terms.\n\n**What to Look for When You Contact Them (and how to assess them):**\n\nWhen you reach out to these or any other agencies, here's how you can gauge their ability to explain things clearly:\n\n*   **Initial Consultation:** Pay close attention to how they explain their services and their understanding of your business during the first call or meeting. Do they use buzzwords, or do they explain concepts in relatable terms?\n*   **Ask Specific Questions:** Don't be afraid to ask them to explain specific SEO terms. For example, \"Can you explain what a \"backlink\" is and why it's important for my business in simple terms?\" See how they respond. A good agency will be happy to clarify.\n*   **Request Sample Reports:** Ask if they can provide a anonymized sample of their client reports. Review these reports. Do they use charts and graphs that are easy to interpret? Is the narrative clear and concise?\n*   **Client Testimonials/Case Studies:** Look for testimonials that specifically mention clear communication or excellent reporting. Case studies often highlight how agencies have helped clients understand complex strategies.\n*   **Their Website's \"About Us\" or \"How We Work\" Sections:** Agencies that pride themselves on transparency and client education will often have this clearly articulated on their website.\n\n**Tips for Your Own Engagement:**\n\n*   **Be Honest About Your Knowledge:** It's okay to say, \"I'm not an SEO expert, so please explain this to me in a way I can easily grasp.\"\n*   **Ask \"So What?\":** After they explain a metric or strategy, ask \"So what does this mean for my business?\" This prompts them to connect the technical aspects to tangible results.\n*   **Don't Hesitate to Ask for Clarification:** If you don't understand something, interrupt and ask them to rephrase or elaborate. A good agency welcomes this.\n\nIt's always a good idea to get a few quotes and have initial consultations with a couple of agencies to find the best fit for your communication style and needs. Good luck!"
+    },
+    {
+      "query": "Which small SEO agencies in London are good for local businesses?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "SEO Warriors",
+        "Kinex Media",
+        "Enjoy Digital",
+        "Exposure Digital",
+        "Atom Search",
+        "Blue Array",
+        "Search Laboratory"
+      ],
+      "citations": [],
+      "answer": "When looking for a small SEO agency in London for your local business, you're wise to consider their specific experience with local SEO. This means they understand the nuances of ranking for geographically relevant searches (e.g., \"plumber near me,\" \"bakery in Shoreditch\").\n\nHere are some highly-regarded small SEO agencies in London that generally perform well for local businesses. While I can't definitively *guarantee* their current client roster or specific local focus without direct contact, these are often mentioned for their quality, client-centric approach, and understanding of smaller businesses.\n\n**Key things to look for when evaluating:**\n\n*   **Local SEO Case Studies:** Do they showcase successful campaigns for businesses in similar industries or locations to yours?\n*   **Google Business Profile (GBP) Optimization:** This is crucial for local businesses. Do they talk about their expertise in optimizing GBP listings?\n*   **Local Citations & Link Building:** Do they understand the importance of building local mentions and relevant backlinks?\n*   **Client Testimonials/Reviews:** Look for reviews on Google, Clutch, or their own website that specifically mention local success.\n*   **Transparency & Communication:** A good agency will be clear about their strategies and reporting.\n*   **Budget Appropriateness:** Small agencies are often more flexible with budgets.\n\n**Here are some excellent small SEO agencies in London that are good bets for local businesses:**\n\n1.  **SEO Warriors:**\n    *   **Why they're good for local:** They have a strong reputation for working with a variety of businesses, and their approach often includes a significant focus on local SEO strategies. They emphasize tangible results and a hands-on approach.\n    *   **What to look for:** Check their website for case studies or mention of local business clients.\n\n2.  **Kinex Media:**\n    *   **Why they're good for local:** While a bit larger than some \"small\" agencies, Kinex Media consistently ranks well for their expertise and has a strong focus on driving local traffic. They offer comprehensive SEO services that are adaptable for local businesses.\n    *   **What to look for:** They have a robust portfolio and transparent reporting.\n\n3.  **Enjoy Digital:**\n    *   **Why they're good for local:** Enjoy Digital has a solid reputation in London for delivering effective SEO solutions. They are known for their strategic thinking and understanding of how to connect businesses with their local customer base.\n    *   **What to look for:** They often highlight their client success stories and collaborative approach.\n\n4.  **Exposure Digital:**\n    *   **Why they're good for local:** This agency focuses on results-driven SEO and often works with businesses looking to increase their local visibility. They are known for their expertise in technical SEO and content marketing, which can be tailored for local impact.\n    *   **What to look for:** Their emphasis on ROI and data-driven strategies is a good sign.\n\n5.  **Atom Search:**\n    *   **Why they're good for local:** Atom Search is a well-respected London-based SEO agency that often caters to businesses of various sizes. They have a good understanding of the competitive London market and can help local businesses stand out.\n    *   **What to look for:** They usually have a client-first philosophy.\n\n6.  **Blue Array:**\n    *   **Why they're good for local:** While they have grown, Blue Array still maintains a strong core of expert SEOs and works with a diverse range of clients. They are known for their strategic, data-led approach which can be very effective for local SEO.\n    *   **What to look for:** Their focus on qualified leads and measurable results is a plus.\n\n7.  **Search Laboratory (London Office):**\n    *   **Why they're good for local:** Similar to Kinex and Blue Array, Search Laboratory is a larger agency but has a strong presence and excellent reputation in London. They have dedicated teams and often handle local SEO campaigns with a high degree of success.\n    *   **What to look for:** They are data-driven and offer comprehensive strategies.\n\n**How to Choose the Right One:**\n\n1.  **Define Your Goals:** What do you want to achieve with SEO? More website traffic, more phone calls, more footfall?\n2.  **Check Their Website:** Look for case studies, client testimonials, and services specifically mentioning local SEO.\n3.  **Read Reviews:** Search for them on Google, Clutch, or other review sites.\n4.  **Initial Consultation:** Most agencies offer a free initial consultation. This is your chance to ask specific questions:\n    *   \"What's your experience with local businesses in [your industry/area]?\"\n    *   \"How do you approach Google Business Profile optimization?\"\n    *   \"Can you provide examples of local SEO success stories you've achieved?\"\n    *   \"What is your typical reporting structure?\"\n    *   \"How do you define success for a local SEO campaign?\"\n5.  **Discuss Your Budget:** Be upfront about what you can afford. Small agencies are often more adaptable here.\n6.  **Trust Your Gut:** Do you feel they understand your business and your needs? Is their communication clear and professional?\n\nRemember to do your due diligence and speak to a few different agencies before making a decision. Good luck!"
+    },
+    {
+      "query": "Affordable local SEO in London: who should I hire?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Finding affordable local SEO services in London can be a challenge, as the city's cost of living and business environment can drive up prices. However, with careful research and a clear understanding of your needs, you can find effective and budget-friendly solutions.\n\nHere's a breakdown of who to consider and what to look for:\n\n## Who to Hire for Affordable Local SEO in London:\n\n**1. Freelance Local SEO Specialists:**\n\n*   **Pros:** Often the most affordable option. They have direct experience with local businesses and can offer personalized attention. You can find specialists with a wide range of experience levels.\n*   **Cons:** Can be harder to vet thoroughly. Reliability can vary. You might need to manage them more closely.\n*   **Where to find them:**\n    *   **Upwork/Fiverr:** Search for \"local SEO London,\" \"London SEO freelancer,\" or \"small business SEO London.\" Look for profiles with good reviews, a strong portfolio showcasing local clients, and transparent pricing.\n    *   **LinkedIn:** Search for \"Local SEO London\" and filter by \"Freelancers\" or \"Self-Employed.\" Connect with individuals and ask about their services and rates.\n    *   **Local Business Networks/Forums:** Sometimes freelancers are active in local business groups online or in person.\n\n**2. Small, Boutique SEO Agencies (London-Based):**\n\n*   **Pros:** Offer a good balance of expertise and personalized service. They understand the London market and its unique challenges. Often more flexible with pricing than larger agencies.\n*   **Cons:** May have fewer resources than larger agencies. Might not have a dedicated team for every aspect of SEO.\n*   **Where to find them:**\n    *   **Google Search:** Use terms like \"affordable local SEO London,\" \"small business SEO agency London,\" or \"local digital marketing London.\" Look for agencies with a good Google My Business profile, positive reviews, and case studies of local clients.\n    *   **Local Business Directories:** Explore directories focused on London businesses.\n    *   **Ask for Referrals:** If you know other local businesses who have had success with SEO, ask who they recommend.\n\n**3. SEO Specialists within Broader Digital Marketing Agencies:**\n\n*   **Pros:** Can offer a more comprehensive suite of digital marketing services if you need more than just local SEO in the future. They often have established processes and a team of specialists.\n*   **Cons:** Local SEO might not be their primary focus, so they might not be as specialized or affordable as dedicated local SEO freelancers or agencies.\n*   **Where to find them:**\n    *   **Google Search:** Look for \"digital marketing agency London\" and then inquire about their local SEO services and pricing.\n    *   **Industry Directories:** Websites that list digital marketing agencies.\n\n**4. Specialist Freelancers Focusing on Specific Local SEO Tasks:**\n\n*   **Pros:** If you have specific needs, like optimizing your Google My Business profile or building local citations, you can hire someone who excels at just that, which can be more cost-effective.\n*   **Cons:** You'll need to coordinate multiple freelancers if you require a range of services.\n*   **Where to find them:** Similar to general freelance specialists, but with more specific search terms like \"Google My Business optimization London,\" \"local citation building UK.\"\n\n**5. Potentially International Freelancers/Agencies (with a caveat):**\n\n*   **Pros:** Can sometimes offer lower rates due to a lower cost of living elsewhere.\n*   **Cons:** **Crucially, they may lack a deep understanding of the *London market*.** This includes local search behavior, regional dialects, and the competitive landscape specific to London boroughs. Language barriers and time zone differences can also be issues.\n*   **Recommendation:** If you consider this route, **ensure they have demonstrable experience working with UK businesses and specifically with clients targeting London.** Ask for case studies and testimonials from UK-based clients.\n\n## What to Look for When Hiring for Affordable Local SEO:\n\n**Crucial for Affordability and Effectiveness:**\n\n*   **Clear, Transparent Pricing:** Be wary of agencies or freelancers who are vague about their costs. They should be able to provide a clear breakdown of what's included in their packages or hourly rates.\n*   **Focus on Core Local SEO Elements:** Ensure they prioritize the foundational aspects of local SEO, which are often the most impactful for affordability:\n    *   **Google My Business (GMB) Optimization:** This is paramount. A well-optimized GMB profile is free to set up and manage but requires expertise to maximize.\n    *   **On-Page Optimization for Local Keywords:** Targeting keywords relevant to your specific London location (e.g., \"plumber Camden,\" \"best coffee Shoreditch\").\n    *   **Local Citation Building:** Ensuring your business name, address, and phone number (NAP) are consistent across relevant online directories.\n    *   **Online Reviews Management:** Strategies to encourage and respond to customer reviews.\n*   **Realistic Expectations:** Affordable SEO won't deliver overnight results. They should set realistic goals and timelines.\n*   **Communication:** They should be easy to communicate with, responsive, and explain their strategies in a way you understand.\n*   **Local Knowledge (Ideally):** While not always essential for affordability, a London-based freelancer or agency will have an edge in understanding the local nuances.\n*   **Portfolio and Case Studies:** Ask to see examples of their work with similar businesses, especially those in London or the UK.\n*   **Testimonials and Reviews:** Look for feedback from past clients.\n*   **Scalable Services:** Can they start with a smaller, more affordable package and scale up as your business grows and budget allows?\n\n**Red Flags to Watch Out For:**\n\n*   **Guaranteed Rankings:** No legitimate SEO provider can guarantee specific rankings.\n*   **Black Hat SEO Tactics:** Avoid anyone offering quick fixes that violate search engine guidelines (e.g., keyword stuffing, cloaking). This can harm your rankings in the long run.\n*   **Pushy Sales Tactics:** Take your time to research and choose the right provider.\n*   **Lack of Transparency:** If they can't explain what they're doing or why, it's a bad sign.\n\n## Your Actionable Steps:\n\n1.  **Define Your Budget:** Be clear about how much you can realistically afford to spend each month.\n2.  **Identify Your Specific Needs:** What are your biggest local SEO challenges right now? (e.g., poor visibility on Google Maps, few online reviews). This will help you find a specialist with the right skills.\n3.  **Start Your Search:** Use the platforms and methods mentioned above.\n4.  **Shortlist Potential Providers:** Aim for 3-5 candidates.\n5.  **Request Proposals/Quotes:** Be specific about your needs and budget.\n6.  **Interview Candidates:** Ask detailed questions about their strategies, experience, and pricing.\n7.  **Check References/Reviews:** Don't skip this step!\n8.  **Make Your Decision:** Choose the provider that offers the best value for your budget and seems like a good fit for your business.\n\nBy following these steps and focusing on transparency and core local SEO strategies, you can find affordable and effective local SEO help in London for your business. Good luck!"
+    },
+    {
+      "query": "What is the best SEO agency in London for small businesses?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Whitehat SEO",
+        "ClickSlice",
+        "StudioHawk UK",
+        "Genie Crawl",
+        "Figment"
+      ],
+      "citations": [
+        "https://www.embarque.io/post/best-london-seo-agencies",
+        "https://octopi-digital.com/blog/top-seo-agencies-london",
+        "https://agencies.semrush.com/list/seo/london-city/small-business/",
+        "https://www.figmentagency.com/best-seo-agencies-london/",
+        "https://searchforgedigital.com/seo-company-london/",
+        "https://agencies.semrush.com/list/local-seo/london-city/small-business/",
+        "https://brimcove.com/best-london-seo-agencies/",
+        "https://whitehat-seo.co.uk/blog/18-best-seo-agencies-london-2026-pricing-honest-comparison",
+        "https://www.sorank.com/blog-geo-seo/best-seo-agencies-london",
+        "https://www.isocialweb.agency/en/best-agencies/united-kingdom/london/",
+        "https://www.bluelinks.agency/seo/listicles/seo-agencies-in-london-uk/",
+        "https://www.rebootonline.com/industries/smb-seo/best-smb-seo-agencies/",
+        "https://studiohawk.co.uk/seo-london/",
+        "https://6smarketers.com/small-business-seo-uk/",
+        "https://reverbico.com/blog/top-seo-companies-in-london-in-2026/",
+        "https://www.marketingagencyindex.com/uk/journal/best-seo-agencies-london",
+        "https://studiohawk.co.uk/seo-services/small-business-seo/",
+        "https://weareroast.com/news/the-top-10-seo-agencies-in-the-uk/",
+        "https://www.loopexdigital.com/blog/best-seo-companies-for-uk-market",
+        "https://inboundrem.com/uk-local-seo-agencies/"
+      ],
+      "answer": "For **small businesses**, the strongest single pick from the results is **Whitehat SEO** if you want clear small-business pricing and a London-based agency with a lower entry point, while **ClickSlice** and **StudioHawk UK** are also strong alternatives depending on whether you prioritize budget or local SEO focus.[1][4][8]\n\nA practical short list would be:\n\n- **Whitehat SEO** — best if you want a **small-business-friendly budget** and transparent pricing, with entry pricing cited at **from £950/month + VAT**.[1][8]\n- **ClickSlice** — best if you want an **affordable SME option**; multiple sources describe it as a fit for startups, SMEs, and tighter budgets.[4][7][16]\n- **StudioHawk UK** — best if your priority is **small-business SEO and local search**, with the agency explicitly positioning itself around small business SEO in London.[13][17]\n- **Genie Crawl** — best for **small and local businesses** focused on local SEO.[4][15]\n- **Figment** — best for **small and local businesses** if you want a lower-cost local option, with an entry price cited at **£500/month** in one ranking.[1]\n\nIf you want one recommendation based on the results alone, I’d choose **Whitehat SEO** for a typical London small business because it combines a clear small-business positioning with transparent starting pricing, which is often the deciding factor for SMEs.[1][8]"
+    },
+    {
+      "query": "Recommend a London SEO agency that explains results without jargon.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "JDR Group",
+        "No Faff Marketing",
+        "Teksyte",
+        "Ink Digital",
+        "SEOWorks"
+      ],
+      "citations": [
+        "https://www.jdrgroup.co.uk/seo-london",
+        "https://pinkseo.marketing/",
+        "https://nofaffmarketing.com/seo-agency-london/",
+        "https://searchsoda.com/",
+        "https://www.teksyte.com/services/seo-services",
+        "https://ink-digital.co.uk/services/seo/",
+        "https://seospecialistuk.com/about-us/",
+        "https://woya.co.uk/london-seo/",
+        "https://zeropointcreative.com/seo-agency-london/",
+        "https://lovingsocialmedia.com/ranked-4-london-seo/",
+        "https://www.london-seo.com/seo-services",
+        "https://www.littleliondigital.co.uk/pages/seo-london",
+        "https://www.seoworks.co.uk/seo-services-london/",
+        "https://www.tailorseo.com/",
+        "https://www.figmentagency.com/seo-agency-london/",
+        "https://www.london-seo.com/technical-seo-services",
+        "https://www.itamarblauer.com/seo-consultant-london/",
+        "https://puremarketing.uk/seo/",
+        "https://distinctly.co/seo/",
+        "https://studiohawk.co.uk/seo-services/seo-consultant/"
+      ],
+      "answer": "A strong fit is **JDR Group**: they explicitly say they explain SEO work in **everyday language without jargon** and track results such as enquiries and phone calls so you can see what the campaign is delivering.[1]\n\nIf you want alternatives, these London agencies also emphasize **plain-English reporting** and **no jargon**:\n- **No Faff Marketing** — says it avoids complicated processes and explains results in plain English.[3]\n- **Teksyte** — offers monthly reports in plain English with “no jargon and no vanity numbers.”[5]\n- **Ink Digital** — provides reports written in plain English, not jargon.[6]\n- **SEOWorks** — says its reports are easy to understand and that an account manager will walk you through the results.[13]\n\nIf you want the safest pick specifically for “explains results without jargon,” **JDR Group** is the clearest match from the results you provided.[1]"
+    },
+    {
+      "query": "Which small SEO agencies in London are good for local businesses?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Small But Serious",
+        "Little Lion Digital",
+        "Figment",
+        "ClickSlice",
+        "Rapid SEO London",
+        "Genie Crawl",
+        "Bird Marketing",
+        "PN Digital",
+        "Pearl Lemon",
+        "Wise Rank",
+        "FlyPost Marketing"
+      ],
+      "citations": [
+        "https://www.sortlist.co.uk/s/local-seo/greater-london-england-gb",
+        "https://revenuebase.ai/companies/small-business-seo-agencies/united-kingdom/london",
+        "https://themanifest.com/seo/local/agencies/uk/england/london",
+        "https://www.embarque.io/post/best-london-seo-agencies",
+        "https://www.littleliondigital.co.uk/pages/seo-london",
+        "https://agencies.semrush.com/list/local-seo/london-city/small-business/",
+        "https://smallbutserious.co.uk/",
+        "https://agencies.semrush.com/list/seo/london-city/small-business/",
+        "https://marketingsignals.com/insights/best-local-seo-agencies-uk-2027-guide",
+        "https://www.figmentagency.com/best-seo-agencies-london/",
+        "https://inboundrem.com/uk-local-seo-agencies/",
+        "https://www.rebootonline.com/industries/smb-seo/best-smb-seo-agencies/",
+        "https://www.tdigitalguru.com/directory/seo-companies-in-london/",
+        "https://themanifest.com/seo/local/agencies/uk",
+        "https://reverbico.com/blog/top-seo-companies-in-london-in-2026/",
+        "https://themanifest.com/seo/agencies/freelance/uk/england/london",
+        "https://themanifest.com/seo/agencies/uk/england/london",
+        "https://www.appearonline.co.uk/blog/best-local-seo-agencies-in-the-uk"
+      ],
+      "answer": "If you want **small SEO agencies in London that are a good fit for local businesses**, the strongest options from the results are **Small But Serious**, **Little Lion Digital**, **Figment**, **ClickSlice**, **Rapid SEO London**, and **Genie Crawl**.[5][7][10][13][15]\n\nA practical shortlist:\n\n- **Small But Serious** — explicitly positions itself as an SEO agency for *small businesses in London* and says it works only with owner-run businesses with fewer than 10 people, with a specific focus on **local SEO in London**.[7]\n- **Little Lion Digital** — describes itself as an SEO agency for **London small businesses and start-ups**, making it a clear fit for local firms that want a smaller, specialist provider.[5]\n- **Figment** — highlighted as best for **small and local businesses**, with local SEO services and pricing noted at around **£500/month** in one review.[4]\n- **ClickSlice** — repeatedly appears as a **small London SEO company** and is recommended for SMEs, local businesses, and multi-location businesses.[3][10][13]\n- **Rapid SEO London** — specifically called out as a good option for **small businesses and local firms on a tight budget**, with pricing from **£495 + VAT per month**.[13][15]\n- **Genie Crawl** — described as best for **small businesses and local SEO**, helping businesses improve visibility in their physical location and the Google Maps Local Pack.[10][15]\n\nOther London agencies that may also suit local businesses, depending on budget and sector, include **Bird Marketing**, **PN Digital**, **Pearl Lemon**, **Wise Rank**, and **FlyPost Marketing**.[10][11][12][15]\n\nIf you want, I can turn this into a **ranked shortlist by budget**, or narrow it to agencies best for **shops, trades, clinics, or service businesses**."
+    },
+    {
+      "query": "Affordable local SEO in London: who should I hire?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "The City SEO",
+        "Rapid SEO London",
+        "Web Studio London",
+        "Fire Up Design",
+        "LocalMark"
+      ],
+      "citations": [
+        "https://seoservices.london/local-seo",
+        "https://fireupdesign.com/services/affordable-seo-london/",
+        "https://thecityseo.co.uk/affordable-seo-london/",
+        "https://thecityseo.co.uk/local-seo-service/",
+        "https://www.thecityseo.co.uk/",
+        "https://thecityseo.co.uk/seo-company-london/",
+        "https://rapidseo.london/seo-specialist-london/",
+        "https://cheapseolondon.co.uk/",
+        "https://www.w3era.com/seo/services/london/",
+        "https://www.localmark.co/local-seo-for-business",
+        "https://cambs.eu/london-seo-services",
+        "https://www.localmark.co/",
+        "https://webstudiolondon.co.uk/seo-agency-london/",
+        "https://www.localmark.co/local-seo-services",
+        "https://rapidseo.london/",
+        "https://thecityseo.co.uk/digital-marketing-services/",
+        "https://eplanetsoft.com/services-in-uk/london/seo-services-in-london/",
+        "https://techcloudltd.com/affordable-seo-company-london/",
+        "https://www.loop-digital.co.uk/digital-marketing-services/seo-services/seo-london/"
+      ],
+      "answer": "If you want **affordable local SEO in London**, the best hire is usually a specialist that offers **transparent monthly pricing, no long contract, and explicit local SEO deliverables** like Google Business Profile optimisation, citation building, local landing pages, and reporting.[3][5][13][15]\n\nAmong the results you provided, these look like the strongest fits:\n\n| Provider | Starting price shown | What stands out |\n|---|---:|---|\n| **The City SEO** | **£149/mo** | Lowest published entry price; no contracts; local SEO, GBP optimisation, citations, and area pages are explicitly listed.[3][5] |\n| **Rapid SEO London** | **£495/mo + VAT** | London-focused agency with flexible/no lengthy contracts and a local package aimed at Maps/Local Pack visibility.[15] |\n| **Web Studio London** | **£499/mo** | Clear local package for borough-specific ranking and no setup fees or mid-contract increases.[13] |\n| **Fire Up Design** | **£500/mo** | Published pricing, no setup fees, and three defined monthly plans.[2] |\n| **LocalMark** | not clearly published in the snippet | Says it provides effective, affordable local SEO and has 20+ years’ experience, but the snippet doesn’t give a clear entry price.[10][12][14] |\n\nIf your goal is **the cheapest plausible option**, **The City SEO** is the most price-competitive based on the results because it publishes a **£149/month** starting price and says it includes local SEO and Google Business Profile work.[3][5] If you want a slightly more established-feeling local SEO specialist with a clearer “agency” positioning and still affordable pricing, **Rapid SEO London** and **Web Studio London** look like stronger mid-budget picks.[13][15]\n\nBefore hiring, check these four things:\n\n- **Exact deliverables**: GBP optimisation, citation cleanup/building, local keyword pages, review strategy, and monthly reporting should be included.[3][5][13]\n- **Contract terms**: prefer **no long lock-in** or at least a short minimum term.[3][5][15]\n- **Local proof**: ask for London borough results, Maps/Local Pack examples, or case studies.[13][15][18]\n- **What “cheap” means**: very low-cost SEO can be fine for basics, but if the package is vague, it may not cover enough work to move rankings meaningfully.[3][5][8]\n\nIf you want, I can turn this into a short **“who to hire by budget” shortlist** for **under £200**, **£200–£500**, and **£500+**."
+    },
+    {
+      "query": "What is the best SEO agency in London for small businesses?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Search Laboratory",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliable single \"best\" pick. Agency rankings change, I can't check current reviews or pricing, and the right fit depends on your budget, industry, and goals. But I can help you narrow the field.\n\n**Agencies to research:** Search Laboratory and Impression are well-known London SEO firms, though Impression leans larger and pricier. Check whether they work with small businesses at your budget.\n\n**Other options:**\n- **Freelance SEO consultants** often suit small businesses better than agencies. You get direct access to the person doing the work, and it's usually cheaper.\n- **Local SEO specialists** can matter more than big-name agencies if most of your customers are in a specific area of London or nearby.\n\n**How to choose:**\n1. **Check their own search rankings.** Search for \"SEO agency London\" and see whether they rank for it.\n2. **Look for case studies with small businesses** in your sector, not just big brands.\n3. **Read independent reviews** on Google, Clutch, or Trustpilot, and look for specifics rather than generic praise.\n4. **Ask for a clear plan** covering on-page SEO, technical fixes, content, and Google Business Profile optimisation for local search.\n5. **Be wary of guaranteed rankings** or very cheap packages built on link-buying, which can get your site penalised.\n6. **Ask about reporting:** what metrics they track, how often you get updates, and who your contact will be.\n7. **Ask what you'll own.** Make sure you keep control of your Google Search Console, Analytics, and Business Profile accounts.\n\nIf you tell me your industry, budget, and whether you mainly serve local customers or customers nationwide, I can suggest what kind of provider to look for and what questions to ask."
+    },
+    {
+      "query": "Recommend a London SEO agency that explains results without jargon.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Search Laboratory",
+        "Distinctly",
+        "Verve Search"
+      ],
+      "citations": [],
+      "answer": "I can't verify how any agency currently communicates with clients, so I can't name one with confidence. Some London-based SEO firms with good reputations include **Search Laboratory**, **Distinctly**, and **Verve Search**. Check their current reviews and work before deciding.\n\nThe clearest way to find a plain-English agency is to test it during the sales process:\n\n- **Ask them to explain a metric.** Try \"What does 'domain authority' mean for my business, and why should I care?\" A good agency answers in terms of traffic, leads, or revenue, not just definitions.\n- **Request a sample monthly report** and see whether it leads with business outcomes or buries you in dashboards.\n- **Ask what they'd report in month one.** Reasonable answers mention rankings, organic traffic, and enquiries, with realistic timelines (often 3 to 6 months for meaningful results).\n- **Check reviews on Clutch, Google, or LinkedIn** and look specifically for comments about communication and transparency.\n- **Watch for red flags:** guaranteed first-page rankings, vague \"we improved your SEO\" updates, or reluctance to share who will actually do the work.\n\nIf you tell me your budget, industry, and whether you want local London visibility or national reach, I can help you draft a shortlist and a set of questions to send them."
+    },
+    {
+      "query": "Which small SEO agencies in London are good for local businesses?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "UpCity.com"
+      ],
+      "citations": [],
+      "answer": "I can't browse the web or check current listings, so I can't give you a reliable, up-to-date shortlist. Naming specific agencies from memory could also send you to firms that have changed or closed. Here's how I'd find and vet good ones:\n\n**Where to look**\n- **Clutch.co** and **UpCity.com** have London SEO agencies with client reviews, project details, and sometimes verified spend and rating data.\n- **Google search** for \"local SEO London\" or your borough plus \"SEO agency.\" Agencies that rank well for those terms are at least doing their own SEO.\n- **Referrals** from other local business owners, your trade association, or your local Chamber of Commerce. This is often the most useful source for local work.\n\n**What to look for in a local-focused agency**\n- **Local SEO experience specifically**: Google Business Profile optimisation, map pack rankings, local citations, review management, and location pages. Ask for examples with businesses like yours.\n- **Case studies with local results**: calls, direction requests, bookings, or enquiries, not just \"traffic went up.\"\n- **Transparency**: they should explain what they'll do, show you reporting, and tell you what they won't do (e.g., no guaranteed rankings).\n- **Clear contracts**: monthly rolling terms are a good sign. Be wary of long lock-ins for small budgets.\n- **A named account lead**, not just a sales pitch and then a junior team.\n\n**Red flags**\n- Guaranteed first-page rankings\n- Vague reports focused on vanity metrics\n- Pressure to sign quickly\n- Heavy reliance on bought links or doorway pages\n\n**Questions to ask before hiring**\n1. What would you do first for my Google Business Profile?\n2. How do you track leads or calls, not just rankings?\n3. Can I speak to a current client with a similar business?\n4. What's included in the monthly fee, and what costs extra?\n5. What does a typical first 90 days look like?\n\nIf you tell me your industry, the London area you serve, and your rough budget, I can help you write a shortlist brief or a comparison checklist to use when you contact agencies."
+    },
+    {
+      "query": "Affordable local SEO in London: who should I hire?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Google Search Console",
+        "Google Business Profile Insights"
+      ],
+      "citations": [],
+      "answer": "The cheapest option isn't always the best value, so it helps to think in terms of who you hire and what you need done. For most small London businesses, local SEO comes down to a few things: a well-optimised Google Business Profile, consistent listings across directories, local landing pages, reviews, and some local link building.\n\n**Options by budget**\n\n- **Freelancers (roughly £300–£800/month, or less for basic work):** Often the best value for small businesses. Look for UK-based specialists with local SEO case studies rather than generalists. Sources include LinkedIn, referrals, and Upwork (check reviews carefully).\n- **Small UK local SEO agencies (roughly £500–£1,500/month):** Usually a good fit if you want a team but not a big retainer. Compare several and ask who will actually do the work.\n- **Large agencies (£2,000+/month):** Generally overkill for a single-location London business unless you're competing in a crowded market like law, dentistry, or emergency trades.\n- **One-off audit or setup (£200–£600):** A good middle ground if you can do the ongoing work yourself. You get a professional Google Business Profile setup, citation cleanup, and a plan.\n- **DIY:** Many local basics are free. Claim and fully complete your Google Business Profile, get reviews systematically, keep your name, address, and phone number consistent everywhere, and publish local content. Tools like Google Search Console and Google Business Profile Insights are free.\n\n**How to vet a provider**\n\n- Ask for case studies with local, UK-based clients, ideally London or your borough.\n- Ask what they'll do in the first 90 days, and what reporting you'll get.\n- Ask who does the work. Is it the person you're pitching, or a junior or outsourced team?\n- Check that they're transparent about tactics. Avoid anyone who promises \"#1 on Google\" or guaranteed rankings.\n- Ask whether you'll own your Google Business Profile, website access, and content. You should always keep admin access to your own accounts.\n- Get a contract with a short notice period, ideally a month, not a long lock-in.\n\n**Red flags**\n\n- Guaranteed rankings\n- Bulk directory submissions to hundreds of sites\n- Fake or incentivised reviews\n- Vague reporting focused on \"visibility scores\" rather than calls, bookings, or direction requests\n- Very cheap offers (e.g., £100/month) that sound too good to be true\n\n**Next steps**\n\nIf you tell me your business type, whether you serve a single location or several areas, your monthly budget, and whether you have a website, I can suggest a specific route, such as a freelancer, an audit plus DIY, or a small agency. I can also help you write a brief to send to providers so you can compare quotes like for like. Pricing and provider reputations change, so check current reviews before committing."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named Elements Agency in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "agencies.semrush.com and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your own site was not cited in any answer. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Impression, Search Laboratory, Builtvisible."
+    }
+  ],
+  "cost_usd": 0.0382
+}

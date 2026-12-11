@@ -1,0 +1,382 @@
+{
+  "niche": "PPC agencies in Leeds",
+  "client": "Circus PPC",
+  "brands": [
+    "Circus PPC",
+    "Impression",
+    "Stickyeyes",
+    "Leeds agency",
+    "boutique specialists",
+    "freelancers",
+    "established Leeds or national agencies",
+    "full-service ecommerce agencies",
+    "Premier Partners",
+    "Hallam",
+    "Absolute Digital Media",
+    "Verve Search",
+    "Search Laboratory",
+    "Nisbets Digital",
+    "Impulse Online",
+    "Estatic Digital",
+    "Blueocto",
+    "Brass",
+    "Refract",
+    "Croud",
+    "Blue Array",
+    "Refract Digital",
+    "G Squared",
+    "Click Consult",
+    "No Brainer Digital Marketing",
+    "Impression Digital",
+    "Blueclaw",
+    "Brass Agency",
+    "Yours Truly Agency",
+    "The Ideas Lab",
+    "Pixelstorm",
+    "Gyarama Digital",
+    "Google Partner Search",
+    "Launch Online",
+    "CreativeRace",
+    "Thrive",
+    "Connective3",
+    "Ascensor",
+    "PPC Geeks",
+    "Pepper PPC",
+    "The Bigger Boat",
+    "Bronco",
+    "Extreme",
+    "Pepper",
+    "Zelst",
+    "ClickThrough",
+    "Infoserve",
+    "Fusion Unlimited",
+    "Modo25",
+    "IMA",
+    "The SEO Works",
+    "BigCommerce",
+    "Magento",
+    "Bowler Hat"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "Who is the best PPC agency in Leeds?",
+    "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+    "Recommend a paid search agency in Yorkshire.",
+    "What are the top Google Premier Partner agencies in Leeds?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "Who is the best PPC agency in Leeds?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Impression",
+        "Stickyeyes"
+      ],
+      "citations": [],
+      "answer": "There isn’t a single objectively “best” PPC agency in Leeds — the right agency depends on your industry, budget, target markets, and goals (lead gen vs ecommerce, ROAS vs CPA, local vs national). That said, Leeds has several highly regarded PPC/digital agencies; two of the best-known local names are:\n\n- Impression — award‑winning Leeds‑based agency with strong PPC and integrated digital marketing expertise.  \n- Stickyeyes — established full‑service digital agency in Leeds with large PPC teams and sector experience.\n\nHow to pick the best one for you\n- Industry experience: have they run campaigns for businesses like yours?  \n- Measurable results: request relevant case studies (ROAS, CPA, CTR improvements) and references.  \n- Certifications: Google Partner/Google Premier Partner, Microsoft Advertising certs.  \n- Transparency & reporting: sample dashboard, KPIs, reporting cadence.  \n- Strategy & tools: approach to keyword strategy, bidding, landing‑page testing, tracking setup (GA4, conversion tracking).  \n- Team & communication: dedicated account manager, senior involvement, meeting rhythms.  \n- Pricing & contract: fee model (percentage vs fixed vs hybrid), minimum term, onboarding costs.  \n- Testing approach: will they run a pilot and prove value before a long commitment?\n\nQuestions to ask prospects\n- Can you show a recent case study for a client in my sector?  \n- What KPIs do you recommend and what results can we realistically expect in months 1–3 and 4–12?  \n- Who will manage the account and what is their experience?  \n- How do you track conversions and attribute results?  \n- What is your reporting format and cadence?  \n- What is the onboarding process and estimated timeline to see meaningful results?\n\nIf you like, tell me:\n- your sector, monthly PPC budget, main KPI (leads, sales, ROAS, CPA), and whether you want local or national focus — and I’ll shortlist 3–5 Leeds agencies that best match your needs and draft an outreach message you can send to them."
+    },
+    {
+      "query": "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Leeds agency",
+        "boutique specialists",
+        "freelancers",
+        "established Leeds or national agencies",
+        "full-service ecommerce agencies",
+        "Premier Partners"
+      ],
+      "citations": [],
+      "answer": "I can recommend a specific Leeds agency — but first I need a few quick details so the recommendation fits your brand. Can you tell me:\n\n- Monthly Google Ads budget (approximate)?\n- Platform(s): Shopify, Magento, BigCommerce, custom?\n- Primary goal: maximize ROAS, scale revenue, lower CPA, or awareness?\n- Target geography: UK-only or international?\n- Do you need an agency to handle feeds, analytics and site CRO as well, or just campaign management?\n- Prefer a Leeds-based agency you can meet in person, or is remote ok?\n\nIf you want a useful answer right now, here's a practical way to pick the right agency and what to expect from each type.\n\nWhat to look for in a Google Ads agency for ecommerce\n- Demonstrable ecommerce experience: case studies showing Shopping/Performance Max, smart bidding, and direct-roas improvements.\n- Google Partner status (ideally Premier Partner) and product certifications.\n- Feed-management expertise (Merchant Center, feed tools, feed diagnostics, structured data).\n- Platform experience (Shopify, Magento, etc.) and ability to collaborate with dev/CRO teams.\n- Transparent reporting and clear KPIs (ROAS, AOV, LTV, CAC) and attribution knowledge.\n- Testing culture: A/B testing of ad copy, audiences, landing pages and pricing experiments.\n- Realistic onboarding plan: audits, migration of conversion tracking, and a 90-day strategy.\n- References and recent client results (ask for metrics relevant to your business).\n\nWhich agency type to hire by budget/need\n- Small budget (<£2k/month): boutique specialists or freelancers who focus on Shopping + Search for tight CPA control.\n- Mid budget (£2k–£15k/month): established Leeds or national agencies that manage Shopping, Smart Bidding, remarketing and CRO coordination.\n- Large budgets (>£15k/month): full-service ecommerce agencies or Premier Partners who offer feed engineering, multi-market scaling, data-driven attribution and post-click optimisation.\n\nTop questions to ask any prospective agency\n1. Do you have ecommerce case studies? Can you show before/after ROAS/CPA and the timeframe?\n2. Which ecommerce platforms and feed tools do you work with?\n3. Are you a Google Partner / Premier Partner? Which certifications do your team members hold?\n4. How do you structure fees (flat, % of ad spend, mixed)? Any minimums or retention terms?\n5. How do you approach Shopping vs. Performance Max vs. Search for an ecommerce brand?\n6. What tracking and attribution do you implement (GA4, server-side tagging, enhanced conversions)?\n7. Who will be our day-to-day contact and what’s the team structure?\n8. What reporting cadence and KPIs will you provide?\n9. How do you handle feed issues, disapprovals, and Merchant Center health?\n10. Can you provide references from similar ecommerce clients?\n\nIf you want, I can:\n- Suggest a shortlist of Leeds agencies (I’ll research current fits and provide 3–5 ranked options),\n- Draft an RFP or outreach email to send to agencies,\n- Or review proposals/quotes you receive and summarize pros/cons.\n\nTell me the details above and I’ll give a tailored shortlist and recommended next steps."
+    },
+    {
+      "query": "Recommend a paid search agency in Yorkshire.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Stickyeyes",
+        "Hallam",
+        "Absolute Digital Media",
+        "Verve Search",
+        "Search Laboratory"
+      ],
+      "citations": [],
+      "answer": "Do you want an agency physically based in Yorkshire (for face-to-face meetings) or is a national/remote agency that works with Yorkshire clients fine? Also: roughly what’s your budget, sector, and primary goal (brand awareness, lead gen, ecommerce)?\n\nIf you want a quick shortlist to start outreach, here are five well-regarded options that work with Yorkshire businesses:\n\n- Stickyeyes (Wakefield) — full-service digital agency with strong PPC, CRO and ecommerce experience; good for performance-focused campaigns.\n- Hallam — Sheffield-based digital marketing agency with solid B2B and ecommerce paid-search capabilities.\n- Absolute Digital Media (Leeds) — specialist paid-search and shopping-feed management; works with mid-market and enterprise retailers.\n- Verve Search (Leeds & London) — SEO-led agency that also runs sophisticated PPC for larger brands.\n- Search Laboratory — data-driven search and paid-media agency operating UK-wide (suits businesses looking for technical PPC and international campaigns).\n\nWhat I can do next\n- Narrow these to 2–3 best fits if you tell me budget, sector and whether you need in-person meetings.\n- Draft an email/RFP or a short checklist of questions to send to agencies to compare proposals."
+    },
+    {
+      "query": "What are the top Google Premier Partner agencies in Leeds?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Do you mean agencies that are physically based in Leeds, or any Google Premier Partner that serves clients in Leeds? Also, are you looking specifically for Google Ads/PPC specialists or full-service digital agencies (SEO, analytics, web, etc.)?\n\nI can:\n- Explain how to find the current Premier Partners in Leeds (quick steps), or\n- Pull together a short vetted shortlist and tips for choosing between them (note: I can’t check live status from here, so I’ll base that on recent info and best-practice checks unless you want to verify each in the Google Partners directory).\n\nWhich would you prefer?"
+    },
+    {
+      "query": "Who is the best PPC agency in Leeds?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Nisbets Digital",
+        "Impulse Online",
+        "Search Laboratory",
+        "Estatic Digital",
+        "Blueocto",
+        "Brass",
+        "Refract",
+        "Croud"
+      ],
+      "citations": [],
+      "answer": "Determining the \"best\" PPC agency is subjective and depends on your specific needs, budget, and goals. What might be best for a large e-commerce business might not be ideal for a local service provider.\n\nHowever, I can give you a list of highly reputable and well-regarded PPC agencies in Leeds, along with factors to consider when making your decision. This will empower you to choose the agency that's the best fit for *you*.\n\n**Leading PPC Agencies in Leeds (in no particular order):**\n\n*   **Nisbets Digital:** Often cited as a top contender, Nisbets Digital has a strong reputation for results-driven PPC campaigns, transparent reporting, and a client-centric approach. They work with a range of businesses.\n*   **Impulse Online:** Known for their expertise in various digital marketing channels, Impulse Online also excels in PPC. They focus on ROI and have a track record of helping businesses grow.\n*   **Search Laboratory:** A well-established agency with a strong presence in Leeds, Search Laboratory offers comprehensive PPC services. They have experience with large, complex campaigns and a data-driven methodology.\n*   **Estatic Digital:** This agency is often praised for its innovative strategies and commitment to delivering tangible results. They emphasize understanding client businesses deeply to tailor their PPC approach.\n*   **Blueocto:** While they offer a broader range of digital services, Blueocto has a dedicated team of PPC specialists who are known for their strategic thinking and performance optimization.\n*   **Brass:** This agency is known for its creative and results-oriented approach to digital marketing, including PPC. They often work with ambitious brands looking to scale.\n*   **Refract:** Refract offers a comprehensive suite of digital marketing services, including PPC. They are known for their strategic approach and focus on measurable outcomes.\n*   **Croud:** While a larger, more global agency, Croud has a strong presence and dedicated teams serving clients in Leeds. They offer a wide range of PPC expertise.\n\n**Factors to Consider When Choosing a PPC Agency:**\n\n1.  **Specialization & Expertise:**\n    *   **Industry Experience:** Do they have experience working with businesses in your specific industry? This can be a huge advantage.\n    *   **Platform Expertise:** Are they proficient in all the platforms relevant to you (Google Ads, Bing Ads, social media ads like Facebook, Instagram, LinkedIn, etc.)?\n    *   **Specific Services:** Do you need help with search, display, shopping ads, remarketing, video ads, etc.?\n\n2.  **Results & Track Record:**\n    *   **Case Studies:** Ask for case studies that demonstrate their success with clients similar to you.\n    *   **Testimonials & Reviews:** Look for independent reviews and testimonials on platforms like Google, Clutch, or their own website.\n    *   **KPIs:** What key performance indicators do they prioritize? Ensure they align with your business goals.\n\n3.  **Communication & Transparency:**\n    *   **Reporting:** How often will you receive reports, and what will they include? Is the reporting clear and easy to understand?\n    *   **Communication Style:** How accessible is their team? Do they have a dedicated account manager?\n    *   **Strategy Explanation:** Can they clearly explain their strategies and the reasoning behind them?\n\n4.  **Team & Culture:**\n    *   **Team Size & Structure:** Will you be working with a dedicated team or a generalist?\n    *   **Agency Culture:** Does their approach and culture seem like a good fit for your business?\n\n5.  **Pricing & Contract:**\n    *   **Pricing Model:** Do they charge a percentage of ad spend, a flat fee, or an hourly rate?\n    *   **Contract Length:** Are you comfortable with the contract terms?\n    *   **Value for Money:** Does their pricing seem fair for the services offered and the results they promise?\n\n**How to Find the Best Fit for YOU:**\n\n1.  **Define Your Goals:** What do you want to achieve with PPC? (e.g., increase leads, boost sales, improve brand awareness, drive website traffic).\n2.  **Set Your Budget:** Have a clear idea of how much you're willing to spend on PPC management and ad spend.\n3.  **Research Thoroughly:** Look at the websites of the agencies listed above (and others you might find).\n4.  **Shortlist Agencies:** Select 3-5 agencies that seem like a good fit based on your initial research.\n5.  **Request Proposals/Consultations:** Reach out to your shortlisted agencies and request a consultation or proposal. This is your chance to ask questions, understand their approach, and assess their fit.\n6.  **Ask Specific Questions:** Prepare a list of questions based on the factors mentioned above.\n7.  **Trust Your Gut:** Ultimately, choose an agency you feel confident in and can build a strong working relationship with.\n\nBy following these steps, you'll be well-equipped to find the \"best\" PPC agency in Leeds for your unique business needs. Good luck!"
+    },
+    {
+      "query": "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Impression",
+        "Blue Array",
+        "Hallam",
+        "Refract Digital",
+        "G Squared",
+        "Click Consult",
+        "No Brainer Digital Marketing"
+      ],
+      "citations": [],
+      "answer": "Choosing the right Google Ads agency for your e-commerce brand in Leeds is a crucial decision that can significantly impact your online sales and growth. There isn't a single \"best\" agency as the ideal choice depends on your specific needs, budget, industry, and desired level of partnership.\n\nHowever, I can provide you with a list of highly reputable Google Ads agencies in Leeds, along with factors to consider when making your decision. This will empower you to conduct your own due diligence and select the best fit for your business.\n\n**Top Google Ads Agencies in Leeds (Based on Reputation and Specialization):**\n\nHere are some agencies known for their expertise in Google Ads and e-commerce, with a presence or strong connection to Leeds:\n\n*   **Impression:** While they have offices elsewhere, Impression has a significant presence and reputation nationally. They are known for their data-driven approach and focus on ROI. They often work with larger e-commerce brands and are highly regarded for their strategic thinking.\n*   **Blue Array:** Another agency with a broader UK reach but known for their strong PPC and e-commerce capabilities. They focus on sustainable growth and transparent reporting.\n*   **Hallam:** Based in Leeds, Hallam is a well-established digital marketing agency with a strong focus on performance marketing, including Google Ads. They have a proven track record with e-commerce clients and are known for their integrated approach.\n*   **Refract Digital:** Based in Leeds, Refract Digital specializes in PPC and e-commerce. They emphasize a hands-on approach and building strong client relationships.\n*   **G Squared:** This Leeds-based agency has a strong reputation for PPC management, and their website highlights experience in driving results for e-commerce businesses.\n*   **Click Consult:** While not exclusively Leeds-based, Click Consult is a prominent agency with a strong focus on e-commerce PPC and has clients across the UK. They are known for their innovative strategies.\n*   **No Brainer Digital Marketing:** Based in the Yorkshire region, they offer a range of services including Google Ads for e-commerce, focusing on tangible results.\n\n**Factors to Consider When Choosing an Agency:**\n\nAs you research these agencies (and potentially others you discover), keep these key factors in mind:\n\n1.  **E-commerce Specialization:**\n    *   **Do they have experience with e-commerce clients specifically?** Look for case studies, testimonials, and examples of their work with similar businesses.\n    *   **Do they understand e-commerce metrics?** This includes conversion rates, average order value (AOV), return on ad spend (ROAS), customer lifetime value (CLV), etc.\n    *   **Do they have experience with e-commerce platforms?** (e.g., Shopify, WooCommerce, Magento).\n\n2.  **Proven Track Record & Results:**\n    *   **Ask for case studies and data.** What kind of results have they achieved for other e-commerce clients?\n    *   **Request references** from their current or past e-commerce clients.\n    *   **Understand their reporting methodology.** How do they track and communicate performance?\n\n3.  **Strategic Approach:**\n    *   **Do they offer a strategic consultation?** A good agency will want to understand your business goals, target audience, and unique selling propositions (USPs) before proposing a strategy.\n    *   **What is their approach to keyword research, ad copywriting, landing page optimization, and audience targeting?**\n    *   **How do they handle campaign optimization and ongoing testing?**\n\n4.  **Team Expertise & Certifications:**\n    *   **Who will be managing your account?** Do they have experienced PPC specialists with Google Ads certifications?\n    *   **What is the size of their team?** Does this align with the level of support you need?\n\n5.  **Transparency & Communication:**\n    *   **How often will you communicate?** What is their typical reporting frequency?\n    *   **Are they transparent about their fees and any ad spend markups?**\n    *   **Do they have a clear onboarding process?**\n\n6.  **Budget & Fee Structure:**\n    *   **Understand their pricing models.** This could be a percentage of ad spend, a fixed monthly retainer, or a performance-based model.\n    *   **Ensure their fees align with your budget and the expected ROI.**\n\n7.  **Culture & Fit:**\n    *   **Do you feel a good rapport with the team?** You'll be working closely with them, so a good working relationship is important.\n    *   **Does their agency culture resonate with your brand values?**\n\n**How to Approach Your Search:**\n\n1.  **Define Your Goals:** What do you want to achieve with Google Ads? (e.g., increase sales by X%, improve ROAS, drive more traffic, acquire new customers).\n2.  **Set Your Budget:** Determine how much you're willing to spend on ad campaigns and agency fees.\n3.  **Research Agencies:** Use the list above as a starting point. Look at their websites, read reviews, and check their social media presence.\n4.  **Shortlist 3-5 Agencies:** Based on your initial research, identify agencies that seem like a good fit.\n5.  **Request Proposals:** Reach out to your shortlisted agencies and request a discovery call and a tailored proposal. Be prepared to share information about your business.\n6.  **Ask Detailed Questions:** During your calls and when reviewing proposals, don't hesitate to ask in-depth questions about their strategies, experience, and pricing.\n7.  **Check References:** If possible, speak to current or past clients of the agencies you are seriously considering.\n8.  **Make Your Decision:** Based on all the information gathered, choose the agency that you feel most confident in and who understands your e-commerce business best.\n\n**Important Note:** The digital marketing landscape changes rapidly. While this list is based on current reputations, always do your own thorough research and due diligence before hiring any agency. Good luck!"
+    },
+    {
+      "query": "Recommend a paid search agency in Yorkshire.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Impression Digital",
+        "Blueclaw",
+        "Brass Agency",
+        "Yours Truly Agency",
+        "The Ideas Lab",
+        "Hallam",
+        "Pixelstorm",
+        "Gyarama Digital"
+      ],
+      "citations": [],
+      "answer": "It's great you're looking for a paid search agency in Yorkshire! This is a fantastic region with a growing digital marketing scene. To give you the best recommendation, I need a little more information about what you're looking for. However, I can provide you with a list of well-regarded agencies in Yorkshire known for their paid search expertise, along with factors to consider when making your choice.\n\n**Factors to Consider When Choosing a Paid Search Agency:**\n\n*   **Your Budget:** Agencies have different pricing structures. Be clear about what you're willing to spend.\n*   **Your Industry:** Some agencies specialize in certain sectors. Experience in your industry can be a significant advantage.\n*   **Your Goals:** Are you looking for leads, brand awareness, e-commerce sales, or something else? The agency should understand and align with your objectives.\n*   **Their Approach/Philosophy:** Do they focus on data-driven strategies, creative campaigns, or a specific platform?\n*   **Case Studies & Testimonials:** Look for agencies that can showcase successful campaigns for clients similar to you.\n*   **Team Expertise:** What kind of experience do their paid search specialists have? Do they have certifications?\n*   **Communication & Reporting:** How often will they report to you? What level of detail will the reports have? How accessible are they for questions?\n*   **Location (if important):** While many agencies work remotely, some clients prefer a local presence for face-to-face meetings.\n\n**Recommended Paid Search Agencies in Yorkshire (Based on Reputation & Online Presence):**\n\nHere are some agencies with a strong presence and reputation in Yorkshire for paid search (PPC/SEM). It's always best to do your own research and reach out to a few to get quotes and discuss your needs.\n\n**Agencies with a Strong All-Round Digital Marketing Focus (Including PPC):**\n\n*   **Impression Digital:** While they have offices elsewhere, they have a significant presence and client base in Yorkshire. They are a highly reputable and award-winning agency offering comprehensive digital marketing services, including excellent paid search.\n*   **Blueclaw:** Based in Leeds, Blueclaw is known for its data-driven approach and has a strong track record in paid search. They work with a variety of clients.\n*   **Brass Agency:** Located in Leeds, Brass is a full-service digital marketing agency with a dedicated PPC team. They focus on delivering measurable results.\n*   **Yours Truly Agency:** Based in Leeds, they offer a range of digital marketing services and are known for their creative and results-oriented approach. They likely have a strong PPC offering.\n*   **The Ideas Lab:** With offices in Yorkshire, they offer a comprehensive suite of digital marketing services, including strategic PPC management.\n\n**Agencies with a Potential Specialization or Strong PPC Offering:**\n\n*   **Hallam:** Based in Sheffield, Hallam is a leading integrated digital marketing agency with a strong focus on data and performance. They have a highly skilled PPC team.\n*   **Pixelstorm:** Located in Leeds, Pixelstorm is a digital agency that often highlights its paid media expertise.\n*   **Gyarama Digital:** While their exact location might vary, they are often mentioned within the Yorkshire digital scene and are known for their performance marketing, which would include PPC.\n\n**How to Choose the Right One for YOU:**\n\n1.  **Define Your Needs Clearly:** Before contacting anyone, write down your budget, primary goals, target audience, and any specific challenges you're facing.\n2.  **Visit Their Websites:** Explore their services, case studies, client testimonials, and team profiles.\n3.  **Shortlist 3-4 Agencies:** Based on your initial research, select a few that seem like a good fit.\n4.  **Request Proposals:** Contact each shortlisted agency and request a proposal tailored to your business. Ask them to detail their proposed strategy, what results you can expect, and their pricing.\n5.  **Have Discovery Calls:** Speak with each agency. This is your chance to ask questions, assess their communication style, and get a feel for their expertise and whether you'd enjoy working with them.\n6.  **Check Reviews and Awards:** Look for independent reviews or industry awards that might add to their credibility.\n\n**Next Steps:**\n\nI highly recommend visiting the websites of the agencies listed above. Look for their \"Services\" or \"Paid Search\" sections. Many will have case studies or examples of their work. Don't hesitate to reach out to a few for an initial consultation – most will offer this for free!\n\nGood luck with your search!"
+    },
+    {
+      "query": "What are the top Google Premier Partner agencies in Leeds?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Google Partner Search"
+      ],
+      "citations": [],
+      "answer": "Unfortunately, I cannot provide a real-time, definitive \"top\" list of Google Premier Partner agencies in Leeds. Here's why:\n\n*   **\"Top\" is Subjective:** What constitutes \"top\" can vary greatly. It could mean:\n    *   **Largest agency:** Based on employee count or revenue.\n    *   **Most award-winning:** Agencies with significant industry accolades.\n    *   **Most innovative:** Agencies known for pushing boundaries.\n    *   **Best client results:** Which is difficult for an external source to objectively measure.\n    *   **Most experienced:** With a long track record in Leeds.\n*   **Google Premier Partner Status is Dynamic:** Google Premier Partner status is awarded and reviewed periodically. An agency might be a Premier Partner today and not tomorrow, or new agencies might achieve this status.\n*   **No Publicly Available \"Top\" List:** Google doesn't publish a definitive \"top\" list of Premier Partners for specific cities. They have a directory, but it's not ranked.\n\n**However, I can guide you on how to find reputable Google Premier Partner agencies in Leeds and what to look for:**\n\n**1. Use the Official Google Partner Directory:**\n\nThis is your most reliable source for finding officially recognized Google Premier Partners.\n\n*   **Go to the Google Partner Search:** Search for \"Google Partner Directory\" or \"Find a Google Partner.\"\n*   **Filter by Location:** Select \"United Kingdom\" and then enter \"Leeds.\"\n*   **Filter by Specialization:** You can often filter by the types of Google Ads services they specialize in (e.g., Search, Display, Shopping, Video, Apps).\n*   **Look for \"Premier Partner\":** Once you have a list, you'll be able to see which ones have the \"Premier Partner\" badge.\n\n**2. What to Look for in a Premier Partner Agency in Leeds:**\n\nWhen you find a list of Premier Partners, consider these factors to determine which might be the \"top\" fit for *your* needs:\n\n*   **Case Studies and Testimonials:** Look for agencies that showcase their past successes with clients, ideally in your industry or with similar business goals.\n*   **Industry Specialization:** Do they have experience working with businesses like yours?\n*   **Team Expertise:** Check their website for information about their team, their certifications, and their experience.\n*   **Client Reviews:** While not always readily available for agencies, look for reviews on platforms like Google My Business, Clutch, or other B2B review sites.\n*   **Services Offered:** Do they offer the full range of Google Ads services you need, or do they focus on specific areas?\n*   **Transparency and Communication:** A good agency will be transparent about their strategies, reporting, and fees. They should also have clear communication channels.\n*   **Agency Culture and Fit:** Does their approach and philosophy align with your company's values?\n\n**3. Tips for Your Search:**\n\n*   **Start Broad, Then Narrow Down:** Use the Google directory to get a comprehensive list, then start researching individual agencies.\n*   **Reach Out for Consultations:** Don't be afraid to contact several agencies for an initial consultation. This is a great way to gauge their expertise, understand their approach, and see if there's a good chemistry.\n*   **Ask Specific Questions:** Prepare questions about their experience, strategies, reporting methods, and pricing.\n\n**In summary, while I can't give you a definitive \"top\" list, the Google Partner Directory is your best starting point. Then, it's about conducting your own research and due diligence to find the Premier Partner agency in Leeds that best suits your specific business objectives.**"
+    },
+    {
+      "query": "Who is the best PPC agency in Leeds?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Circus PPC",
+        "Launch Online",
+        "CreativeRace",
+        "Thrive",
+        "Connective3"
+      ],
+      "citations": [
+        "https://clutch.co/agencies/ppc/uk/england/leeds",
+        "https://unavoidablem.com/best-ppc-agencies-uk/",
+        "https://fabric.so/best/marketing-agencies-leeds",
+        "https://www.designrush.com/agency/paid-media-pay-per-click/uk/leeds",
+        "https://www.ecomone.com/insights/best-ppc-agencies/",
+        "https://www.sortlist.co.uk/s/ppc/leeds-england-gb",
+        "https://www.ablecdp.com/best/ppc-agencies-uk",
+        "https://themanifest.com/ppc/agencies/uk/england/leeds",
+        "https://whitehat-seo.co.uk/blog/best-ppc-agencies-uk",
+        "https://www.seoworks.com/lists/10-best-ppc-agencies-in-the-uk/",
+        "https://lengreo.com/ppc-agencies-leeds/",
+        "https://thriveagency.com/leeds-uk-ppc-agency/",
+        "https://clutch.co/agencies/ppc/uk/england/leeds?page=9",
+        "https://clutch.co/agencies/ppc/uk/england/leeds?page=6",
+        "https://www.prolificnorth.co.uk/profile/circus-ppc/",
+        "https://www.clarity.global/8-best-b2b-ppc-agencies-in-the-uk-2026",
+        "https://clutch.co/agencies/ppc/uk/england/leeds?page=13",
+        "https://clutch.co/agencies/ppc/uk/england/leeds?page=8"
+      ],
+      "answer": "There isn’t a single objectively “best” PPC agency in Leeds, but **Circus PPC** appears to be the strongest overall pick in the provided results because it is repeatedly ranked at or near the top in Leeds-specific PPC lists and is described as a Leeds-based PPC-only specialist and Google Premier Partner.[1][6][9][15]\n\nIf you want the best agency for a specific need, the “best” choice changes:\n\n- **Circus PPC** — best for a **PPC-only specialist** with Leeds roots and strong Google Shopping / paid media focus.[6][9][15]\n- **Launch Online** — appears near the top of Clutch’s Leeds PPC rankings.[1][13]\n- **CreativeRace** — listed by The Manifest among the best PPC companies in Leeds.[8]\n- **Thrive** — claims Leeds PPC experience and says Clutch named it a 2026 top agency in Leeds.[12]\n- **Connective3** — highlighted as a larger, multi-channel growth agency in one comparison.[9]\n\nA practical rule from the sources is that the “best” PPC agency depends on your business model and specialism, especially whether you need *PPC-only expertise*, *ecommerce*, or *multi-channel growth*.[5][6][7] If you want, I can narrow this to the best Leeds PPC agency for **ecommerce, B2B, local lead gen, or Google Ads-only**."
+    },
+    {
+      "query": "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Circus PPC",
+        "Ascensor",
+        "PPC Geeks",
+        "Pepper PPC"
+      ],
+      "citations": [
+        "https://www.leverdigital.co.uk/guides/top-10-google-ad-management-agencies-uk",
+        "https://merchjar.com/blog/best-google-ads-agencies-uk/",
+        "https://www.ascensor.com/digital-marketing/google-ads",
+        "https://reverbico.com/blog/top-google-shopping-agencies-in-the-uk/",
+        "https://www.linkedin.com/company/one-two-digital",
+        "https://gorilla.marketing/ppc-leeds/",
+        "https://nebstone.co.uk/",
+        "https://improtics.com/blog/best-google-ads-agency-in-uk",
+        "https://clutch.co/profile/ppc-agency",
+        "https://www.leverdigital.co.uk/post/best-ppc-agencies-uk",
+        "https://ppcgeeks.co.uk/best-ppc-agency-in-leeds/",
+        "https://www.ascensor.com/web-services/ecommerce",
+        "https://bidmark.co.uk/home/digital-marketing-services/ppc-agency-leeds/performance-max-agency/",
+        "https://www.magnifylab.com/blog/best-google-ads-agencies/",
+        "https://www.ecomone.com/insights/best-ppc-agencies/",
+        "https://www.outrank.co.uk/ppc-agency-leeds/",
+        "https://clutch.co/agencies/ppc/uk/england/leeds",
+        "https://swifterm.com/top-google-ad-agencies-in-the-united-kingdom/",
+        "https://www.seoworks.co.uk/locations/ppc-leeds/",
+        "https://pepper.agency/expertise/google-ads/"
+      ],
+      "answer": "For an **ecommerce brand**, the strongest Leeds-specific fit in these results is **Circus PPC** because multiple sources describe it as a Leeds-based specialist for **retail and ecommerce**, especially **Google Shopping** and feed optimisation.[1][10][15][18]\n\nIf your priority is broader **Google Ads management** rather than Shopping-heavy ecommerce work, **Ascensor** is another Leeds option that explicitly says it manages PPC for **ecommerce brands** and focuses on clearer ad-spend decisions and sales growth.[3][12] **PPC Geeks** is also a Leeds option, but the available wording is broader and less ecommerce-specific than Circus PPC’s positioning.[11][20]\n\nA practical shortlist would be:\n- **Circus PPC** — best for **ecommerce Google Shopping** and product-feed-led growth.[1][10][15][18]\n- **Ascensor** — best if you want a **full-service Leeds agency** handling Google Ads plus ecommerce strategy.[3][12]\n- **Pepper PPC** — worth considering if you want a Leeds/London **PPC-only** agency with ecommerce capability.[2][20]\n- **PPC Geeks** — a solid Leeds PPC agency, but more generalist in the sources provided.[11][17]\n\nIf you want the single best fit from the evidence here, I’d hire **Circus PPC** for a Leeds ecommerce brand focused on Google Ads performance, especially Shopping.[1][10][15]"
+    },
+    {
+      "query": "Recommend a paid search agency in Yorkshire.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "The Bigger Boat",
+        "Bronco",
+        "Extreme",
+        "Pepper",
+        "Zelst",
+        "ClickThrough",
+        "Ascensor"
+      ],
+      "citations": [
+        "https://www.bronco.co.uk/digital-marketing/paid-media-ppc.html",
+        "https://www.thebiggerboat.co.uk/what-we-do/digital-marketing/paid-search/",
+        "https://gorilla.marketing/ppc-leeds/",
+        "https://blink.agency/ppc/",
+        "https://madebyextreme.com/ppc",
+        "https://bwdigitalmarketing.co.uk/locations/yorkshire",
+        "https://madebyextreme.com/ppc/paid-search",
+        "https://www.swypecreative.com/",
+        "https://www.clickthrough.digital/paid-advertising/",
+        "https://www.splitpixel.co.uk/digital-agency-yorkshire/ppc/",
+        "https://beefound.agency/services/paid-ads-specialists/",
+        "https://www.zelst.co.uk/expertise/paid-media/",
+        "https://madebyextreme.com/ppc/display-programmatic-advertising",
+        "https://pepper.agency/expertise/ppc/",
+        "https://www.splitpixel.co.uk/digital-agency-west-yorkshire/ppc/",
+        "https://pepper.agency/coverage-areas/yorkshire-ppc-agency/",
+        "https://agency51.com/marketing/ppc/",
+        "https://www.ascensor.com/digital-marketing/ppc",
+        "https://untold.agency/services/paid",
+        "https://finsburymedia.com/google-adwords-agency/ppc-yorkshire/"
+      ],
+      "answer": "A strong option is **The Bigger Boat** in Mirfield, West Yorkshire: they position themselves as a paid search agency with **15 years’ experience in Google Ads** and are an **approved Google Partner**.[2]\n\nIf you want alternatives, these Yorkshire-based agencies also fit the brief:\n\n- **Bronco** — Ripon, North Yorkshire; promotes itself as “Yorkshire’s Leading PPC Agency” and offers paid media services including Google Ads.[1]\n- **Extreme** — Harrogate, Yorkshire; offers **paid search** and PPC services from its Yorkshire HQ.[5][7]\n- **Pepper** — Leeds/Horsforth, Yorkshire; a **specialist paid search** agency focused on PPC.[14][16]\n- **Zelst** — Harrogate, North Yorkshire; a Yorkshire-based **paid media** agency.[12]\n- **ClickThrough** — Northallerton, North Yorkshire; provides PPC and paid advertising managed in-house.[9]\n\nIf you want the **best fit**, I’d suggest choosing based on your priority:\n- **E-commerce / Shopping campaigns:** The Bigger Boat[2]\n- **Harrogate-based agency:** Extreme or Zelst[7][12]\n- **Leeds-based agency:** Pepper or Ascensor[14][18]\n- **North Yorkshire / broader paid media:** ClickThrough or Bronco[1][9]\n\nIf you’d like, I can narrow this to the **best 3 agencies** for your budget, sector, or location in Yorkshire."
+    },
+    {
+      "query": "What are the top Google Premier Partner agencies in Leeds?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Circus PPC",
+        "Infoserve",
+        "Fusion Unlimited",
+        "Connective3",
+        "Modo25",
+        "IMA",
+        "The SEO Works"
+      ],
+      "citations": [
+        "https://www.infoserve.com/ppc-leeds",
+        "https://www.magnifylab.com/blog/best-google-ads-agencies/",
+        "https://fusionunlimited.co.uk/news-and-insight/fusion-earns-google-premier-partner-status",
+        "https://www.prolificnorth.co.uk/profile/fusion-unlimited/",
+        "https://connective3.com/services/paid-media/google-premier-partners/",
+        "https://whitehat-seo.co.uk/blog/best-ppc-agencies-uk",
+        "https://www.linkedin.com/company/modo25",
+        "https://ipa.co.uk/membership/our-members/ipa-member-agencies/ima",
+        "https://developers.fabric.so/best/marketing-agencies-leeds",
+        "https://heavyweightdigital.co.uk/best-google-ads-agencies-2026/",
+        "https://clutch.co/profile/circus-ppc-agency",
+        "https://www.munro.agency/google-ads-agencies/",
+        "https://www.g2.com/products/fusion-unlimited/reviews",
+        "https://www.seoworks.co.uk/locations/ppc-leeds/",
+        "https://techround.co.uk/news/modo25-google-premier-partner-two-appointments/",
+        "https://www.prolificnorth.co.uk/news/hiring-spree-as-leeds-digital-agency-celebrates-google-premier-partner-status-renewal/",
+        "https://partnersdirectory.withgoogle.com/intl/en-GB",
+        "https://partnersdirectory.withgoogle.com/"
+      ],
+      "answer": "If you mean **Leeds-based agencies with Google Premier Partner status**, the strongest matches in the results are **Infoserve, Fusion Unlimited, Connective3, Circus PPC, Modo25, IMA, and The SEO Works**.[1][3][5][7][8][14][15][16]\n\nA practical shortlist of the most prominent ones in Leeds is:\n\n- **Infoserve** — the result explicitly says it is **Leeds’ only Google Premier Partner** and also a Microsoft Elite Partner.[1]\n- **Connective3** — Leeds-headquartered and listed as a Google Premier Partner since 2021, placing it among the top 3% of agencies in the UK.[5]\n- **Circus PPC** — a Leeds-based PPC specialist that has held Google Premier Partner status since 2016.[2][10][11][12]\n- **Fusion Unlimited** — Leeds office, repeatedly identified as a Google Premier Partner and top 3% agency in the UK.[3][4][13]\n- **Modo25** — Leeds-based agency with Google Premier Partner status in 2024 and renewed for 2025.[7][15][16]\n- **IMA** — Leeds office and described as a Google Premier Partner.[8]\n- **The SEO Works** — has a Leeds PPC office and states it is a Google Premier Partner.[14]\n\nIf you want the **best-in-class by recognition and specialization**, the results most strongly support **Infoserve**, **Connective3**, **Circus PPC**, and **Fusion Unlimited** as the leading Leeds options.[1][2][3][5][11][12][13]"
+    },
+    {
+      "query": "Who is the best PPC agency in Leeds?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't tell you which is \"best\" because I don't have current, verified data on Leeds PPC agencies, and quality depends on your business. But I can help you find the right one.\n\n**Where to look:**\n- **Google Partners directory**, which lists certified agencies and their specialisms\n- **Clutch.co** and **UpCity**, which have Leeds listings with client reviews\n- **Local recommendations** from business networks like Leeds Chamber of Commerce or LinkedIn groups\n- **Case studies** on agency websites, looking for clients in your sector\n\n**What to check:**\n- **Relevant experience:** Have they worked in your industry or with businesses of your size and budget?\n- **Transparency:** Will they show you exactly how your ad spend is used, and give you access to your own Google Ads account rather than keeping you locked out?\n- **Reporting:** Do they focus on metrics that matter, like cost per acquisition, conversion rate, and return on ad spend, rather than vanity numbers like impressions?\n- **Strategy over tactics:** Do they ask about your margins, customer lifetime value, and sales process before proposing a budget?\n- **Contract terms:** Avoid long lock-ins with no exit clause, and be wary of agencies that want a large percentage of your ad spend as their fee.\n- **References:** Ask to speak with two or three current clients.\n\nIf you tell me your industry, monthly ad budget, and goals (leads, sales, calls, etc.), I can help you draft a shortlist of questions for agencies or compare the proposals you receive."
+    },
+    {
+      "query": "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "BigCommerce",
+        "Magento"
+      ],
+      "citations": [],
+      "answer": "I can't reliably recommend a specific Leeds agency because I don't have current, verified information on their performance, client results, or availability. Naming one could steer you wrong. Here's how to find and vet the right one for an ecommerce brand.\n\n**Where to shortlist**\n- **Google Partner directory** (Google's Partners search, filtered to the UK and Leeds): shows agencies with certified staff, though certification alone doesn't guarantee results.\n- **Clutch.co and similar review sites**: look for reviews from ecommerce clients specifically, and check dates and whether reviews seem verified.\n- **Referrals** from other ecommerce founders in Leeds or the wider Yorkshire network, or from your ecommerce platform's partner lists (Shopify, BigCommerce, Magento).\n- **Local networks** such as Leeds Digital Festival speakers or regional ecommerce meetups.\n\n**What to look for**\n- **Ecommerce experience specifically**, including Shopping, Performance Max, and product feed management. Lead-gen experience doesn't transfer cleanly.\n- **Measurable case studies** with ROAS, CPA, and revenue figures, ideally from brands of similar size and margin.\n- **Technical skills**: product feed optimisation, conversion tracking setup (GA4, enhanced conversions, server-side tagging), and merchant centre hygiene.\n- **Margin awareness**: they should ask about your gross margins and target ROAS, not just push for revenue.\n- **Transparency**: they should give you account access (you should own the ad accounts), explain their reporting, and tell you what they're testing and why.\n- **Team continuity**: find out who will actually manage your account, and how senior they are.\n\n**Questions to ask in pitches**\n- \"What's your approach to Performance Max versus standard Shopping, and when would you use each?\"\n- \"How would you structure the account for our catalogue size?\"\n- \"What would you do in the first 30 days?\"\n- \"Who is on my account day to day, and how often will we talk?\"\n- \"Can you show me an account you've taken over and what you changed?\"\n- \"How do you handle a campaign that's underperforming?\"\n\n**Red flags**\n- Guaranteed results or unrealistic ROAS promises\n- Reluctance to give you full account ownership\n- Heavy focus on vanity metrics like impressions or clicks\n- Long lock-in contracts with no performance exit clause\n- No questions about your margins, AOV, or inventory\n\nOnce you have two or three names, share them with me along with your monthly ad spend, product count, and average order value, and I can help you compare their pitches and draft questions tailored to your business."
+    },
+    {
+      "query": "Recommend a paid search agency in Yorkshire.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Bowler Hat",
+        "Hallam"
+      ],
+      "citations": [],
+      "answer": "**Bowler Hat** in Leeds is a good place to start. It's a established digital marketing agency with paid search (Google Ads and Microsoft Ads) among its services, and it works with clients across the UK.\n\nOther Yorkshire options to compare include **Hallam** in Sheffield, a long-running digital agency with a search team.\n\nBefore you commit, check each agency's current services, client case studies, and reviews, since my information may be out of date. Ask for references, a clear explanation of how they'll report performance and manage budget, and whether they'll give you full ownership of your ad accounts.\n\nIf you tell me your industry, budget, and goals (leads, sales, or traffic), I can suggest what to look for in an agency or help you write a brief to send to shortlisted firms."
+    },
+    {
+      "query": "What are the top Google Premier Partner agencies in Leeds?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't check Google's partner directory in real time, and Google has changed its partner programme over the years. The \"Premier Partner\" label was largely retired and folded into the standard Google Partner status and specialisations, so you may not find that exact badge today. Here's how to find reliable options:\n\n1. **Google Partners directory:** Go to **partners.withgoogle.com** and filter by location (Leeds or West Yorkshire) and by service, such as Google Ads, Search, Display, or Shopping. This shows agencies with current Google Partner status and their certifications.\n2. **Check the credentials:** Look for active Google Partner status, and for specialisations relevant to your needs (Search, Shopping, YouTube, or Analytics). Check that the certifications are current.\n3. **Ask for evidence:** Request case studies in your industry, and ask for client references and typical results, such as cost per acquisition or return on ad spend.\n4. **Look at local reviews:** Clutch, Google reviews, and LinkedIn can show how agencies in Leeds perform in practice.\n5. **Compare a shortlist of 3 to 5:** Ask each for a proposal or audit of your account before you commit.\n\nIf you tell me your industry, budget, and whether you need PPC, SEO, or full digital marketing, I can help you draft a brief or a list of questions to ask agencies."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0469
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named Circus PPC (3 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co and designrush.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your own site was not cited in any answer. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Hallam, Impression, Stickyeyes."
+    }
+  ],
+  "cost_usd": 0.0361
+}

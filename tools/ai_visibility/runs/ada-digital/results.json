@@ -1,0 +1,336 @@
+{
+  "niche": "Digital marketing agencies in Warwickshire",
+  "client": "ADA Digital",
+  "brands": [
+    "ADA Digital",
+    "Cogs & Marvel",
+    "Rocket Agency",
+    "The Click",
+    "Web-translations",
+    "The Digital Maze",
+    "Reflect Digital",
+    "Clicky Media",
+    "Rocket Marketing Services",
+    "Propellernet",
+    "Digimax",
+    "Zero-G Media",
+    "The SEO Works",
+    "Code5 Digital",
+    "Ecomhunt",
+    "Search Laboratory",
+    "Hallam",
+    "We Are Brain",
+    "Creative Spark",
+    "Fat Media",
+    "Digital Thrive",
+    "Purepixel",
+    "Net Visibility",
+    "The Digital Stride",
+    "Richard Milestone Marketing",
+    "Spaghetti Agency",
+    "DigitalCave",
+    "Anchor Web Agency",
+    "Faber SEO",
+    "JDR Group",
+    "HeadRed",
+    "HTDL",
+    "Melt Design",
+    "Warwickshire Websites",
+    "Coventry & Warwickshire LEP",
+    "Leamington's Business Improvement District"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best digital marketing agency in Kenilworth or Warwick?",
+    "Recommend a PPC agency in Warwickshire.",
+    "Which SEO agency near Coventry or Leamington Spa is good for small businesses?",
+    "Which Warwickshire agency does both web design and SEO?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best digital marketing agency in Kenilworth or Warwick?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There isn’t a single objectively “best” digital marketing agency for Kenilworth or Warwick—best depends on what you need (SEO, PPC, social, web design, ecommerce, B2B vs B2C), your budget, and whether you prefer a small local specialist or a larger regional/national agency.\n\nTo help you pick the right one, tell me a bit about:\n- The main services you need (SEO, paid ads, social media, content, web dev, email, etc.)\n- Your monthly/annual budget range\n- Your industry (B2B, retail, hospitality, professional services, ecommerce…)\n- Whether you want an agency physically local (Kenilworth/Warwick) or are happy with nearby Leamington Spa/Coventry/Stratford or remote providers\n- Any timeline or specific goals (leads/month, revenue targets, traffic growth)\n\nHow I can help next\n- If you want, I can shortlist 3–6 well-reviewed local/regional agencies that match your needs and explain strengths/weaknesses of each.\n- Or I can give a checklist of questions to ask agencies and a template brief to send for quotes.\n\nQuick checklist for evaluating agencies\n- Relevant case studies and measurable results in your sector\n- Client references and retention rate\n- Clear KPIs and reporting cadence\n- Transparent pricing and contract terms (avoid long lock-ins without exit clauses)\n- Team expertise (in-house vs freelancers) and who will actually do the work\n- Onboarding process and communication style\n- Trial project or 90-day plan to validate performance\n\nIf you want that shortlist, tell me the details above and I’ll compile agencies in and around Kenilworth/Warwick that fit."
+    },
+    {
+      "query": "Recommend a PPC agency in Warwickshire.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can do that — but first a couple quick questions so I recommend the best fit:\n\n- What town(s) in Warwickshire do you want the agency to be near (e.g., Leamington Spa, Warwick, Stratford-upon-Avon, Rugby)?  \n- What kind of PPC do you need (Google Search/Shopping, Microsoft Ads, YouTube, Facebook/Instagram/LinkedIn)?  \n- What’s a rough monthly ad budget and monthly management budget?  \n- Industry / target customers (B2B, ecommerce, local services, SaaS)?\n\nIf you want a fast, general answer instead of a tailored shortlist, I can also give a short list of ways to find reputable local PPC specialists and what to check when choosing one. Below is a compact guide you can use immediately.\n\nWhere to find PPC agencies in Warwickshire\n- Google Partners search (filter by location) — shows certified agencies.  \n- Clutch.co — reviews, hourly rates, industry focus.  \n- LinkedIn local searches and local business groups (Leamington Spa / Warwickshire digital communities).  \n- Local business directories and Chambers of Commerce (Warwickshire Chamber).  \n- Local digital meetups/events — good for vetting freelancers/small teams.\n\nWhat to check when choosing a PPC agency\n- Certifications: Google Partner (or Premier), Microsoft Ads certification.  \n- Relevant experience: case studies in your industry and campaign types.  \n- Clear pricing model: setup fee + monthly management (flat or % of ad spend) and minimums.  \n- Measurable KPIs: expected CPA/ROAS targets, conversion-tracking setup.  \n- Reporting cadence and transparency: sample report and access to account.  \n- Who will manage the account (named manager vs rotating team).  \n- CRO capability (landing pages and conversion optimisation) — often crucial.  \n- Reviews and direct references.\n\nKey questions to ask prospective agencies\n- Have you managed campaigns for clients like us? Can you share anonymised results?  \n- What would you do in month 1, months 2–3, months 4+?  \n- What tracking/analytics will you set up? How do you prove ROI?  \n- What are your fees and minimum ad spend requirements?  \n- Who will be my day-to-day contact and how often will you report?  \n- Can you provide 2–3 client references?\n\nTypical pricing signals\n- Small/local agencies/freelancers: lower monthly fees, best for smaller budgets.  \n- Mid-size agencies: fixed monthly management + percentage of ad spend, good for scaling.  \n- Larger agencies: higher fees but can run multi-channel, high-spend accounts.\n\nIf you’d like, tell me the town, budget and campaign type and I’ll shortlist 3–5 PPC agencies (with brief notes on fit and suggested questions to ask each)."
+    },
+    {
+      "query": "Which SEO agency near Coventry or Leamington Spa is good for small businesses?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can help — do you want specific agency names or help finding and vetting local options? I don’t have live internet access to pull current local listings, but I can quickly help you narrow the right kind of agency and give a ready checklist, email template and typical cost expectations so you can pick a good one near Coventry / Leamington Spa.\n\nQuick questions so I can tailor recommendations:\n- What’s your monthly SEO budget (approx)?\n- What type of business / sector are you in?\n- Do you want someone local for in-person meetings, or is remote OK?\n- Do you need full-service SEO (technical + content + link building) or a specific part (e.g., local SEO, audits)?\n\nHow to find good local SEO agencies (where to look)\n- Google Maps / Google search: search “SEO agency Leamington Spa” or “SEO consultant Coventry”\n- Clutch, Trustpilot, Yell, and LinkedIn for reviews and portfolios\n- Local business groups / chambers (Warwickshire Chamber) and recommendations from other small businesses\n\nWhat to look for in an agency for a small business\n- Proven case studies for small/local businesses (not only enterprise clients)\n- Transparent pricing and clear deliverables (avoid vague promises like “#1 on Google”)\n- Local SEO experience: Google My Business / Maps, local citations, local content\n- Technical competence: site audits, page speed, structured data\n- Content skills: can write/optimize content for your industry\n- Measurable reporting (rankings, traffic, leads/conversions)\n- Realistic timeline (SEO typically 3–6 months to see meaningful results)\n- Good communication and a dedicated point of contact\n\nRed flags\n- Guarantees of #1 ranking\n- No written proposal or unclear KPIs\n- Extremely low prices with high turnover (you’ll get minimal work)\n- No examples or references\n\nTypical price ranges (UK small-business market)\n- One-off SEO audit: £300–£1,500+\n- Monthly SEO packages for small businesses: roughly £300–£1,500+/month depending on scope\n- Local-only / basic work: lower end; full-service growth: higher end\n\nQuestions to ask when you contact agencies\n- Have you worked with businesses like mine? Can I see case studies?\n- What exactly will you do in the first 3 months?\n- What KPIs will you report and how often?\n- Who will be working on my account?\n- Can you show examples of improvements you delivered (traffic, leads)?\n- What is your typical contract length and cancellation terms?\n\nSample outreach message you can send to agencies\nHi [Name],\nI run [business name], a [brief description of business] in [Coventry / Leamington Spa]. I’m looking for an SEO partner focused on local/small-business growth. Could you send:\n- A short proposal of what you’d do in the first 3 months\n- Example results for similar clients\n- Pricing and contract terms\nThanks — happy to arrange a quick call.\n[Your name / contact]\n\nIf you’d like, tell me your budget and sector and I’ll create a shortlist of what to ask and a ranking rubric you can use to compare 4–6 local agencies you find."
+    },
+    {
+      "query": "Which Warwickshire agency does both web design and SEO?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Do you mean from a specific list or page you have, or are you asking generally for agencies in Warwickshire that offer both web design and SEO?\n\nIf you want, I can:\n- find and list several Warwickshire-based agencies that provide both services, with links, contact details and specialties, or\n- check a particular list/document you have and identify which entries do both.\n\nWhich would you prefer? Any towns (e.g., Leamington Spa, Warwick, Stratford-upon-Avon) or budget/size preferences?"
+    },
+    {
+      "query": "What is the best digital marketing agency in Kenilworth or Warwick?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Cogs & Marvel",
+        "Rocket Agency",
+        "The Click",
+        "Web-translations"
+      ],
+      "citations": [],
+      "answer": "It's tricky to definitively name the \"best\" digital marketing agency as it heavily depends on your specific needs, budget, and preferences. What's \"best\" for one business might not be for another.\n\nHowever, I can provide you with a structured approach to find the best fit for **you** in Kenilworth or Warwick, and highlight some potentially strong contenders.\n\n**How to Determine the \"Best\" for YOU:**\n\nBefore looking at agencies, consider these questions:\n\n*   **What are your goals?** (e.g., increase website traffic, generate leads, improve brand awareness, boost online sales)\n*   **What is your budget?** This will significantly narrow down your options.\n*   **What specific services do you need?** (e.g., SEO, PPC advertising, social media marketing, content creation, website design, email marketing, analytics)\n*   **What is your industry?** Some agencies specialize in certain sectors.\n*   **What is your company size and stage?** A startup might need different services than an established enterprise.\n*   **What kind of relationship do you want with an agency?** (e.g., hands-off, collaborative, highly communicative)\n*   **What is your preferred working style?** (e.g., data-driven, creative, strategic)\n\n**How to Research Agencies in Kenilworth and Warwick:**\n\n1.  **Google Searches:** Use specific terms like:\n    *   \"digital marketing agency Kenilworth\"\n    *   \"SEO company Warwick\"\n    *   \"PPC agency Leamington Spa\" (often agencies serve surrounding areas)\n    *   \"social media marketing Kenilworth\"\n    *   \"web design Warwick\"\n\n2.  **Local Business Directories:** Check directories like Yell, Thomson Local, or local Chamber of Commerce websites.\n\n3.  **Review Sites:** Look for reviews on platforms like Google My Business, Clutch.co (often has agency reviews), or industry-specific forums.\n\n4.  **Ask for Recommendations:** Reach out to other businesses in your area or industry and see who they've worked with and recommend.\n\n**Potentially Strong Contenders (Based on general knowledge and common areas of operation for agencies in the Midlands):**\n\nWhile I don't have real-time access to constantly updated local agency rankings, here are types of agencies you might find and what to look for, along with some names that have a presence or reputation in the wider Warwickshire area:\n\n**Agencies to Investigate (These are examples, and you'll need to do your own due diligence):**\n\n*   **Cogs & Marvel:** While they have a broader reach, they often work with businesses in the Midlands. They are known for a strong focus on data and results.\n*   **Rocket Agency:** Another agency that serves a wider region, often recognized for their comprehensive digital strategies.\n*   **The Click:** They often have a strong local presence and may offer a range of services.\n*   **Web-Translations:** If translation and localization are key parts of your digital strategy, they are a well-known option.\n*   **Local SEO Specialists:** Look for agencies that specifically highlight their local SEO expertise if your business primarily serves Kenilworth or Warwick.\n\n**What to Look For When Evaluating Agencies:**\n\n*   **Case Studies and Portfolios:** Do they have experience with businesses similar to yours in terms of industry, size, and goals?\n*   **Client Testimonials:** What are their past clients saying about their performance, communication, and results?\n*   **Transparency:** Are they upfront about their strategies, pricing, and reporting?\n*   **Communication:** Do they have a clear communication plan? Do they respond promptly?\n*   **Team Expertise:** Who will be working on your account? What are their qualifications and experience?\n*   **Reporting and Analytics:** How will they measure and report on your campaign's success?\n*   **Cultural Fit:** Do you feel you can work well with their team?\n\n**Next Steps:**\n\n1.  **Create a Shortlist:** Based on your initial research, identify 3-5 agencies that seem promising.\n2.  **Contact Them:** Reach out to each agency with your specific needs and goals.\n3.  **Request Proposals:** Ask for tailored proposals that outline their recommended strategies, timelines, and costs.\n4.  **Interview Them:** Have a more in-depth conversation with your top choices. Ask challenging questions and assess their understanding of your business.\n5.  **Check References:** If possible, speak to a couple of their current or past clients.\n\nBy following this process, you'll be well-equipped to find the digital marketing agency in Kenilworth or Warwick that is truly the \"best\" for your business. Good luck!"
+    },
+    {
+      "query": "Recommend a PPC agency in Warwickshire.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "The Digital Maze",
+        "Reflect Digital",
+        "Clicky Media",
+        "Rocket Marketing Services",
+        "Propellernet",
+        "Digimax"
+      ],
+      "citations": [],
+      "answer": "When looking for a PPC (Pay-Per-Click) agency in Warwickshire, you'll want to consider their experience, specializations, client testimonials, and overall fit with your business goals. Warwickshire has a good number of skilled agencies.\n\nHere are a few highly recommended PPC agencies in or serving Warwickshire, with a brief overview of what makes them stand out:\n\n**Highly Recommended & Well-Established:**\n\n*   **The Digital Maze (Stratford-upon-Avon):**\n    *   **Why they're good:** They have a strong reputation for delivering measurable results and offer a comprehensive range of digital marketing services beyond just PPC, including SEO, social media, and web design. They focus on data-driven strategies and clear reporting.\n    *   **Good for:** Businesses looking for a holistic digital marketing partner who understands the Warwickshire business landscape.\n\n*   **Reflect Digital (Rugby):**\n    *   **Why they're good:** Reflect Digital is a well-respected agency with a strong focus on UX (User Experience) and CRO (Conversion Rate Optimization) integrated with their PPC campaigns. This ensures that not only are you driving traffic, but that traffic is converting. They are HubSpot partners, which can be beneficial for businesses using that platform.\n    *   **Good for:** Businesses focused on maximizing their ROI through highly optimized landing pages and user journeys.\n\n*   **Clicky Media (Coventry):**\n    *   **Why they're good:** While slightly larger and with a presence beyond Warwickshire, Clicky Media is a leading UK PPC agency with a significant presence and client base in the Midlands. They are known for their expertise in complex PPC strategies across various platforms and industries. They pride themselves on transparency and client collaboration.\n    *   **Good for:** Businesses of all sizes, especially those seeking a highly experienced agency capable of handling sophisticated campaigns and large budgets.\n\n**Other Strong Contenders & Niche Specialists:**\n\n*   **Rocket Marketing Services (Warwick):**\n    *   **Why they're good:** This agency focuses on delivering growth for their clients through strategic PPC management. They emphasize building strong relationships and understanding individual business needs.\n    *   **Good for:** Small to medium-sized businesses looking for a local, dedicated team.\n\n*   **Propellernet (Leamington Spa):**\n    *   **Why they're good:** While they might not exclusively advertise \"PPC agency\" as their sole offering, Propellernet is a leading digital marketing agency with strong capabilities in paid media. They are known for their innovative approach and a focus on driving commercial results.\n    *   **Good for:** Businesses seeking a more strategic and results-oriented partner, often with a focus on e-commerce or lead generation.\n\n*   **Digimax (Coventry):**\n    *   **Why they're good:** Digimax offers a full spectrum of digital marketing services, with PPC being a core component. They have a good track record with local businesses and focus on delivering tangible ROI.\n    *   **Good for:** Businesses looking for an all-in-one digital marketing solution with a strong local presence.\n\n**How to Choose the Right Agency for You:**\n\n1.  **Define Your Goals:** What do you want to achieve with PPC? (e.g., increase leads, boost sales, improve brand awareness, drive website traffic).\n2.  **Consider Your Budget:** PPC agencies will have different pricing structures.\n3.  **Look at Their Case Studies/Portfolios:** Do they have experience with businesses similar to yours in terms of industry, size, or goals?\n4.  **Read Reviews and Testimonials:** What do their current and past clients say?\n5.  **Request a Consultation:** Meet with a few agencies. See if you have good rapport, if they understand your business, and if their proposed strategies make sense.\n6.  **Ask About Reporting and Communication:** How often will you receive reports, and how will they communicate with you?\n7.  **Inquire About Their Specializations:** Do they have specific expertise in certain platforms (Google Ads, Bing Ads, social media ads) or industries?\n\n**Recommendation:**\n\nFor a well-rounded and highly reputable option with a strong local presence, I would lean towards **The Digital Maze** or **Reflect Digital**. If you're a larger business or looking for an agency with a broader national reach and very deep expertise, **Clicky Media** is an excellent choice.\n\nIt's always best to do your own due diligence by visiting their websites, checking out their client testimonials, and reaching out for an initial consultation. Good luck!"
+    },
+    {
+      "query": "Which SEO agency near Coventry or Leamington Spa is good for small businesses?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Zero-G Media",
+        "The SEO Works",
+        "Reflect Digital",
+        "Code5 Digital",
+        "Ecomhunt",
+        "Search Laboratory",
+        "Hallam"
+      ],
+      "citations": [],
+      "answer": "It's great you're looking for a local SEO agency to support your small business! The \"best\" agency is often subjective and depends on your specific needs, budget, and the agency's expertise. However, I can help you by providing some excellent options and criteria to consider when making your decision.\n\nHere are some reputable SEO agencies that serve the Coventry and Leamington Spa area and are generally well-regarded for their work with small businesses:\n\n**Agencies with a Strong Local Presence:**\n\n*   **Zero-G Media (Coventry):** They have a good reputation for delivering tangible results and often work with local businesses. They offer a range of digital marketing services beyond just SEO.\n*   **The SEO Works (Sheffield, but strong national reach):** While not directly in Coventry/Leamington, they are a highly respected and established SEO company with a strong track record of helping businesses of all sizes, including small ones. They have a broad understanding of different industries.\n*   **Reflect Digital (Canterbury, but strong national reach):** Similar to The SEO Works, Reflect Digital is a highly reputable agency that serves clients nationwide. They are known for their data-driven approach and focus on ROI.\n*   **Code5 Digital (Coventry):** They offer comprehensive digital marketing solutions and have a focus on helping businesses grow online. They are definitely worth investigating for local services.\n*   **Ecomhunt (Leamington Spa):** While their name suggests e-commerce, they often provide broader SEO services that can benefit any small business looking to improve its online visibility.\n\n**Other Reputable Agencies to Consider (May be slightly further afield but with good remote capabilities):**\n\n*   **Search Laboratory (Leeds, strong national reach):** A well-established and highly respected agency that works with businesses of all sizes.\n*   **Hallam (Nottingham, strong national reach):** Another top-tier agency known for its strategic approach and comprehensive services.\n\n**How to Choose the Right Agency for Your Small Business:**\n\nWhen evaluating these or any other agencies, consider these key factors:\n\n1.  **Understand Your Needs:**\n    *   **What are your specific goals?** More website traffic, leads, sales, brand awareness?\n    *   **What is your budget?** Be realistic about what you can afford.\n    *   **What is your current SEO knowledge?** Do you need a fully managed service or just guidance?\n\n2.  **Look for Experience with Small Businesses:**\n    *   **Do they have case studies or testimonials from similar businesses?** This is crucial. They should understand the unique challenges and opportunities for small businesses.\n    *   **Can they explain their services in a way you understand?** Avoid agencies that use overly technical jargon.\n\n3.  **Review Their Services and Approach:**\n    *   **What specific SEO services do they offer?** Keyword research, on-page optimization, link building, technical SEO, local SEO, content marketing?\n    *   **What is their strategy?** Do they have a clear plan, or is it a \"one-size-fits-all\" approach?\n    *   **Do they focus on ethical SEO (white-hat)?** Avoid agencies that promise unrealistic results or use risky tactics.\n\n4.  **Check Their Reputation and Reviews:**\n    *   **Look for reviews on Google, Clutch, or other reputable platforms.**\n    *   **Ask for references** if possible.\n\n5.  **Communication and Transparency:**\n    *   **Are they responsive to your inquiries?**\n    *   **Do they offer regular reporting and clear communication about progress?**\n    *   **Are their pricing structures transparent?**\n\n6.  **Local vs. Remote:**\n    *   **Local:** Can offer face-to-face meetings, which can be beneficial for building relationships. They might have a better understanding of the local market.\n    *   **Remote:** Can often offer more competitive pricing and a wider pool of talent. Good communication tools are essential.\n\n**Steps to Take:**\n\n1.  **Visit their websites:** Get a feel for their brand, services, and client testimonials.\n2.  **Reach out for consultations:** Most agencies offer free initial consultations. This is your chance to ask questions, explain your needs, and see if you \"click.\"\n3.  **Ask for proposals:** Once you've narrowed down your choices, ask for a detailed proposal outlining their strategy, deliverables, and pricing.\n\nBy following these steps and considering the agencies listed above, you'll be well on your way to finding a great SEO partner for your small business near Coventry or Leamington Spa! Good luck!"
+    },
+    {
+      "query": "Which Warwickshire agency does both web design and SEO?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Reflect Digital",
+        "We Are Brain",
+        "Creative Spark",
+        "Fat Media",
+        "Digital Thrive",
+        "Purepixel"
+      ],
+      "citations": [],
+      "answer": "Several agencies in Warwickshire offer both web design and SEO services. To give you the best recommendation, I need a little more information about what you're looking for. However, here are some well-regarded agencies in Warwickshire that I know offer both:\n\n**Prominent Agencies to Consider:**\n\n*   **Reflect Digital (Coventry/Warwickshire Border):** While technically just outside Warwickshire, they are a very strong contender and often serve businesses in the county. They are a full-service digital agency with excellent reputations for both web design and SEO.\n*   **We Are Brain (Leamington Spa):** They are a creative digital agency that focuses on website design, development, and digital marketing, including SEO.\n*   **Creative Spark (Warwick):** This agency offers a range of digital services, and web design combined with SEO is a core part of their offering.\n*   **Fat Media (Stratford-upon-Avon):** They are a well-established digital agency that provides web design, development, and SEO services.\n*   **Digital Thrive (Warwick):** This agency focuses on helping businesses grow online through effective web design and SEO strategies.\n*   **Purepixel (Nuneaton):** They offer bespoke web design and development services, often with an emphasis on SEO to ensure visibility.\n\n**How to Choose the Right Agency:**\n\nTo help you narrow down your choices, consider these questions:\n\n*   **What is your budget?** Prices can vary significantly.\n*   **What is the primary goal of your website?** (e.g., lead generation, e-commerce, brand awareness)\n*   **What is your industry?** Some agencies may have more experience in specific sectors.\n*   **What is your preferred style or aesthetic for your website?**\n*   **Do you prefer a local agency or are you open to working with one slightly further afield (but still within the UK)?**\n*   **What is the size of your business?** Some agencies cater more to startups, while others work with larger corporations.\n\n**Next Steps:**\n\n1.  **Visit their websites:** Browse their portfolios, read their case studies, and get a feel for their approach.\n2.  **Check their reviews and testimonials:** Look for feedback from previous clients.\n3.  **Contact a few agencies:** Schedule initial consultations to discuss your project and get quotes. This will also give you a chance to assess their communication style and understand if they're a good fit for your team.\n\nI hope this helps you find the perfect Warwickshire agency for your web design and SEO needs!"
+    },
+    {
+      "query": "What is the best digital marketing agency in Kenilworth or Warwick?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "ADA Digital",
+        "Net Visibility"
+      ],
+      "citations": [
+        "https://netvisibility.co.uk/digital-marketing-agency/",
+        "https://www.linkedin.com/company/adadigitalmarketinguk",
+        "https://www.agencyscout.co.za/agencies/cape-town/digital-marketing",
+        "https://www.trustpilot.com/review/ada-digital.co.uk",
+        "https://www.ada-digital.co.uk/location/digital-marketing-in-kenilworth",
+        "https://netvisibility.co.uk/",
+        "https://www.warwickdc.gov.uk/info/20856/creative_sector_resource/1985/arts_marketing_toolkit/3",
+        "https://reviews.birdeye.com/ada-digital-marketing-171238803275046",
+        "https://bdaily.co.uk/articles/2026/09/18/digital-agency-looks-to-grow-team-after-revenue-rise",
+        "https://flamingostrategies.co.uk/locations/kenilworth/",
+        "https://www.yellowpages.com/kenilworth-nj/internet-marketing-advertising",
+        "https://www.linkedin.com/company/ada-digital-uk",
+        "https://kenilworth.nub.news/news/local-news/sp8499-kenilworth-digital-marketing-agency-ranked-in-the-countrys-top-100-smes-227251",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-in-coventry",
+        "https://www.linkedin.com/company/digital-owl-marketing",
+        "https://www.linkedin.com/company/grow-interactive",
+        "https://warwick.nub.news/news/local-news/sp73-warwickshire-digital-marketing-agency-ranked-in-the-countrys-top-100-smes-227252"
+      ],
+      "answer": "If you want the **best-established option in Kenilworth or Warwick**, **Net Visibility** is the strongest candidate from the results because it is a long-running, full-service agency founded in 2003, is based in Kenilworth, and shows a **5.0 Google rating** in its own listing.[1][6]\n\nIf you want a **more recently recognized local agency**, **ADA Digital Marketing** is also a top contender: it is based in Kenilworth, has a **5.0 rating** on review platforms, and has recent external recognition, including being ranked in the UK’s Elite Business Top 100 SMEs.[2][8][13]\n\nA quick comparison:\n\n| Agency | Location | Why it stands out |\n|---|---|---|\n| **Net Visibility** | Kenilworth | Founded in 2003, full-service, Google-rated 5.0, local Warwickshire presence[1][6][7] |\n| **ADA Digital Marketing** | Kenilworth | 5.0 review score, local office, recent UK SME recognition, active growth[2][8][13] |\n\nIf your priority is **proven longevity and broad service depth**, I’d lean **Net Visibility**.[1][6] If your priority is **recent momentum and strong local reputation**, **ADA Digital Marketing** is the better pick.[2][8][13]\n\nIf you want, I can also narrow this down by **SEO, PPC, social media, or web design** so I can tell you which of the two is the better fit for your goal."
+    },
+    {
+      "query": "Recommend a PPC agency in Warwickshire.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "ADA Digital",
+        "Net Visibility",
+        "The Digital Stride",
+        "Richard Milestone Marketing",
+        "Spaghetti Agency"
+      ],
+      "citations": [
+        "https://www.sortlist.co.uk/s/pay-per-click/warwickshire-england-gb",
+        "https://www.spaghettiagency.co.uk/marketing/google-ads/",
+        "https://netvisibility.co.uk/services/google-ads-management/",
+        "https://www.richardmilestone.co.uk/marketing-services/ppc-management/",
+        "https://www.thedigitalstride.co.uk/services/ppc",
+        "https://www.ada-digital.co.uk/services/google-ppc-advertising",
+        "https://www.elevate-ppc.co.uk/",
+        "https://adao.co.uk/what-we-do/marketing/",
+        "https://www.elevate-ppc.co.uk/about",
+        "https://completegurus.com/services/digital-marketing-services-in-warwick/",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-warwick",
+        "https://digitalcave.uk/ppc-service-coventry",
+        "https://www.alphaquad.co.uk/",
+        "https://www.ada-digital.co.uk/",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-in-birmingham",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-stratford-upon-avon",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-in-coventry",
+        "https://www.assisted.co.uk/warwickshire/",
+        "https://www.platform81.com/paid-search-services/bromsgrove/"
+      ],
+      "answer": "A strong option is **ADA Digital** in **Kenilworth, Warwickshire**. Their site says they are a results-driven digital marketing agency in Warwickshire, they offer **PPC / Google Ads** services, and they have over **25 years of combined Google Partner Certified experience**.[6][14]\n\nIf you want a few alternatives to compare, these also operate in Warwickshire:\n- **Net Visibility** — based in Kenilworth and offering **Google Ads / PPC management** across Warwickshire.[3]\n- **The Digital Stride** — based in **Leamington Spa** and explicitly offering **PPC management**.[5]\n- **Richard Milestone Marketing** — based in **Rugby** and focused on **PPC management** for SMEs.[4]\n- **Spaghetti Agency** — offers **Google Ads** services from **Warwick**.[2]\n\nIf you want the single best fit for a typical local business, I’d start with **ADA Digital** because it is a Warwickshire-based agency with a clearly stated PPC service and strong experience credentials.[6][14]"
+    },
+    {
+      "query": "Which SEO agency near Coventry or Leamington Spa is good for small businesses?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "DigitalCave",
+        "Anchor Web Agency",
+        "Faber SEO",
+        "The SEO Works",
+        "JDR Group",
+        "HeadRed"
+      ],
+      "citations": [
+        "https://www.sortlist.co.uk/seo/coventry-england-gb",
+        "https://www.lafabriquedunet.co.uk/agencies/pages/agencies-seo-coventry",
+        "https://www.seoworks.co.uk/locations/seo-coventry/",
+        "https://nuoptima.com/list-of-seo-agencies-coventry",
+        "https://www.jdrgroup.co.uk/seo-coventry",
+        "https://headred.net/search-engine-optimisation",
+        "https://www.poddigital.co.uk/seo-coventry/",
+        "https://www.sherbetdonkey.co.uk/locations/seo-coventry/",
+        "https://www.keyweo.com/en/seo/international/uk/coventry/",
+        "https://fenti.co.uk/location/coventry/",
+        "https://creativetweed.co.uk/seo-coventry/",
+        "https://fenti.co.uk/location/coventry/seo/",
+        "https://finsburymedia.com/digital-marketing/digital-agency-coventry/",
+        "https://telsamedia.com/seo-agency-coventry",
+        "https://nautilusmarketing.co.uk/coventry-seo-agency/",
+        "https://thriveagency.com/coventry-uk-seo-company/",
+        "https://seo.london/seo-coventry/",
+        "https://www.jdrgroup.co.uk/digital-marketing-agency-coventry",
+        "https://www.sortlist.co.uk/seo/warwickshire-england-gb?page=2"
+      ],
+      "answer": "For a **small business**, the strongest fits from the results are **DigitalCave**, **Anchor Web Agency**, and **Faber SEO** because they explicitly mention small-business support or SEO built around smaller companies[19][1][2].\n\n- **DigitalCave**: based in the West Midlands and serving Coventry; it says it has looked after “small and growing businesses” since 2013 and offers technical/local SEO plus web and ads support[19].\n- **Anchor Web Agency**: advertises “SEO-ready websites for UK small businesses” and fast, mobile-first builds, which is useful if you need both a new site and SEO together[1].\n- **Faber SEO**: listed as a Coventry-based agency in a Coventry agency roundup, and the same roundup highlights local SEO packages aimed at trades and small firms[2].\n\nIf you want a more traditional SEO-only agency with broader experience, **The SEO Works**, **JDR Group**, and **HeadRed** also say they work with businesses in Coventry and note suitability for smaller firms or SMEs[3][5][6].\n\nA practical way to choose is:\n- pick **DigitalCave** if you want a small-business-friendly, full-service option[19]\n- pick **Anchor Web Agency** if your website itself needs rebuilding with SEO included[1]\n- pick **Faber SEO** if you want a local Coventry agency with local SEO focus[2]\n- pick **JDR Group** if you want an established agency with SME emphasis[5]\n\nIf you want, I can narrow this to the **best value**, **best for local SEO**, or **best near Leamington Spa specifically**."
+    },
+    {
+      "query": "Which Warwickshire agency does both web design and SEO?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "HTDL",
+        "Melt Design",
+        "Warwickshire Websites"
+      ],
+      "citations": [
+        "https://warwickshirewebsites.com/",
+        "https://htdl.co.uk/web-agency-warwickshire/",
+        "https://oneweb.co/",
+        "https://www.htdl.co.uk/web-design-warwickshire/",
+        "https://warwickwebdesign.co.uk/",
+        "https://www.firstep.co.uk/",
+        "https://meltdesign.co.uk/web-design-warwickshire/",
+        "https://formationmedia.co.uk/affordable-website-design-services/",
+        "https://www.rugbywebdesign.co.uk/",
+        "https://www.htdl.co.uk/",
+        "https://www.htdl.co.uk/marketing-agency-warwickshire/",
+        "https://kan.agency/",
+        "https://www.htdl.co.uk/design-agency-warwickshire/",
+        "https://www.htdl.co.uk/design-agency-worcester/",
+        "https://meltdesign.co.uk/about-us/",
+        "https://www.ada-digital.co.uk/location/digital-marketing-agency-warwick",
+        "https://www.warwickshiregraphics.co.uk/",
+        "https://www.assisted.co.uk/warwickshire/",
+        "https://meltdesign.co.uk/"
+      ],
+      "answer": "A Warwickshire agency that does both **web design** and **SEO** is **HTDL**. It describes itself as a Warwickshire web agency offering “Website Design, Development & SEO” and lists both web design and search engine optimisation among its services.[2][10][11]\n\nOther Warwickshire agencies in the results also fit, including **Melt Design** and **Warwickshire Websites**.[1][7][15][19]"
+    },
+    {
+      "query": "What is the best digital marketing agency in Kenilworth or Warwick?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably tell you which agency is \"best\" because I don't have current, verified information on local firms, and rankings change quickly. Here's how to find the right one for you:\n\n**Where to search**\n- **Google Maps**: search \"digital marketing agency Kenilworth\" or \"Warwick,\" then check recent review volume and ratings.\n- **Clutch.co and DesignRush**: these list UK agencies with verified client reviews and service breakdowns. You can filter by location.\n- **Local networks**: the Warwickshire and Coventry chambers of commerce, Leamington or Warwick business groups, and LinkedIn searches for local agencies can surface firms that work with area businesses.\n- **Ask peers**: other local business owners often give the most useful recommendations.\n\n**What to check**\n- **Relevant experience**: ask for case studies in your industry and size of business.\n- **Specialism**: SEO, paid ads (Google/Meta), social media, content, and email each require different skills. Make sure their core strength matches your goals.\n- **Measurable results**: good agencies talk in terms of leads, traffic, conversions, or revenue, not just \"reach\" or \"engagement.\"\n- **Transparency**: clear pricing, reporting you can access, and a named account lead.\n- **Contract terms**: look for reasonable notice periods and no lock-ins for long stretches.\n- **Fit**: a quick call should tell you whether they explain things clearly and listen to your needs.\n\n**Shortlist and test**\nPick three agencies, ask each for a short proposal or audit of your current marketing, and compare how specific and useful their answers are.\n\nIf you tell me your industry, budget, and main goals (e.g., more local customers, B2B leads, e-commerce sales), I can help you write a brief to send out or a list of questions to ask."
+    },
+    {
+      "query": "Recommend a PPC agency in Warwickshire.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Coventry & Warwickshire LEP"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliable named recommendation for Warwickshire, since agencies change and I can't verify current reviews or availability. Here's how to find a good one:\n\n**Where to search**\n- **Google Maps:** search \"PPC agency Leamington Spa\", \"Warwick\", \"Stratford-upon-Avon\", \"Rugby\", or \"Nuneaton\" and check recent reviews.\n- **Clutch.co and UpCity:** these list UK agencies with client reviews and sometimes case studies.\n- **Google Partners directory:** agencies listed here hold Google Ads certification.\n- **Local business networks:** Warwickshire Chamber of Commerce and Coventry & Warwickshire LEP can point you to members.\n\n**What to look for**\n- **Case studies in your industry** with measurable results like cost per acquisition or return on ad spend, not just click numbers.\n- **Transparent pricing:** a management fee, a percentage of ad spend, or both, stated clearly.\n- **Ownership of your account:** you should keep access to your Google Ads and Microsoft Ads accounts.\n- **Reporting:** regular, understandable reports tied to your business goals.\n- **Clear answers on strategy:** they should ask about your margins, customer lifetime value, and tracking setup before touching budgets.\n- **Honesty about limits:** be wary of anyone guaranteeing first-page rankings or specific results.\n\n**Before you commit**\nAsk for references, run a short paid trial or audit if they offer one, and check whether they'll manage your conversion tracking properly.\n\nIf you tell me your industry, monthly ad budget, and whether you want local or national reach, I can help you draft a shortlist criteria or a brief to send to agencies."
+    },
+    {
+      "query": "Which SEO agency near Coventry or Leamington Spa is good for small businesses?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Leamington's Business Improvement District"
+      ],
+      "citations": [],
+      "answer": "I can't look up current listings or reviews, so I can't give you a reliable, up-to-date shortlist. Here's how to find a good one near Coventry or Leamington Spa:\n\n**Where to search**\n- **Google Maps:** Search \"SEO agency Leamington Spa\" or \"SEO Coventry\" and check the review counts, recent reviews, and how long they've been trading.\n- **Clutch.co and UpCity:** These list UK agencies with client reviews, and you can filter by location and budget.\n- **Local networks:** The Coventry & Warwickshire Chamber of Commerce, Leamington's Business Improvement District, and the Coventry & Warwickshire Growth Hub can recommend local providers. Local business groups and networking events are also good for word-of-mouth referrals.\n- **Ask other local business owners** which agencies have actually moved their rankings and enquiries.\n\n**What to look for in a small-business SEO provider**\n- **Local SEO experience:** Google Business Profile optimisation, local citations, and review strategy matter more than national link-building for most local firms.\n- **Transparency:** They should explain what they'll do each month and report on rankings, calls, direction requests, and enquiries, not just vanity metrics.\n- **Case studies with local or similar businesses:** Ask for examples in your sector and area, with specific results.\n- **Clear pricing and contracts:** Be wary of long lock-ins or guaranteed first-page rankings, which no honest agency can promise.\n- **Willingness to teach you:** A good partner will explain what they're doing and help you maintain your profile.\n- **Realistic expectations:** Most local SEO takes three to six months to show meaningful results.\n\n**Questions to ask before hiring**\n1. What would you prioritise for my business in the first 90 days?\n2. Who will actually do the work, and how often will we talk?\n3. How do you measure success, and what reporting will I receive?\n4. Can I speak to a current client of similar size?\n5. What do I own at the end, such as the Google Business Profile, website access, and content?\n\nIf you tell me your business type, budget, and whether you serve customers locally or nationally, I can help you narrow the criteria or draft a brief to send to agencies. If you have a shortlist, I can help you compare their proposals."
+    },
+    {
+      "query": "Which Warwickshire agency does both web design and SEO?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably name a specific Warwickshire agency that offers both web design and SEO, and my information may be out of date. Here's how you can find one:\n\n- **Search locally:** Try terms like \"web design and SEO Leamington Spa,\" \"Rugby,\" \"Nuneaton,\" \"Stratford-upon-Avon,\" or \"Warwick,\" since many agencies are based in specific towns.\n- **Check directories:** Clutch.co, Yell, and Thomson Local list agencies with client reviews and service details.\n- **Look for case studies:** Agencies that do both usually show websites they built that also rank well for relevant searches.\n- **Ask for a combined package:** Firms that handle both design and SEO can build sites with search performance in mind from the start.\n\nIf you tell me what kind of business you run and what you need, I can suggest questions to ask agencies or help you compare their proposals."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0488
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named ADA Digital (2 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "sortlist.co.uk was among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 9 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Reflect Digital, The SEO Works, Net Visibility."
+    }
+  ],
+  "cost_usd": 0.0338
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADA Digital: AI visibility</title>
+<meta name="description" content="Sample white-label report: how often ChatGPT, Gemini, Perplexity and Claude name a business versus its competitors, and what to fix.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm analyst's monthly report an agency can put its own name on.
+   IDEA: a printed client report: finding first, then the evidence, then the fixes.
+   PICTURE: share-of-voice bars and a question-by-engine grid where the client's wins glow vermilion.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: controls strip, headline finding with big number, bars beside grid, trend, sources, fixes. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5552,#b3a8a2);--line:light-dark(#e6e1de,#33281f);--soft:light-dark(#f6f3f1,#1d1512);--v:#ff4a1c;--vs:light-dark(#ffe4db,#3a1a10);--paper:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:6px}h3{font-size:22px}p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--mute)}.lede{color:var(--mute);font-size:17px}
+button,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 10px}
+button:focus-visible,input:focus-visible,a:focus-visible,label:focus-within{outline:3px solid var(--v);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:13px;color:var(--mute);font-weight:500}.r{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}a{color:inherit}
+.fig{position:relative;min-height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:var(--soft);border-bottom:1px solid var(--line);font-size:14px}
+.bar label{display:flex;gap:8px;align-items:center}.bar input[type=text]{width:13em}.bar .file{position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px dashed var(--mute);border-radius:6px;cursor:pointer;font-weight:600}
+.bar .file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+</style>
+<div class="bar"><span><a href="../agencies/">Harsh for agencies</a>: free AI visibility snapshot</span>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><label>Prepared by <input type="text" id="ag" value="Harsh" aria-label="Agency name shown on the report"></label>
+  <label class="file">Load results.json<input type="file" id="file" accept=".json,application/json"></label></div></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:end}
+.head h1{font-size:clamp(30px,4vw,48px)}
+.big{font:800 clamp(72px,10vw,128px)/.9 "Sofia Sans Condensed",sans-serif;color:var(--v);letter-spacing:-.02em}
+.kicker{font-size:14px;color:var(--mute);margin-bottom:10px}
+@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-bottom:0"><p class="lede" style="max-width:72ch;font-size:18px;color:var(--ink)"><strong>Why this matters:</strong> buyers now ask ChatGPT, Gemini, Perplexity and Claude questions like "What is the best digital marketing agency in Kenilworth or Warwick?" instead of searching Google. If the AI names a competitor, you never hear about that enquiry. This is a live snapshot of where ADA Digital stands today.</p></section>
+<header class="band wrap">
+  <div class="kicker" id="kick"></div>
+  <div class="head">
+    <div><h1 id="title"></h1><p class="lede" style="margin-top:14px" id="finding"></p></div>
+    <div><div class="big" id="sov"></div><div style="font-weight:600" id="sovlab"></div><p class="note" id="samp" style="margin-top:6px"></p></div>
+  </div>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.sb{display:grid;gap:12px}.sb div{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center}
+.sb span{grid-column:1/3;font-size:15px}.sb span.me{font-weight:700}
+.sb i{display:block;height:22px;background:var(--line);border-radius:2px;transition:width .45s}.sb i.me{background:var(--v)}
+.grid td{font-size:14px}.grid td.c{text-align:center}
+.cell{display:inline-block;min-width:6.5em;padding:4px 8px;border-radius:4px;font-size:13px}
+.cell.y{background:var(--v);color:#fff;font-weight:700}.cell.n{background:var(--soft);color:var(--mute)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-top:0">
+  <div class="main">
+    <div>
+      <h2>Share of voice</h2>
+      <p class="note">Of all the times a business in this niche was named, the share each one got.</p>
+      <div class="seg" role="group" aria-label="Filter by AI tool" id="seg"></div>
+      <div class="sb" id="bars"></div>
+    </div>
+    <div>
+      <h2>Question by question</h2>
+      <p class="note">Each cell is one AI answer. Vermilion means the client was named; otherwise it shows who was named first instead.</p>
+      <div class="scroll"><table class="grid" id="grid"></table></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.three{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <div class="three">
+    <div><h2>Trend</h2><p class="note">The client's weekly share of voice across all four tools.</p><div class="fig"><svg id="trend" role="img" aria-label="Weekly share of voice trend"></svg></div></div>
+    <div><h2>What the AI tools cite</h2><p class="note">Sources quoted in the answers, most frequent first. These are the pages worth improving.</p><div class="scroll"><table id="src"></table></div></div>
+  </div>
+</section>
+
+<style>
+#fixes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px;padding:0;list-style:none;counter-reset:f}
+#fixes li{counter-increment:f;border-top:3px solid var(--ink);padding-top:12px}#fixes li::before{content:counter(f);display:block;font:800 36px "Sofia Sans Condensed",sans-serif;color:var(--v)}
+@media(max-width:820px){#fixes{grid-template-columns:minmax(0,1fr)}}
+.foot{background:var(--ink);color:var(--bg)}.foot .note{color:light-dark(#c9c1bc,#5c5552)}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <h2>Three fixes for next month</h2>
+  <ol id="fixes"></ol>
+</section>
+
+<section class="band foot"><div class="wrap">
+  <h2>How this report is made</h2>
+  <p>Every week the same buyer questions are asked to ChatGPT, Gemini, Perplexity and Claude through their official APIs. Each answer is checked for which businesses it names and which pages it cites. The report is delivered under your agency's name.</p>
+  <p class="note">Answers from the APIs can differ from what a person sees in each app, and they change week to week. Read this as a trend over several weeks, not a ranking guarantee.</p>
+  <p style="margin-top:18px"><strong>Want one for your own client?</strong> Email <a href="mailto:ha9329187@gmail.com?subject=Free%20AI%20visibility%20snapshot">ha9329187@gmail.com</a> with the client's niche and town, and I'll send a free snapshot within 48 hours.</p>
+</div></section>
+
+<script>
+{
+const SAMPLE={"niche":"Digital marketing agencies in Warwickshire","client":"ADA Digital","brands":["ADA Digital","Cogs & Marvel","Rocket Agency","The Click","Web-translations","The Digital Maze","Reflect Digital","Clicky Media","Rocket Marketing Services","Propellernet","Digimax","Zero-G Media","The SEO Works","Code5 Digital","Ecomhunt","Search Laboratory","Hallam","We Are Brain","Creative Spark","Fat Media","Digital Thrive","Purepixel","Net Visibility","The Digital Stride","Richard Milestone Marketing","Spaghetti Agency","DigitalCave","Anchor Web Agency","Faber SEO","JDR Group","HeadRed","HTDL","Melt Design","Warwickshire Websites","Coventry & Warwickshire LEP","Leamington's Business Improvement District"],"engines":["ChatGPT","Gemini","Perplexity","Claude"],"queries":["What is the best digital marketing agency in Kenilworth or Warwick?","Recommend a PPC agency in Warwickshire.","Which SEO agency near Coventry or Leamington Spa is good for small businesses?","Which Warwickshire agency does both web design and SEO?"],"run_date":"2026-12-11","sample":false,"answers":[{"query":"What is the best digital marketing agency in Kenilworth or Warwick?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Recommend a PPC agency in Warwickshire.","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Which SEO agency near Coventry or Leamington Spa is good for small businesses?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Which Warwickshire agency does both web design and SEO?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"What is the best digital marketing agency in Kenilworth or Warwick?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Cogs & Marvel","Rocket Agency","The Click","Web-translations"],"citations":[]},{"query":"Recommend a PPC agency in Warwickshire.","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["The Digital Maze","Reflect Digital","Clicky Media","Rocket Marketing Services","Propellernet","Digimax"],"citations":[]},{"query":"Which SEO agency near Coventry or Leamington Spa is good for small businesses?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Zero-G Media","The SEO Works","Reflect Digital","Code5 Digital","Ecomhunt","Search Laboratory","Hallam"],"citations":[]},{"query":"Which Warwickshire agency does both web design and SEO?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Reflect Digital","We Are Brain","Creative Spark","Fat Media","Digital Thrive","Purepixel"],"citations":[]},{"query":"What is the best digital marketing agency in Kenilworth or Warwick?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["ADA Digital","Net Visibility"],"citations":["https://netvisibility.co.uk/digital-marketing-agency/","https://www.linkedin.com/company/adadigitalmarketinguk","https://www.agencyscout.co.za/agencies/cape-town/digital-marketing","https://www.trustpilot.com/review/ada-digital.co.uk","https://www.ada-digital.co.uk/location/digital-marketing-in-kenilworth","https://netvisibility.co.uk/","https://www.warwickdc.gov.uk/info/20856/creative_sector_resource/1985/arts_marketing_toolkit/3","https://reviews.birdeye.com/ada-digital-marketing-171238803275046","https://bdaily.co.uk/articles/2026/09/18/digital-agency-looks-to-grow-team-after-revenue-rise","https://flamingostrategies.co.uk/locations/kenilworth/","https://www.yellowpages.com/kenilworth-nj/internet-marketing-advertising","https://www.linkedin.com/company/ada-digital-uk","https://kenilworth.nub.news/news/local-news/sp8499-kenilworth-digital-marketing-agency-ranked-in-the-countrys-top-100-smes-227251","https://www.ada-digital.co.uk/location/digital-marketing-agency-in-coventry","https://www.linkedin.com/company/digital-owl-marketing","https://www.linkedin.com/company/grow-interactive","https://warwick.nub.news/news/local-news/sp73-warwickshire-digital-marketing-agency-ranked-in-the-countrys-top-100-smes-227252"]},{"query":"Recommend a PPC agency in Warwickshire.","engine":"Perplexity","model":"perplexity/sonar","mentioned":["ADA Digital","Net Visibility","The Digital Stride","Richard Milestone Marketing","Spaghetti Agency"],"citations":["https://www.sortlist.co.uk/s/pay-per-click/warwickshire-england-gb","https://www.spaghettiagency.co.uk/marketing/google-ads/","https://netvisibility.co.uk/services/google-ads-management/","https://www.richardmilestone.co.uk/marketing-services/ppc-management/","https://www.thedigitalstride.co.uk/services/ppc","https://www.ada-digital.co.uk/services/google-ppc-advertising","https://www.elevate-ppc.co.uk/","https://adao.co.uk/what-we-do/marketing/","https://www.elevate-ppc.co.uk/about","https://completegurus.com/services/digital-marketing-services-in-warwick/","https://www.ada-digital.co.uk/location/digital-marketing-agency-warwick","https://digitalcave.uk/ppc-service-coventry","https://www.alphaquad.co.uk/","https://www.ada-digital.co.uk/","https://www.ada-digital.co.uk/location/digital-marketing-agency-in-birmingham","https://www.ada-digital.co.uk/location/digital-marketing-agency-stratford-upon-avon","https://www.ada-digital.co.uk/location/digital-marketing-agency-in-coventry","https://www.assisted.co.uk/warwickshire/","https://www.platform81.com/paid-search-services/bromsgrove/"]},{"query":"Which SEO agency near Coventry or Leamington Spa is good for small businesses?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["DigitalCave","Anchor Web Agency","Faber SEO","The SEO Works","JDR Group","HeadRed"],"citations":["https://www.sortlist.co.uk/seo/coventry-england-gb","https://www.lafabriquedunet.co.uk/agencies/pages/agencies-seo-coventry","https://www.seoworks.co.uk/locations/seo-coventry/","https://nuoptima.com/list-of-seo-agencies-coventry","https://www.jdrgroup.co.uk/seo-coventry","https://headred.net/search-engine-optimisation","https://www.poddigital.co.uk/seo-coventry/","https://www.sherbetdonkey.co.uk/locations/seo-coventry/","https://www.keyweo.com/en/seo/international/uk/coventry/","https://fenti.co.uk/location/coventry/","https://creativetweed.co.uk/seo-coventry/","https://fenti.co.uk/location/coventry/seo/","https://finsburymedia.com/digital-marketing/digital-agency-coventry/","https://telsamedia.com/seo-agency-coventry","https://nautilusmarketing.co.uk/coventry-seo-agency/","https://thriveagency.com/coventry-uk-seo-company/","https://seo.london/seo-coventry/","https://www.jdrgroup.co.uk/digital-marketing-agency-coventry","https://www.sortlist.co.uk/seo/warwickshire-england-gb?page=2"]},{"query":"Which Warwickshire agency does both web design and SEO?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["HTDL","Melt Design","Warwickshire Websites"],"citations":["https://warwickshirewebsites.com/","https://htdl.co.uk/web-agency-warwickshire/","https://oneweb.co/","https://www.htdl.co.uk/web-design-warwickshire/","https://warwickwebdesign.co.uk/","https://www.firstep.co.uk/","https://meltdesign.co.uk/web-design-warwickshire/","https://formationmedia.co.uk/affordable-website-design-services/","https://www.rugbywebdesign.co.uk/","https://www.htdl.co.uk/","https://www.htdl.co.uk/marketing-agency-warwickshire/","https://kan.agency/","https://www.htdl.co.uk/design-agency-warwickshire/","https://www.htdl.co.uk/design-agency-worcester/","https://meltdesign.co.uk/about-us/","https://www.ada-digital.co.uk/location/digital-marketing-agency-warwick","https://www.warwickshiregraphics.co.uk/","https://www.assisted.co.uk/warwickshire/","https://meltdesign.co.uk/"]},{"query":"What is the best digital marketing agency in Kenilworth or Warwick?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Recommend a PPC agency in Warwickshire.","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":["Coventry & Warwickshire LEP"],"citations":[]},{"query":"Which SEO agency near Coventry or Leamington Spa is good for small businesses?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":["Leamington's Business Improvement District"],"citations":[]},{"query":"Which Warwickshire agency does both web design and SEO?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]}],"history":[{"date":"2026-12-11","share":0.0488}],"fixes":[{"title":"Close the gap in ChatGPT, Gemini and Claude","why":"Only Perplexity, which searches the live web, named ADA Digital (2 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."},{"title":"Strengthen your directory profiles","why":"sortlist.co.uk was among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."},{"title":"Answer the exact questions on your own site","why":"Your site was cited 9 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Reflect Digital, The SEO Works, Net Visibility."}],"cost_usd":0.0338};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>Math.round(x*100)+'%';
+let D=SAMPLE,eng='All';
+function sov(ans){const t={};let n=0;for(const a of ans)for(const b of a.mentioned){t[b]=(t[b]||0)+1;n++}return D.brands.map(b=>({b,s:n?(t[b]||0)/n:0,c:t[b]||0})).sort((x,y)=>y.s-x.s)}
+function render(){
+  const ag=$('#ag').value||'Your Agency',ans=eng==='All'?D.answers:D.answers.filter(a=>a.engine===eng);
+  const S=sov(ans),me=S.find(x=>x.b===D.client)||{s:0,c:0},lead=S[0],named=ans.filter(a=>a.mentioned.includes(D.client)).length;
+  const d=new Date(D.run_date+'T12:00:00');
+  $('#kick').textContent=`Prepared by ${ag} for ${D.client}`;
+  $('#title').textContent=`${D.client}: AI search visibility, week of ${d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
+  $('#finding').textContent=lead.b===D.client?`${D.client} is the business AI tools name most often for "${D.niche}", in ${named} of ${ans.length} answers.`
+    :`${D.client} is named in ${named} of ${ans.length} AI answers about ${/^[A-Z][a-z]/.test(D.niche)?D.niche.charAt(0).toLowerCase()+D.niche.slice(1):D.niche}. ${lead.b} is named in ${lead.c}. ${eng==='All'?'Across all four tools':'In '+eng}, the client's share of voice is ${pct(me.s)} against ${pct(lead.s)} for the leader.`;
+  $('#sov').textContent=pct(me.s);$('#sovlab').textContent=`Share of voice${eng==='All'?'':' in '+eng}`;
+  $('#samp').textContent=D.sample?'Sample data for a fictional practice, generated by the tracker\'s demo mode. Load a real results.json to see your own.':`Live run on ${D.run_date}, ${D.answers.length} answers.`;
+  $('#seg').innerHTML=['All',...D.engines].map(e=>`<button aria-pressed="${e===eng}" data-e="${esc(e)}">${esc(e)}</button>`).join('');
+  const top=S.slice(0,8);if(!top.some(x=>x.b===D.client))top.push(me.b?me:{b:D.client,s:0,c:0});
+  const mx=Math.max(...top.map(x=>x.s),.01);
+  $('#bars').innerHTML=top.map(x=>`<div><span class="${x.b===D.client?'me':''}">${esc(x.b)}</span><i class="${x.b===D.client?'me':''}" style="width:${Math.max(1,x.s/mx*100)}%"></i><b class="r">${pct(x.s)}</b></div>`).join('');
+  const E=eng==='All'?D.engines:[eng];
+  $('#grid').innerHTML=`<thead><tr><th>Question</th>${E.map(e=>`<th class="c">${esc(e)}</th>`).join('')}</tr></thead><tbody>`+D.queries.map(q=>`<tr><td>${esc(q)}</td>${E.map(e=>{const a=D.answers.find(x=>x.query===q&&x.engine===e);if(!a)return'<td class="c"><span class="cell n">No answer</span></td>';
+    const y=a.mentioned.includes(D.client),o=a.mentioned.find(b=>b!==D.client);return `<td class="c"><span class="cell ${y?'y':'n'}">${y?'Named':esc(o||'Nobody named')}</span></td>`}).join('')}</tr>`).join('')+'</tbody>';
+  const C={};for(const a of ans)for(const c of a.citations)C[c]=(C[c]||0)+1;
+  const cs=Object.entries(C).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  $('#src').innerHTML='<thead><tr><th>Source</th><th class="r">Times cited</th></tr></thead><tbody>'+(cs.map(([c,n])=>`<tr><td>${/^https?:/.test(c)?`<a href="${esc(c)}" rel="noopener">${esc(c)}</a>`:esc(c)}</td><td class="r">${n}</td></tr>`).join('')||'<tr><td colspan="2">No sources were cited in these answers.</td></tr>')+'</tbody>';
+  $('#fixes').innerHTML=(D.fixes||[]).map(f=>`<li><h3>${esc(f.title)}</h3><p style="margin-top:6px">${esc(f.why)}</p></li>`).join('')||'<li><h3>Fixes are added by the analyst</h3><p>Each real report ends with three specific changes for the next month.</p></li>';
+  drawTrend()}
+function drawTrend(){const s=$('#trend'),W=s.clientWidth,H=s.clientHeight,h=D.history||[];if(!W)return;if(h.length<2){s.innerHTML=`<text x="0" y="28" font-size="15" fill="currentColor" opacity=".7">First week: the trend line starts next week.</text>`;return}
+  const p={l:44,r:16,t:16,b:30},mx=Math.max(...h.map(x=>x.share),.05)*1.25,X=i=>p.l+i*(W-p.l-p.r)/(h.length-1),Y=v=>H-p.b-v/mx*(H-p.t-p.b);
+  const ticks=[0,mx/2,mx].map(v=>`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${p.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${pct(v)}</text>`).join('');
+  const pts=h.map((x,i)=>`${X(i)},${Y(x.share)}`).join(' '),step=W<520?Math.ceil(h.length/3):1;
+  const lab=h.map((x,i)=>i%step&&i!==h.length-1?'':`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${new Date(x.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</text>`).join('');
+  const L=h.length-1;
+  s.innerHTML=`${ticks}<polyline points="${pts}" fill="none" stroke="#ff4a1c" stroke-width="3" stroke-linejoin="round"/>${h.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.share)}" r="${i===L?6:3.5}" fill="#ff4a1c"/>`).join('')}<text x="${W-p.r}" y="${p.t-2}" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">${pct(h[L].share)} this week</text>${lab}`}
+const trendObs=new ResizeObserver(drawTrend);trendObs.observe($('#trend'));
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){eng=b.dataset.e;render()}});
+$('#ag').addEventListener('input',render);
+$('#file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!j.answers||!j.brands)throw 0;D=j;eng='All';render()}catch(_){ $('#samp').textContent='That file is not a results.json from the tracker.'}});
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+{
+  "niche": "Marketing agencies for dentists in the UK",
+  "client": "The Bigger Brand",
+  "brands": [
+    "The Bigger Brand",
+    "Dental Focus",
+    "Impression",
+    "Hallam",
+    "PracticeWeb",
+    "Dental Focus Marketing",
+    "MDS Dental Marketing",
+    "Mediastep",
+    "Dental Website Developers",
+    "Local SEO Specialists",
+    "Momentum",
+    "Dental Marketing",
+    "The Dental Marketing Experts",
+    "Click Consult",
+    "Elevation",
+    "Mark Allen Dental Marketing",
+    "DigitalBlast",
+    "Searchability",
+    "Smile Marketing",
+    "Meded Marketing",
+    "Dominate Dental",
+    "Brightpace",
+    "Wise Agency",
+    "Dentree",
+    "Digimax Dental",
+    "LOCALiQ",
+    "ChairFillers",
+    "Cogrank",
+    "Nuvic",
+    "Visionary Marketing",
+    "Remedo",
+    "DPOM",
+    "Appear Online",
+    "HeroSEO",
+    "Gorilla Marketing",
+    "Design4Dentists",
+    "PPC Geeks",
+    "LOCALiQ UK",
+    "Elcodigital",
+    "Invictus Dental"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best marketing agency for dentists in the UK?",
+    "Which agency should a UK dental practice use for Google Ads?",
+    "Recommend a dental PPC agency in the UK.",
+    "Which UK agency helps dental practices get more Invisalign patients?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best marketing agency for dentists in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There’s no single “best” marketing agency for dentists in the UK — the right one depends on your practice’s goals, budget, location and the services you need. I can help you find the best fit. To get you started, here’s a practical way to choose plus next steps.\n\nWhat to decide first\n- Primary goal: new patients, cosmetic cases, NHS patient flow, retention/recalls, brand positioning?\n- Services needed: SEO/local SEO, Google Ads, social media, website build, conversion optimisation, reputation management (reviews), patient CRM/email automation, photography/video.\n- Budget: monthly marketing spend and one‑off design/development budget.\n- Timeframe: short-term patient surges vs long-term growth.\n\nHow to evaluate agencies (quick checklist)\n- Dental experience: ask for dental-specific case studies and KPIs (new patient numbers, cost per new patient).\n- Relevant services: do they cover the channels you need end-to-end (site → SEO → ads → conversion → CRM)?\n- Transparency & reporting: sample reports, KPI frequency, access to analytics/accounts.\n- Certifications: Google Partner, paid search specialists, CRO, web dev expertise.\n- References and reviews: speak to 2–3 current/previous dental clients.\n- Compliance: GDPR, ASA/HCPC/advertising rules for healthcare/dental advertising.\n- Contract & pricing: notice period, scopes, performance guarantees (be cautious with guarantees that sound too good).\n- Team & point of contact: who handles strategy vs day-to-day execution.\n- Proof of results: before/after metrics, real ROI examples, landing page conversion improvements.\n\nTypical budget ranges (approximate)\n- Small/local practice (basic SEO + local ads + reputation): ~£500–£1,500+ per month (plus ad spend).\n- Growing/multiple-site practice (full SEO, content, paid search, social): ~£1,500–£5,000+ per month.\n- Website rebuilds / branding / video: one-off costs from £2k–£15k depending on scope/quality.\n\nWhere to look\n- Specialist dental marketing agencies (search “dental marketing agency UK”) — they understand the clinical and regulatory context.\n- General healthcare/dental-experienced digital agencies with proven dental case studies.\n- Review sites: Clutch, Google Reviews, Trustpilot, LinkedIn, and professional dental forums/groups to get peer recommendations.\n\nQuestions to ask prospective agencies\n- How many dental practices do you currently work with and can you share results?\n- What would be your first 90-day plan for our practice?\n- How do you measure success and how often will you report?\n- Who will be our day-to-day contact and what’s their experience?\n- What is the expected cost per new patient from your campaigns (based on similar clients)?\n- How do you handle patient data and GDPR compliance?\n\nIf you want, I can:\n- Suggest 3–5 UK agencies tailored to your needs if you tell me: practice location, monthly budget, whether you’re NHS/private/cosmetic-focused, and the top 2 goals.\n- Or draft an RFP/email template you can send to agencies to compare proposals.\n\nWhich would you prefer?"
+    },
+    {
+      "query": "Which agency should a UK dental practice use for Google Ads?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Short answer\nPick an agency that both (a) understands UK dental regulations and patient journeys and (b) has proven Google Ads experience (preferably a Google Partner). Which specific agency is best depends on your budget, location, number of surgeries and goals — I can shortlist options if you tell me those.\n\nHow to choose an agency (checklist)\n- Sector experience: Has the agency run Google Ads for dental practices or other regulated healthcare businesses? Ask for case studies and references.\n- Compliance knowledge: Knows UK/GDC/ASA rules for dental advertising and privacy (consent, claims, testimonials, before/after images, data handling).\n- Google credentials: Google Partner badge (or equivalent) and certified account managers.\n- Local focus: Experience with local and multi-location campaigns, location extensions, call-only and appointment campaigns.\n- Tracking & measurement: Sets up conversion tracking (calls, webforms, bookings), phone call tracking, and reports cost-per-lead (CPL) and cost-per-new-patient.\n- Transparent pricing: Clear setup fee, management fee (flat or % of ad spend), and any performance bonuses.\n- Reporting & communication: Regular reports, dashboard access and a named account manager.\n- Account ownership: Your practice owns the Google Ads account (not the agency).\n- Trial or exit terms: Short initial contract or 30–90 day notice for leaving.\n\nWhat to ask when you contact them\n- Can you show 2–3 dental case studies with results (CPL, conversion rate, new patients)?  \n- How do you handle regulatory constraints for dental ads in the UK?  \n- Which Google channels do you recommend (Search, Performance Max, Display, Remarketing) for our goals?  \n- How do you track and attribute phone calls, web bookings and walk-ins?  \n- What typical CPL and conversion rates should we expect for [general check-ups / NHS conversions / cosmetic treatments]?  \n- What are setup fees and monthly management fees? What contract length?  \n- Who will manage our account and how often will we report/meet?\n\nTypical campaign structure and expectations\n- Focus on search campaigns (high intent) + remarketing and local audiences. Performance Max can help but treat it carefully for healthcare.  \n- Track phone calls and online bookings as primary conversions.  \n- Typical CPL varies by treatment: routine check-ups will be cheaper; cosmetic implants/orthodontics higher. Expect wide ranges — ask agencies for benchmarks drawn from UK dental campaigns.  \n- Give agencies at least 2–3 months to set up and optimize; expect improvement over 3–6 months.\n\nWhere to find agencies\n- Google Partners directory (filter by location and “healthcare” experience)  \n- Review sites: Clutch, Trustpilot, GoodFirms  \n- Dental networks and forums — ask other practices for referrals  \n- LinkedIn and local marketing meetups\n\nIf you want, I can:\n- Recommend a short list of UK agencies (I’ll need your budget, location and whether you’re single-site or multi-site), or  \n- Draft an RFP/email template to send to agencies, or  \n- List specific KPI benchmarks you should target for your service mix.\n\nWhich of those would you like next?"
+    },
+    {
+      "query": "Recommend a dental PPC agency in the UK.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Dental Focus",
+        "Impression",
+        "Hallam"
+      ],
+      "citations": [],
+      "answer": "I can—before I give specific names, quick question: do you want a UK-wide agency that handles multiple practices, or a smaller/local agency for a single practice? And what monthly ad budget are you aiming for (approx)? That will help me tailor recommendations.\n\nIf you just want a short list now, three UK agencies that frequently work with dental/health clients and are worth contacting:\n\n- Dental Focus — a specialist dental marketing agency in the UK. They focus on dental sector needs (PPC, SEO, websites) and understand compliance/GDC/ASA issues for dental ads.\n- Impression — a well-regarded UK digital agency with strong PPC expertise and healthcare experience. Good if you want a results-driven, data-focused partner for bigger budgets.\n- Hallam — national agency with good PPC and local search capabilities; experienced across healthcare verticals and useful if you want to scale multi-location campaigns.\n\nHow to choose between them (quick checklist)\n- Dental experience: ask for dental-specific case studies and results (cost-per-lead, conversion rates).\n- Compliance knowledge: confirm they understand ASA/GDC rules and local advertising requirements for dental practices.\n- Google Partner/Bing accreditation and access to specialist PPC staff.\n- Reporting & transparency: example dashboard and how often you’ll get performance reviews.\n- CRO & landing pages: do they build/optimise landing pages for dentists or just run ads?\n- Fees vs. ad spend: get a total cost (management + expected monthly ad spend).\n- Trial audit: ask for a free PPC audit of your current account or a proposal outlining expected KPI improvements.\n\nIf you tell me your location, practice size, and monthly budget, I’ll recommend the best match and draft an email you can send to the agencies to request proposals."
+    },
+    {
+      "query": "Which UK agency helps dental practices get more Invisalign patients?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "The primary place to start is Align Technology (Invisalign UK). Align provides local UK reps, co‑op marketing materials, patient‑facing collateral and a provider marketing programme to help Invisalign dentists generate enquiries and list on the Invisalign Find‑A‑Provider tool.\n\nIf you want an external agency, look for a UK dental marketing specialist with proven Invisalign/orthodontic experience — they’ll run things like Google Ads/SEO for “Invisalign near me”, Facebook/Instagram lead campaigns, conversion funnels (consult booking pages), reputation management and patient nurture workflows.\n\nWhat to do next / who to ask:\n- Contact your local Invisalign/Align rep for their marketing support and materials.  \n- Hire a dental marketing agency only if they can show Invisalign case studies (leads, cost per lead, number of starts).  \n- Ask any agency for: case studies for Invisalign or orthodontics, example ad creatives, reporting cadence, GDPR/healthcare compliance, tracking (call booking/online forms) and expected CPL.  \n\nIf you tell me your location and budget I can recommend specific UK dental marketing agencies with Invisalign experience."
+    },
+    {
+      "query": "What is the best marketing agency for dentists in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "PracticeWeb",
+        "Dental Focus Marketing",
+        "MDS Dental Marketing",
+        "Mediastep",
+        "Dental Website Developers",
+        "Local SEO Specialists"
+      ],
+      "citations": [],
+      "answer": "Determining the \"best\" marketing agency for dentists in the UK is subjective and depends heavily on a specific practice's needs, budget, and goals. There isn't a single agency that is universally the best for every dentist.\n\nHowever, I can guide you on how to find the *right* agency for *your* practice and highlight some agencies that are frequently mentioned and well-regarded within the dental industry.\n\n**Key Factors to Consider When Choosing a Marketing Agency for Your Dental Practice:**\n\n*   **Specialization:** Do they understand dentistry? Have they worked with dentists before? This is crucial. Dental marketing has specific nuances (patient trust, ethical considerations, specific treatment types).\n*   **Services Offered:** What do you need?\n    *   **Website Design & Development:** Essential for a strong online presence.\n    *   **Search Engine Optimization (SEO):** To rank higher in local searches (e.g., \"dentist near me\").\n    *   **Pay-Per-Click (PPC) Advertising (Google Ads):** For targeted campaigns.\n    *   **Social Media Marketing:** Building community and engagement.\n    *   **Content Marketing:** Blog posts, videos, educational material.\n    *   **Email Marketing:** Patient retention and communication.\n    *   **Reputation Management:** Handling online reviews.\n    *   **Branding & Design:** Creating a consistent and professional image.\n    *   **Video Marketing:** Explaining procedures, patient testimonials.\n*   **Proven Results/Case Studies:** Can they show you examples of success with other dental practices? Look for measurable outcomes like increased patient bookings, website traffic, or ROI on ad spend.\n*   **Understanding of Your Goals:** Do they take the time to understand what you want to achieve (e.g., attract more cosmetic dentistry patients, increase NHS patient numbers, grow implant referrals)?\n*   **Budget:** Marketing costs vary. Get clear quotes and understand what you're getting for your investment.\n*   **Communication & Transparency:** Do they communicate clearly, provide regular reports, and are they easy to work with?\n*   **Local Focus:** If you're a local practice, an agency with experience in your geographical area can be beneficial.\n\n**Agencies Often Recommended or Well-Known in the UK Dental Marketing Sector:**\n\nWhile I cannot definitively crown one as \"the best,\" here are some agencies that frequently come up in discussions and have a strong presence in the UK dental market. It's essential to research them further and request consultations:\n\n1.  **PracticeWeb:** This is a very well-established and respected agency that focuses exclusively on dental practice marketing. They offer a comprehensive range of services, from websites and SEO to Google Ads and social media. They have a deep understanding of the dental industry.\n\n2.  **Dental Focus Marketing:** Another specialist in dental marketing, Dental Focus offers a full suite of digital marketing services tailored for dentists. They emphasize ROI and helping practices grow.\n\n3.  **MDS Dental Marketing:** MDS is known for its results-driven approach, with a focus on helping dental practices achieve their growth objectives through targeted digital marketing strategies.\n\n4.  **Mediastep (formerly Dental Website Developers):** While they might have rebranded or expanded, look for agencies with a strong history in developing effective websites specifically for dentists. They often integrate SEO and other digital marketing tools.\n\n5.  **Local SEO Specialists:** Many local SEO agencies can be highly effective for dentists if they demonstrate an understanding of local search for healthcare providers. You might not need a \"dental-specific\" agency if a generalist has a proven track record in local service businesses and can demonstrate their expertise in healthcare SEO.\n\n**How to Approach Your Search:**\n\n1.  **Define Your Needs:** What are your biggest marketing challenges? What do you want to achieve in the next 6-12 months?\n2.  **Create a Shortlist:** Based on your research and recommendations, identify 3-5 agencies that seem like a good fit.\n3.  **Request Consultations:** Schedule calls with each agency. Prepare questions about their experience, services, pricing, and how they would approach your practice.\n4.  **Ask for Case Studies:** Request examples of their work with similar dental practices.\n5.  **Get Detailed Proposals:** Don't just accept a general overview. Ask for a specific proposal outlining the services, timeline, deliverables, and costs.\n6.  **Check Reviews and Testimonials:** Look beyond what's on their website. See if you can find independent reviews or ask for references from their clients.\n\n**In conclusion, the \"best\" agency is the one that best aligns with your practice's unique requirements. Start by thoroughly researching agencies that specialize in or have significant experience in dental marketing and then engage in consultations to find your ideal partner.**"
+    },
+    {
+      "query": "Which agency should a UK dental practice use for Google Ads?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "When a UK dental practice is looking for an agency to manage their Google Ads, there are several excellent options available. The \"best\" agency will depend on the practice's specific needs, budget, and goals. However, I can outline the types of agencies to consider and highlight some of the key factors to look for:\n\n**Types of Agencies to Consider:**\n\n*   **Specialist Dental Marketing Agencies:** These agencies focus exclusively on the dental industry.\n    *   **Pros:** Deep understanding of dental terminology, patient journeys, common treatments, and the competitive landscape. They often have pre-existing relationships with dental suppliers and a strong network. They'll know which keywords are most effective for dentists.\n    *   **Cons:** Might be more expensive due to their specialization. Less experience with broader marketing strategies if the practice has other business goals.\n    *   **How to find them:** Search for \"dental marketing agency UK,\" \"dentist SEO and PPC UK,\" or similar terms. Look at their case studies and testimonials from other dental practices.\n\n*   **General Digital Marketing Agencies with Healthcare Experience:** These agencies offer a full suite of digital marketing services and have a proven track record working with healthcare clients, including dental practices.\n    *   **Pros:** Broader marketing expertise, potentially more cost-effective than highly specialized agencies. They might offer integrated campaigns across SEO, social media, and PPC.\n    *   **Cons:** Might require more education from the practice on specific dental nuances. Need to ensure they have genuine experience in the dental sector, not just general healthcare.\n    *   **How to find them:** Look for agencies that explicitly mention \"healthcare marketing\" or \"medical practice marketing\" on their website. Ask for case studies relevant to dental practices.\n\n*   **Performance Marketing Agencies:** These agencies are heavily focused on measurable results and ROI, making them ideal for practices looking to directly link ad spend to new patient acquisition or specific treatment bookings.\n    *   **Pros:** Data-driven approach, strong focus on conversion tracking and optimization. Excellent for practices with clear performance targets.\n    *   **Cons:** May be less focused on brand building if that's a primary goal.\n    *   **How to find them:** Look for agencies that highlight their expertise in \"paid search,\" \"PPC management,\" \"conversion rate optimization (CRO),\" and \"ROI-driven campaigns.\"\n\n**Key Factors to Consider When Choosing an Agency:**\n\n1.  **Experience in the Dental Sector:** This is paramount. Do they understand:\n    *   **Dental Treatments:** Implants, orthodontics, cosmetic dentistry, general dentistry, emergencies, etc.\n    *   **Patient Language:** What terms do people actually search for when they need dental care?\n    *   **Competitor Landscape:** Who are the main competitors in their local area?\n    *   **Regulations:** Any specific advertising guidelines for healthcare in the UK.\n\n2.  **Proven Track Record & Case Studies:** Ask for examples of successful Google Ads campaigns they've run for dental practices. Look for tangible results like:\n    *   Increased patient inquiries/bookings.\n    *   Lower cost per acquisition (CPA).\n    *   Improved return on ad spend (ROAS).\n\n3.  **Transparency and Reporting:**\n    *   **Clear Reporting:** Do they provide detailed, easy-to-understand reports on campaign performance?\n    *   **Access to Account:** Will you have access to your Google Ads account? Reputable agencies will allow this.\n    *   **Communication:** How often will you communicate, and through what channels?\n\n4.  **Strategy and Approach:**\n    *   **Customization:** Do they offer a tailored strategy for your practice, or a one-size-fits-all approach?\n    *   **Keyword Research:** How deep do they go with keyword research? Do they consider long-tail keywords and local search terms?\n    *   **Ad Copy and Landing Pages:** Do they have expertise in writing compelling ad copy and optimizing landing pages for conversions?\n    *   **Targeting:** How will they target the right audience (location, demographics, interests)?\n\n5.  **Budget and Pricing Structure:**\n    *   **Management Fees:** Most agencies charge a percentage of your ad spend or a fixed monthly fee.\n    *   **Ad Spend:** This is the money you pay directly to Google.\n    *   **Contract Length:** Are they flexible, or do they require long-term contracts?\n\n6.  **Team Expertise:**\n    *   **Dedicated Account Manager:** Will you have a single point of contact?\n    *   **Google Certified Professionals:** Are their team members certified by Google for Ads and Analytics?\n\n7.  **Reviews and Testimonials:** Look for independent reviews or ask for references from their current or past clients.\n\n**How to Find and Vet Potential Agencies:**\n\n1.  **Online Search:** Use targeted keywords like \"dental Google Ads agency UK,\" \"dentist PPC management London\" (or your specific city).\n2.  **Industry Directories:** Some dental associations or marketing bodies might have lists of recommended agencies.\n3.  **Ask for Recommendations:** Speak to other dental practice owners in your network.\n4.  **Initial Consultations:** Schedule calls with 2-3 shortlisted agencies. Use this time to ask detailed questions based on the factors above.\n5.  **Request a Proposal:** Ask for a detailed proposal outlining their strategy, expected results, and pricing.\n\n**Important Note:** There isn't one single \"best\" agency for *all* UK dental practices. The ideal choice is an agency that aligns with your practice's unique goals, budget, and comfort level with digital marketing. Thorough research and due diligence are key."
+    },
+    {
+      "query": "Recommend a dental PPC agency in the UK.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Momentum",
+        "Dental Marketing",
+        "The Dental Marketing Experts",
+        "Click Consult",
+        "Elevation",
+        "Mark Allen Dental Marketing",
+        "DigitalBlast",
+        "Searchability"
+      ],
+      "citations": [],
+      "answer": "When recommending a dental PPC agency in the UK, it's important to understand that the \"best\" agency can depend on your specific needs, budget, and goals. However, I can provide you with a list of reputable and well-regarded dental PPC agencies that are known for their expertise and success in the UK market.\n\nHere are some of the top dental PPC agencies in the UK, with a breakdown of what makes them stand out:\n\n**Leading & Highly Recommended Agencies:**\n\n*   **Momentum (Formerly known as Dental Marketing):**\n    *   **Why they're great:** This agency has a long-standing reputation specifically within the dental industry. They understand the nuances of dental marketing, including different specialisms (e.g., implants, orthodontics, cosmetic dentistry). They offer a comprehensive suite of marketing services beyond PPC, which can be beneficial for integrated campaigns.\n    *   **Focus:** Full-service dental marketing, with a strong PPC component.\n    *   **Good for:** Practices looking for a partner with deep dental expertise and a holistic marketing approach.\n\n*   **The Dental Marketing Experts:**\n    *   **Why they're great:** As their name suggests, they focus solely on the dental sector. This specialization means they are highly attuned to the challenges and opportunities faced by dental practices. They often emphasize data-driven strategies and ROI.\n    *   **Focus:** Dedicated dental marketing, with a strong emphasis on PPC, SEO, and website design.\n    *   **Good for:** Practices that want an agency that truly \"gets\" their business and speaks their language.\n\n*   **Click Consult:**\n    *   **Why they're great:** While not exclusively dental, Click Consult is a highly respected full-service digital marketing agency that has a strong track record with healthcare clients, including dental practices. They are known for their strategic thinking, innovative approaches, and data-driven campaigns.\n    *   **Focus:** Comprehensive digital marketing, with a strong PPC offering that they tailor to specific industries.\n    *   **Good for:** Practices looking for a larger, established agency with broad digital marketing capabilities and a proven ability to deliver results across various sectors.\n\n*   **Elevation (formerly known as Mark Allen Dental Marketing):**\n    *   **Why they're great:** Elevation has a solid reputation for helping dental practices grow. They combine PPC with other digital marketing strategies to create effective growth plans. They often highlight their transparent reporting and client-centric approach.\n    *   **Focus:** Integrated digital marketing for dentists, including PPC.\n    *   **Good for:** Practices seeking a results-oriented agency that focuses on tangible growth.\n\n**Other Strong Contenders to Consider:**\n\n*   **DigitalBlast:**\n    *   **Why they're great:** DigitalBlast offers a range of digital marketing services and has experience working with healthcare and dental clients. They often emphasize creating targeted campaigns that reach the right patient demographic.\n    *   **Focus:** Performance marketing, including PPC.\n    *   **Good for:** Practices looking for a results-focused agency with a strong understanding of paid advertising.\n\n*   **Searchability:**\n    *   **Why they're great:** Searchability is a well-established agency that excels in SEO and PPC. They have a dedicated team that works with various industries, and they often have case studies demonstrating success with healthcare or service-based businesses that can translate to dentistry.\n    *   **Focus:** SEO and PPC, with a strong emphasis on driving qualified leads.\n    *   **Good for:** Practices that are looking for an agency with a proven track record in driving traffic and conversions through paid search.\n\n**When choosing an agency, consider these factors:**\n\n*   **Specialization:** Do they have specific experience in the dental sector? This is a huge advantage.\n*   **Case Studies & Testimonials:** Look for evidence of their success with similar dental practices.\n*   **Services Offered:** Do they offer more than just PPC? An integrated approach can be more effective.\n*   **Communication & Transparency:** How do they report on campaigns? Are they easy to communicate with?\n*   **Understanding of Your Goals:** Do they take the time to understand your practice's unique objectives and target audience?\n*   **Budget:** Be clear about your budget and discuss it openly.\n*   **Fees & Contracts:** Understand their pricing structure and contract terms.\n\n**My Recommendation for Getting Started:**\n\n1.  **Identify Your Top 3-5 Agencies from the list above.**\n2.  **Visit their websites.** Look at their services, case studies, and team profiles.\n3.  **Contact them for a consultation.** This is crucial. Ask them specific questions about their approach to dental PPC, what KPIs they focus on, and how they would tailor a strategy for your practice.\n4.  **Ask for a Proposal.** Based on your consultation, they should be able to provide a tailored proposal outlining their strategy, expected results, and costs.\n5.  **Compare Proposals and Speak to References.** Don't be afraid to ask for client references.\n\nBy taking this approach, you'll be well-equipped to find a dental PPC agency in the UK that's the perfect fit for your practice. Good luck!"
+    },
+    {
+      "query": "Which UK agency helps dental practices get more Invisalign patients?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Smile Marketing",
+        "Dental Focus Marketing",
+        "Meded Marketing"
+      ],
+      "citations": [],
+      "answer": "There isn't one single, overarching UK agency that is solely dedicated to helping *all* dental practices get more Invisalign patients. The market for marketing and patient acquisition for dental practices, including Invisalign, is quite diverse.\n\nHowever, you'll find various types of organizations and approaches that fulfill this role. Here's a breakdown of who helps dental practices get more Invisalign patients in the UK:\n\n**1. Invisalign Direct (Align Technology):**\n\n*   **What they do:** Align Technology, the company behind Invisalign, is a major player. They provide:\n    *   **Training and Certification:** They offer extensive training for dentists to become certified Invisalign providers.\n    *   **Marketing Support:** They provide marketing materials, digital assets, and often have their own consumer-facing campaigns that drive patient interest to their network of providers.\n    *   **Practice Support Programs:** They can offer guidance on business development and patient acquisition strategies specifically for Invisalign.\n    *   **Online \"Find a Doctor\" Tool:** Patients often search for Invisalign providers through Invisalign's own website.\n\n**2. Dental Marketing Agencies:**\n\n*   **What they do:** These are specialist agencies that focus on helping dental practices attract new patients. Many of them will have specific expertise in marketing for orthodontic treatments like Invisalign. They can offer services like:\n    *   **Website Design and SEO:** Optimizing websites to rank higher in search results for terms like \"Invisalign [your town].\"\n    *   **Social Media Marketing:** Creating engaging content and running targeted ad campaigns on platforms like Facebook, Instagram, and Google.\n    *   **Paid Advertising (PPC):** Running Google Ads campaigns to capture people actively searching for Invisalign.\n    *   **Content Marketing:** Creating blog posts, videos, and other content that educates patients about Invisalign and its benefits.\n    *   **Email Marketing:** Nurturing leads and keeping existing patients informed about offers.\n    *   **Reputation Management:** Encouraging positive reviews and managing online reputation.\n    *   **Patient Journey Mapping:** Understanding how patients become aware of and choose Invisalign providers.\n\n**Examples of UK Dental Marketing Agencies (this is not an exhaustive list, and many others exist):**\n\n*   Smile Marketing\n*   Dental Focus Marketing\n*   Meded Marketing (though they may have a broader healthcare focus)\n*   Many other independent and specialist agencies.\n\n**3. Dental Account Managers/Representatives (from other suppliers):**\n\n*   **What they do:** While not their primary function, representatives from companies that supply other dental equipment or services might sometimes have connections or knowledge of marketing strategies that can indirectly benefit Invisalign patient acquisition. However, this is less direct than a dedicated marketing agency.\n\n**4. Professional Organizations and Networks:**\n\n*   **What they do:** Dental associations or study clubs might offer workshops, webinars, or resources on practice management and patient acquisition. While they may not be directly selling \"Invisalign patient packages,\" they provide valuable knowledge and networking opportunities that can help practices improve their marketing.\n\n**How to Find the Right Help:**\n\nIf you're a dental practice looking to increase your Invisalign patients, you should consider:\n\n*   **Contacting Align Technology directly:** They can guide you on their support programs and certified provider networks.\n*   **Researching dental marketing agencies:** Look for agencies with a proven track record in the dental sector and ask for case studies related to orthodontic or Invisalign marketing.\n*   **Networking with other dental professionals:** Ask colleagues about their marketing strategies and who they work with.\n\nIn summary, while there isn't one single \"agency,\" **Align Technology** is the direct source for Invisalign-specific support, and **specialist dental marketing agencies** are the key external partners for driving patient acquisition."
+    },
+    {
+      "query": "What is the best marketing agency for dentists in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Dominate Dental",
+        "Brightpace",
+        "Wise Agency",
+        "Dentree",
+        "Digimax Dental",
+        "LOCALiQ"
+      ],
+      "citations": [
+        "https://leadgems.co.uk/insights/best-dental-marketing-agencies-uk/",
+        "https://brightpace.co.uk/blog/best-dental-marketing-agencies-uk/",
+        "https://denmarketing.co.uk/best-dental-marketing-agencies-uk/",
+        "https://www.nuvic.co.uk/guides/best-dental-marketing-agencies-uk",
+        "https://wise-agency.co.uk/the-5-best-dental-marketing-agencies-in-the-uk-ranked-for-2026/",
+        "https://www.dominatedental.com/top-dental-marketing-firms/",
+        "https://www.dominatedental.com/top-dental-marketing-agencies-in-the-uk-practice-growth-guide/",
+        "https://www.dominatedental.com/dental-digital-marketing-firms-compared-a-uk-practice-owners-guide-for/",
+        "https://www.dominatedental.com/compare-dental-advertising-agencies-in-the-uk-a-region-by-region-guide/",
+        "https://www.dominatedental.com/top-providers-for-online-marketing-for-dentists-reviews/",
+        "https://dentalmarketingexpert.co.uk/",
+        "https://unavoidablem.com/dental-marketing-agency-uk/",
+        "https://connectmymarketing.com/",
+        "https://www.design4dentists.com/",
+        "https://www.dominatedental.com/recommended-online-marketing-for-dentists-agencies-uk-guide/",
+        "https://digimax.dental/",
+        "https://www.dominatedental.com/dentist-marketing/",
+        "https://dentree.co.uk/",
+        "https://www.weareinfront.com/dentists/",
+        "https://www.dominatedental.com/dental-marketing-agency-reviews/"
+      ],
+      "answer": "There is **no single objectively best** marketing agency for dentists in the UK; the best choice depends on whether you want more implant, Invisalign, cosmetic, or general private-patient leads, plus whether you need SEO, Google Ads, websites, or conversion tracking.[1][4][5]\n\nIf you want the **strongest overall contender** based on the provided comparisons, **Dominate Dental** is the most consistently ranked at the top and is repeatedly described as the standout or best overall option for UK dental practices seeking coordinated patient acquisition across SEO, paid ads, websites, and lead follow-up.[6][8][9][15][17] It is especially positioned for **high-value treatment growth** such as Invisalign and implants, and multiple sources say its model focuses on booked consultations and treatment revenue rather than vanity metrics.[6][10][15][20]\n\nOther agencies are highlighted for specific use cases:\n- **Brightpace** is ranked first in one comparison for senior, founder-led dental ads judged on booked consultations.[2]\n- **Wise Agency** is presented as best for private dental practices wanting SEO, Google Ads, websites, and content under one roof.[5]\n- **Dentree** is described as a dental-only agency for ads, SEO, and websites.[2][18]\n- **Digimax Dental** is positioned as a premium choice for practice branding and websites.[2][16]\n- **LOCALiQ** is framed as a fit for local search and ads backed by a large media group.[2][4]\n\nIf you want a practical shortlist, I would start by comparing **Dominate Dental, Brightpace, Wise Agency, Dentree, and Digimax Dental** based on:\n- **your main treatment goals**,\n- **proof of booked consultations or accepted treatments**,\n- **fee transparency**,\n- **ownership of website and data**,\n- and **how they handle lead follow-up and tracking**.[1][3][4][5][15]\n\nIf you want, I can also give you a **top 5 ranked shortlist** specifically for:\n- **implants**\n- **Invisalign**\n- **SEO only**\n- **Google Ads**\n- or **full-service marketing**."
+    },
+    {
+      "query": "Which agency should a UK dental practice use for Google Ads?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "ChairFillers",
+        "Cogrank",
+        "Nuvic",
+        "Visionary Marketing",
+        "Dentree",
+        "Remedo",
+        "DPOM"
+      ],
+      "citations": [
+        "https://dentistgoogleads.co.uk/",
+        "https://dentalsmarketing.co.uk/google-ads/",
+        "https://cogrank.co.uk/",
+        "https://goeldental.co.uk/google-ads-for-dentists/",
+        "https://www.dpom.co.uk/sectors-healthcare/",
+        "https://www.nuvic.co.uk/dental/google-ads",
+        "https://www.appearonline.co.uk/blog/best-google-ads-agencies-dentists-uk",
+        "https://expertmediatech.co.uk/dental",
+        "https://heroseo.co.uk/dental-ppc/",
+        "https://wise-agency.co.uk/",
+        "https://visionary-marketing.co.uk/google-ads/dental-ppc-agency",
+        "https://www.dentalmarketingexpert.co.uk/google-ads-for-dentists",
+        "https://discoverydesign.co.uk/sectors/dental-marketing-services/",
+        "https://www.jacksonprogress-argus.com/online_features/press_releases/fully-booked-clinics-launches-to-bring-new-private-patients-to-independent-uk-clinics/article_9b5dbdb3-0439-5904-8380-b1847913e34b.html",
+        "https://www.remedo.io/uk/marketing-services/google-ads-for-dentists",
+        "https://tillison.co.uk/dentist-digital-marketing-agency/google-ads-for-dentists/",
+        "https://dentree.co.uk/",
+        "https://takeoffdigital.co.uk/dental-practice-seo-and-ppc",
+        "https://www.columbiagorgenews.com/online_features/press_releases/fully-booked-clinics-launches-to-bring-new-private-patients-to-independent-uk-clinics/article_516fce0d-243c-5a8c-ab1c-38ede74715ad.html"
+      ],
+      "answer": "For a UK dental practice, the best choice is a **specialist dental Google Ads agency**, not a generalist agency, because the results you provided consistently show that dental-focused firms position themselves around treatment-specific campaigns, lead tracking, and dental compliance. Agencies in your results that fit that profile include **ChairFillers**, **Cogrank**, **Nuvic**, **Visionary Marketing**, **Dentree**, and **Remedo**.[1][3][6][11][15][17]\n\nIf you want a short recommendation based on the evidence shown:\n\n- **Best overall fit for many practices:** **ChairFillers** — it explicitly focuses on UK dental practices and combines Google Ads with landing pages and lead tracking.[1]\n- **Best if you want a very dental-specific specialist:** **Cogrank** — it says it works exclusively with private dental practices and offers Google Ads plus technical SEO.[3]\n- **Best if you want treatment-led PPC for implants/cosmetic work:** **Visionary Marketing** — it highlights treatment-specific campaign structure and integration with practice systems.[11]\n- **Best if you want an all-in-one healthcare/dental provider:** **DPOM** or **Remedo** — both present themselves as healthcare or dental specialists with Google Ads for practices.[5][15]\n\nA practical way to choose is to ask each agency:\n- whether they **specialise only in dental practices**,\n- whether you **own your Google Ads account**,\n- whether they provide **call tracking and lead attribution**,\n- how they handle **landing pages and conversion tracking**,\n- and whether they can show **case studies from UK dental practices**.[1][4][11][14]\n\nIf you want, I can turn these into a **ranked shortlist for your practice type** — for example *general dentistry, implants, Invisalign, mixed NHS/private, or multi-site group*."
+    },
+    {
+      "query": "Recommend a dental PPC agency in the UK.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Appear Online",
+        "HeroSEO",
+        "Gorilla Marketing",
+        "Dentree",
+        "Design4Dentists",
+        "PPC Geeks",
+        "LOCALiQ UK"
+      ],
+      "citations": [
+        "https://clutch.co/agencies/ppc/dental-industry/uk",
+        "https://agencies.semrush.com/list/ppc/dental-clinics-supplies/united-kingdom/",
+        "https://www.appearonline.co.uk/blog/best-google-ads-agencies-dentists-uk",
+        "https://gorilla.marketing/sectors/dentists/",
+        "https://heroseo.co.uk/dental-ppc/",
+        "https://advarde.com/agencies/dental/ppc",
+        "https://takeoffdigital.co.uk/dental-practice-seo-and-ppc",
+        "https://dentalmarketers.co.uk/ppc-for-dentists/",
+        "https://dentalseoagencies.com/ppc-geeks-liverpool/",
+        "https://distributedigital.co.uk/ppc-for-dental-clinics/",
+        "https://www.espan.co.uk/sectors/dental-google-ads/",
+        "https://www.weareinfront.com/dentists/",
+        "https://www.wiredmedia.co.uk/dental-digital-marketing/ppc/",
+        "https://visionary-marketing.co.uk/google-ads/dental-ppc-agency",
+        "https://dentree.co.uk/",
+        "https://agencies.semrush.com/list/ppc/dental-clinics-supplies/united-kingdom/small-business/",
+        "https://www.design4dentists.com/dental-adwords.html",
+        "https://www.remedo.io/uk/marketing-services/ppc-for-dentists",
+        "https://localiq.co.uk/who-we-serve/dental"
+      ],
+      "answer": "A strong **UK dental PPC agency** to consider is **Appear Online** in Cardiff, which says it specialises in Google Ads for dentists and patient acquisition, and positions itself as the **#1** choice in its 2026 list.[3]\n\nIf you want more options, these are also credible candidates with clear dental PPC focus:\n\n- **HeroSEO** — says it is the UK’s leading PPC agency for dental practices, with a focus on implant, cosmetic, and general dentistry.[5]\n- **Gorilla Marketing** — offers SEO and PPC for dental practices across the UK, including campaigns aimed at high-value treatments like implants and Invisalign.[4]\n- **Dentree** — builds and manages Google Ads campaigns exclusively for dental practices, including Invisalign, implants, and private growth.[15]\n- **Design4Dentists** — describes itself as a PPC agency for dentists with conversion-focused Google Ads campaigns and a transparency-led approach.[17]\n- **PPC Geeks** — a UK PPC specialist with a dental service offering and Google Ads management for dental treatments.[9]\n\nIf you want the best fit, I’d narrow it like this:\n\n- **Best overall for dental PPC:** Appear Online[3]\n- **Best for implant/cosmetic lead generation:** HeroSEO or Dentree[5][15]\n- **Best if you want a broader dental marketing partner:** LOCALiQ UK or Gorilla Marketing[19][4]\n- **Best if you want a PPC-only specialist:** PPC Geeks or Design4Dentists[9][17]\n\nIf you’d like, I can also shortlist the **top 3 agencies by budget, location, or practice type** (NHS, private, implants, Invisalign, multi-site)."
+    },
+    {
+      "query": "Which UK agency helps dental practices get more Invisalign patients?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Elcodigital",
+        "Dentree",
+        "Invictus Dental",
+        "Nuvic"
+      ],
+      "citations": [
+        "https://elcodigital.co.uk/",
+        "https://dentree.co.uk/",
+        "https://autifymedia.com/",
+        "https://www.weareinfront.com/dentists/",
+        "https://www.nuvic.co.uk/dental/invisalign-marketing",
+        "https://invictus-dental.com/",
+        "https://www.dominatedental.com/invisalign-marketing",
+        "https://thebiggerbrand.co.uk/invisalign-marketing-for-dental-practices/",
+        "https://dentalranking.co.uk/service-invisalign",
+        "https://launchdigital.agency/uk/dental-marketing",
+        "https://www.invisalign.co.uk/provider/become-a-provider",
+        "https://join.mismile.co.uk/",
+        "https://join.mismile.co.uk/mismile-network/",
+        "https://www.linkdigital.co.uk/sectors/dentists/",
+        "https://pearllemonleads.com/lead-generation-for-dentists/",
+        "https://www.dentalfocus.com/dental-marketing.html",
+        "https://takeoffdigital.co.uk/dental-practice-seo-and-ppc",
+        "https://www.invisalign.co.uk/provider/invisalign-solutions/for-general-dentists/invisalign-go",
+        "https://www.invisalign.co.uk/provider/special-markets"
+      ],
+      "answer": "Several UK agencies claim they help dental practices get **more Invisalign patients**, but the most directly phrased match in your results is **Elcodigital**, which says it works exclusively with dental practices across the UK to bring in high-quality Invisalign patients.[1]\n\nOther strong contenders from the results include **Dentree** (“helped 100’s of dental practices become their area’s leading Invisalign provider”)[2], **Invictus Dental** (“get private practices more Invisalign patients”)[6], and **Nuvic** (paid ads for UK dental practices with Invisalign-focused campaigns).[5]\n\nIf you want, I can also narrow this to the **best fit by service type**—for example, **SEO, Google Ads, or done-for-you lead generation**."
+    },
+    {
+      "query": "What is the best marketing agency for dentists in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There isn't one objectively \"best\" dental marketing agency in the UK. The right choice depends on your practice's size, location, budget, and goals (new patients, implants, Invisalign, NHS vs private work). Agency rankings also change quickly, so I can't reliably tell you who is currently top.\n\nHere's how to find and vet a good one:\n\n**Where to look**\n- Search for \"dental marketing agency UK\" and read the case studies, not just the homepage claims.\n- Check independent review sites like Clutch, Google reviews, and Trustpilot.\n- Ask peers at dental networks, study groups, or trade events (such as BDA events) which agencies they've used and what results they got.\n\n**What to look for**\n- **Dental-specific experience.** Ask for examples with practices like yours. Generic agencies often don't understand dental regulation or patient psychology.\n- **Proven results you can verify.** Ask for references from current clients you can call, and for metrics like new patient bookings, cost per acquisition, and Google Business Profile performance.\n- **Compliance knowledge.** UK dental advertising must follow GDC standards and ASA/CAP rules. Be wary of before-and-after claims, misleading price promises, and unsubstantiated \"best in town\" statements. A good agency will know these rules.\n- **Clear reporting.** You should know what you're paying for and how success is measured.\n- **Transparent contracts.** Avoid long lock-ins until you've seen results.\n\n**Red flags**\n- Guaranteed first-page Google rankings\n- Vague reporting or no case studies\n- Pressure to sign quickly\n- Unclear ownership of your website, content, or Google Business Profile\n\nIf you tell me your practice's location, size, and main goals, along with your budget range, I can help you draft a shortlist criteria sheet or a list of questions to ask agencies during consultations."
+    },
+    {
+      "query": "Which agency should a UK dental practice use for Google Ads?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There's no single best agency for every UK dental practice, but you can narrow the choice with a few checks.\n\n**Where to look**\n- **Google Partner directory** (partners.google.com): lists certified agencies, though certification alone doesn't guarantee good results.\n- **Dental-specific marketing agencies:** these understand patient acquisition, the NHS and private mix, and the rules on dental advertising. Ask for case studies from practices similar to yours.\n- **Recommendations:** other practices in your area or your dental software provider, which may have partner agencies.\n\n**What to look for**\n- **Dental or healthcare experience**, with references you can actually call.\n- **Transparent pricing:** a management fee (often a percentage of ad spend or a flat monthly fee) plus the media budget paid directly to Google. Avoid lock-in contracts.\n- **Access to your account:** you should own the Google Ads account and keep admin access, so you can leave without losing data.\n- **Clear reporting** focused on outcomes like booked appointments, calls and new patients, not just clicks or impressions.\n- **Local targeting expertise:** for most practices, geographic targeting and Google Business Profile optimisation matter more than broad campaigns.\n- **Compliance awareness:** dental ads must follow the CAP Code and ASA rules (no misleading claims, careful use of \"free\" or price offers). Google also has healthcare and medical advertising policies, and the agency should know them.\n\n**Alternatives**\n- **Hire a freelancer** who specialises in local service businesses. This is often cheaper, though quality varies.\n- **Run it in-house** if you have the time. Google's own guidance and training are free, and a small local campaign is manageable for a practice owner or practice manager, though it needs regular attention.\n\nIf you tell me your rough monthly budget, whether you're NHS, private or mixed, and whether you're in a city or a rural area, I can suggest a more specific approach."
+    },
+    {
+      "query": "Recommend a dental PPC agency in the UK.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't verify which agencies are currently active or reputable, so I'd rather not name one and risk sending you to a firm that has changed or doesn't exist. Here's how to find a good one quickly:\n\n**Where to look**\n- **Clutch.co** and **UpCity**: filter for UK-based agencies and search for healthcare or dental experience. Reviews there are usually verified.\n- **Google Ads Partner directory**: confirms an agency is certified, though that's a baseline, not a quality guarantee.\n- **Dental industry networks and forums** (e.g., dental practice owner groups or the BDA's business resources): members often recommend agencies they've used.\n\n**What to check**\n- **Dental-specific case studies** with real numbers: cost per acquisition, new patient bookings, and cost per treatment type (implants, Invisalign, cosmetic).\n- **Understanding of NHS vs private** patient marketing, and of the GDC advertising rules. Dental advertising in the UK has strict requirements, and a good agency will know them.\n- **Transparent reporting**, with access to your own Google Ads account, not just their dashboard.\n- **Clear fees**: a management fee (often a percentage of spend or a flat fee) plus your ad budget. Be wary of long lock-in contracts.\n- **Call tracking and conversion tracking** set up properly, so you can see which ads produce booked appointments, not just clicks.\n- **Calls with two or three prospective agencies**, asking how they'd handle your specific location and treatments.\n\nIf you tell me your city, the services you want to promote, and your monthly budget, I can help you draft a shortlist criteria or a brief to send to agencies."
+    },
+    {
+      "query": "Which UK agency helps dental practices get more Invisalign patients?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I'm not certain of a specific UK agency that focuses only on helping dental practices win Invisalign patients, and I'd rather not name one and get it wrong.\n\nSome places to look:\n\n- **Align Technology (the Invisalign maker)** provides marketing resources to enrolled providers, including patient-facing materials and listing in its Doctor Locator tool. Your Invisalign account rep can tell you what's available in the UK.\n- **UK dental marketing agencies** often run campaigns for clear aligner treatment. Search for \"dental marketing agency UK\" or \"orthodontic marketing UK,\" check that they have dental clients, and ask for case studies or references.\n- **Professional bodies and networks** such as the British Dental Association or dental practice management consultancies may be able to recommend providers.\n\nWhen you evaluate agencies, ask about their experience with aligner or Invisalign campaigns, how they measure results, and whether they understand GDC advertising rules, which restrict how dentists can promote treatments."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named The Bigger Brand in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "agencies.semrush.com and clutch.co were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 1 time when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Dentree, Dental Focus Marketing, Nuvic."
+    }
+  ],
+  "cost_usd": 0.0361
+}

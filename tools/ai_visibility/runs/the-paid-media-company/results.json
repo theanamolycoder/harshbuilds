@@ -1,0 +1,385 @@
+{
+  "niche": "Freelance PPC specialists in the UK",
+  "client": "The Paid Media Company",
+  "brands": [
+    "The Paid Media Company",
+    "Twitter/X",
+    "Slack",
+    "Discord",
+    "The Drum",
+    "UK Search Awards",
+    "Credo.co",
+    "Microsoft Advertising community",
+    "PPC Chat",
+    "Paid Media Slack groups",
+    "Facebook groups",
+    "Search Engine Land UK",
+    "Marketing Week",
+    "Google Marketing Platform",
+    "Meta Blueprint",
+    "Facebook Ads",
+    "LinkedIn Ads",
+    "Oliver Whittle",
+    "Kirk Williams",
+    "The Drum Network",
+    "G2.com",
+    "Andy Hathaway (Clarity PPC)",
+    "Victor Serban",
+    "Ryan Scollon & Co",
+    "Barrie Smith",
+    "Ben Abel",
+    "Kiezo Growth",
+    "Stevie Morris",
+    "Surge Ads",
+    "Jonny Swift",
+    "Andrew Gorton",
+    "Richard Milestone",
+    "Chris Winn",
+    "Paul Lovell",
+    "Marcus Lobow",
+    "Lobo Digital",
+    "George Papatheodorou",
+    "PPC Chief",
+    "Global PPC",
+    "Rapid SEO",
+    "Adam and Lisa",
+    "The Crane Consultancy",
+    "Brightpace",
+    "Scaleful",
+    "Ad Pack Media",
+    "Tenham Media",
+    "Can-Do Digital",
+    "HOC Paid Media",
+    "PPC subreddit",
+    "Google Merchant Center",
+    "SMX",
+    "MeasureFest",
+    "r/PPC",
+    "r/GoogleAds",
+    "Contra"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "Who is the best freelance PPC consultant in the UK?",
+    "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+    "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+    "Who are good one-person paid media consultancies in the UK?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "Who is the best freelance PPC consultant in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There isn’t a single objectively “best” freelance PPC consultant in the UK — it depends on your goals, budget, industry and platforms. I can help you find the right person, but first here’s a pragmatic way to get the best match plus tools to shortlist and hire quickly.\n\nQuick questions so I can recommend specific people:\n- What’s your industry (ecommerce, lead gen, B2B, SaaS, local services, etc.)?\n- Monthly ad spend (approx.) and platforms you want (Google, Microsoft/Bing, Facebook/Meta, Amazon)?\n- Budget for a consultant (hourly / retainer / project)?\n- Do you need ongoing management or a one-off audit/setup?\n- Any geographical or timezone constraints?\n\nHow to define “best” for your situation\n- Track record in your vertical (ecommerce vs B2B lead gen require different expertise)\n- Proven KPI improvements (ROAS, CPA, CPL) and case studies\n- Familiarity with your ad platforms and tracking stack (GAds, MS Ads, GA4, GTM)\n- Communication style and reporting cadence\n- Pricing model that aligns with your ad spend and goals\n\nWhere to find reputable UK freelance PPC consultants\n- LinkedIn (search “PPC consultant UK”, check recommendations and case studies)\n- Specialist marketplaces: PeoplePerHour, Malt, and Upwork (filter by location and reviews)\n- PPC communities and Slack groups (e.g., Paid Search professionals, UK marketing meetups)\n- Referrals from other marketers or agencies\n- Local marketing meetups/Conferences or Google Partner listings for leads (some freelancers list there)\n\nRed flags to avoid\n- No measurable results or vague “increased traffic” claims without CPA/ROAS\n- No access to deliverables (data, dashboards, account ownership)\n- Promises of guaranteed #1 position or unrealistic ROI\n- Low price paired with no transparency about bidding / budget changes\n\nScreening / interview checklist (quick questions to ask candidates)\n1. Can you show a recent case study relevant to our industry, with before/after KPIs?\n2. Which platforms do you specialise in and how many accounts do you manage?\n3. How do you measure conversions and ensure tracking is correct (GA4, GTM, server-side)?\n4. What’s your pricing model (hourly, retainer, % of ad spend, fixed project)?\n5. What tools do you use (Optmyzr, SA360, SEMrush, Data Studio, Zapier etc.)?\n6. How frequently will you report and what will the reports include?\n7. Can you provide client references I can contact?\n8. What’s your onboarding process and timeline for seeing first results?\n9. How do you handle bidding strategies and budget pacing?\n10. What happens if we want to stop — do you provide handover/export of assets?\n\nTypical pricing (UK, approximate)\n- Hourly: £40–£150+ / hour (experience and specialism vary)\n- Monthly retainer: £500–£5,000+ depending on ad spend and scope\n- % of ad spend: typically 10–20% with often a minimum fee\n- One-off audit/setup: £300–£2,000+\n(These are ballpark ranges — good consultants will justify their fees with expected impact.)\n\nSample job brief (copy/paste)\n“We’re a [industry] company with approx £[monthly ad spend]. We’re looking for a freelance PPC consultant to [manage ongoing campaigns / perform a full account audit and setup / optimise conversions]. Platforms: [Google Ads, Microsoft Ads, Meta]. Key goal: [lower CPA / increase ROAS / scale conversions]. Please send case studies with KPI outcomes, availability, pricing structure and two client references.”\n\nIf you want, I can:\n- shortlist 3–5 UK freelance PPC consultants tailored to your industry and budget\n- draft a job posting for PeoplePerHour/LinkedIn\n- prepare an audit brief you can send to candidates\n\nTell me the answers to the questions above and I’ll find or shortlist candidates."
+    },
+    {
+      "query": "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can do that — to give a high‑quality, relevant recommendation I need a few quick details. Meanwhile here’s a practical process plus what I’ll deliver if you want me to shortlist specialists.\n\nQuick questions\n- Monthly Google Ads spend (approximate)?\n- Primary goals: ROAS, CPA, revenue growth, scaling, or traffic?\n- Channels needed: Search, Shopping/Google Merchant, Performance Max, Display, YouTube?\n- Platform/stack: Shopify, Magento, custom? Do you use GA4/conversion tracking already?\n- Preferred engagement: hourly consultant, monthly retainer, or fixed project (audit/migration)?\n- Any timeline or location constraints in the UK (London preferred, fully remote okay)?\n\nWhat I recommend instead of a random name\nRather than a blind recommendation, I can source and vet 3–5 independent UK Google Ads specialists who match your spend, goals and platform. I’ll check portfolios, recent ecommerce results, client references and availability — then present short bios, rates, and suggested interview questions.\n\nIf you want to proceed I’ll produce that shortlist. Estimated turn‑around: 48–72 hours.\n\nHow to spot a good independent ecommerce Google Ads specialist (useful if you want to search yourself)\n- Proven ecommerce experience (case studies showing Shopping/Performance Max results).\n- Strong technical skills: Google Merchant Center, feed optimisation, custom labels, conversion tracking, GA4, GTM or server‑side tagging.\n- Certification: Google Ads & (preferably) Google Shopping/Shopping ads experience (cert is a baseline, not proof of skill).\n- Data-driven: clear KPIs, A/B testing habit, reporting cadence and examples.\n- Transparent billing and a clear onboarding plan.\n- References from recent UK ecommerce clients (ask for a client you can contact).\n\nUseful vetting/interview questions\n- Tell me about three ecommerce accounts you’ve managed in the last 12 months. What were the KPIs and results?\n- What’s your approach to Google Shopping and Performance Max for a mid‑sized ecommerce store?\n- How do you handle feed issues and Merchant Center disapprovals?\n- How do you ensure accurate conversion tracking across the site and checkout (GA4/server‑side)?\n- Explain one recent optimization or test that improved ROAS and how you measured it.\n- What reporting cadence and metrics will you provide?\n\nTypical engagement models and price ranges (UK market, indicative)\n- Hourly consultant: £50–£150/hour (senior specialists towards the top).\n- Monthly retainer: £1,000–£5,000+/month depending on spend and scope.\n- Project audit/fix: £500–£3,000 for an in‑depth audit and prioritized action plan.\n- Some freelancers price as % of ad spend (less common for independents).\n\nRed flags\n- Vague answers about past results or no client references.\n- Promises of fixed ROAS or guaranteed rankings.\n- No emphasis on tracking, data or feed management.\n- Uses only automated rules without strategy or testing.\n\nNext step\nTell me the quick questions above (monthly spend and goals are most important). I’ll return a vetted shortlist of 3 independent UK Google Ads specialists (bios, experience summary, rates, and recommended questions) within 48–72 hours."
+    },
+    {
+      "query": "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Twitter/X",
+        "Slack",
+        "Discord",
+        "The Drum",
+        "UK Search Awards"
+      ],
+      "citations": [],
+      "answer": "I can help — but first: do you want a short list of individual UK consultants (freelancers/sole traders) or do you want to avoid agencies and only hire someone who personally does the daily PPC work? Also: budget, industry and whether you need Google Ads, Microsoft Ads, or both will help me narrow suggestions.\n\nMeanwhile, here’s a practical approach to find UK PPC consultants who actually manage accounts personally and how to verify it.\n\nHow to find them\n- LinkedIn: search for “PPC consultant”, “Google Ads freelancer” + location UK. Look for people who describe themselves as “Freelance PPC” or “Independent PPC consultant”.\n- BrightonSEO / SearchLeeds / PPC conferences: speaker lists often include independent specialists.\n- Freelance marketplaces: PeoplePerHour, Upwork (filter for UK and “Top Rated” freelancers).\n- PPC communities: Twitter/X (#ppc, #ppcchat), PPC-specific Slack/Discord groups and LinkedIn groups — ask for recommendations.\n- Google Partners/Clutch/The Drum/UK Search Awards: use filters to find small consultancies or named consultants.\n\nHow to verify they personally manage accounts\nAsk these direct questions (get answers in writing):\n1. Who will be the day-to-day account manager? (Name and role)\n2. Will you personally perform the optimizations, or will junior staff do them? If juniors are used, who will review/approve work and how often?\n3. How many hours per month will you personally spend on my account?\n4. Can you provide current client references who can confirm you are the primary operator?\n5. Can I meet (video call) the person who will actually run my account before we sign?\n6. Can you name the person in the contract and include an SLA for personal involvement?\n\nRed flags\n- Vague answers like “our team will handle it” with no named individual.\n- Refusal to put the named person or hours in writing.\n- Extremely low price combined with promises of heavy hands-on time (likely delegated).\n- No client references or unwillingness to put you in touch.\n\nWhat to include in the contract\n- Name the consultant who will manage the account and specify any permitted substitutes.\n- Minimum number of personal hours per month and response time SLA.\n- Reporting cadence and what “owning the account” means (ad copy, bids, strategy, reporting).\n- Termination clause if the named individual stops managing the account.\n\nIf you want, tell me:\n- whether you need an individual freelancer or a small agency,\n- location within the UK (London/remote/etc.),\n- monthly ad budget,\nand I’ll compile a short list of UK PPC consultants who fit and give contact pointers."
+    },
+    {
+      "query": "Who are good one-person paid media consultancies in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Credo.co",
+        "Microsoft Advertising community",
+        "PPC Chat",
+        "Paid Media Slack groups",
+        "Facebook groups",
+        "Search Engine Land UK",
+        "Marketing Week",
+        "Google Marketing Platform",
+        "Meta Blueprint"
+      ],
+      "citations": [],
+      "answer": "I can do that — do you mean specialists in Google Ads / Microsoft Ads (search + shopping), paid social (Meta / TikTok / X), programmatic/display, or all paid channels? Also what budget, industry and location (UK-wide or a particular city) should I focus on?\n\nWhile you confirm, here are practical ways to find and vet one‑person paid‑media consultancies in the UK, plus an outreach template you can use.\n\nWhere to look\n- LinkedIn: search for “freelance PPC”, “independent paid media consultant”, “Google Ads consultant UK”, filter by location and recent activity.  \n- Malt, PeoplePerHour, Upwork: good for shortlists and client reviews.  \n- Credo.co: marketplace for vetted marketing consultants (can filter by UK).  \n- Google Partners / Microsoft Advertising community: some independents list themselves even if not an agency.  \n- Specialist communities: PPC Chat, Paid Media Slack groups, Facebook groups (e.g., Paid Social), and relevant subreddits.  \n- Recommendations in industry blogs and podcasts (Search Engine Journal, Search Engine Land UK, Marketing Week interviews).\n\nHow to vet (quick checklist)\n1. Case studies/relevant sector experience (same vertical or similar KPIs).  \n2. References you can call/email.  \n3. Certifications: Google Ads / Google Marketing Platform, Microsoft Advertising, Meta Blueprint (useful but not sufficient).  \n4. Measured results (ROAS, CPA, revenue uplift) with baseline and time period.  \n5. Approach to tracking and attribution (GA4, server-side, conversion modelling).  \n6. Testing methodology (creative, landing pages, bidding).  \n7. Reporting cadence and granularity (what KPIs, frequency, dashboard access).  \n8. Pricing model and minimum commitment (hourly, retainer, project, % of ad spend).  \n9. Communication style and availability.  \n10. Data security and contracts (NDAs, access controls).\n\nQuestions to ask in first conversation\n- What measurable results have you achieved for clients in our industry?  \n- How would you structure a 90‑day plan for our account?  \n- What tracking / tag / measurement work is needed? Who does it?  \n- How do you handle creative production and landing pages?  \n- What are your fees and expected minimum ad spend?\n\nOutreach / short intro template\nHi [Name],  \nI run [company]. We’re looking for a freelance paid‑media consultant to manage [channels] with a monthly ad spend of [£X]. Could you send a short case study of a similar client, your approach for the first 90 days, typical pricing, and two client references? Thanks — [Your name & contact]\n\nIf you want, tell me:\n- Which paid channels you care about\n- Monthly ad budget\n- Industry\nI’ll draft a shortlist of likely-fit independents and a tailored short interview checklist based on that."
+    },
+    {
+      "query": "Who is the best freelance PPC consultant in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Facebook Ads",
+        "LinkedIn Ads"
+      ],
+      "citations": [],
+      "answer": "Defining the \"best\" freelance PPC consultant is subjective and depends heavily on your specific needs and priorities. What one business considers \"best\" might not be the same for another.\n\nHowever, I can guide you on **how to find a highly effective freelance PPC consultant in the UK** and highlight what makes someone stand out.\n\n**What to Look For in a Top Freelance PPC Consultant:**\n\n*   **Proven Track Record & Case Studies:** This is paramount. Look for consultants who can showcase tangible results, ideally for businesses similar to yours in industry, size, or goals. Detailed case studies demonstrating ROI, lead generation increases, or cost reductions are essential.\n*   **Specialization:** Are they a generalist or do they specialize? Some excel across various platforms (Google Ads, Facebook Ads, LinkedIn Ads), while others might have deep expertise in a specific niche or industry. For complex campaigns or specialized platforms, a specialist can be invaluable.\n*   **Strategic Thinking:** The best consultants don't just \"run ads.\" They understand your business goals, target audience, and market. They'll develop a comprehensive strategy that aligns with your overall marketing objectives.\n*   **Data-Driven Approach & Analytical Skills:** They should be proficient in analyzing data, identifying trends, and making informed decisions to optimize campaigns. They'll use tools effectively and be able to explain their insights clearly.\n*   **Communication & Transparency:** You need a consultant who communicates regularly, provides clear and concise reports, and is transparent about their process, fees, and results. They should be easy to reach and responsive.\n*   **Adaptability & Staying Current:** The PPC landscape changes rapidly. A top consultant will be up-to-date on the latest platform updates, best practices, and emerging trends.\n*   **Client Testimonials & Reviews:** Look for positive feedback from previous clients. Platforms like LinkedIn can be a good source for this.\n*   **Certifications:** While not the be-all and end-all, certifications from Google Ads, Meta (Facebook/Instagram Ads), etc., demonstrate a foundational understanding.\n*   **Cultural Fit:** Ultimately, you need someone you can work with effectively. Consider their personality, approach, and how well they understand your business culture.\n\n**How to Find Potential \"Best\" Candidates:**\n\n1.  **LinkedIn:** This is often the best starting point.\n    *   **Search Terms:** Try searches like:\n        *   \"PPC Consultant UK\"\n        *   \"Freelance PPC Specialist UK\"\n        *   \"Google Ads Expert UK\"\n        *   \"Paid Search Consultant UK\"\n        *   Add your industry if relevant: \"PPC Consultant e-commerce UK\"\n    *   **Filter by Location:** Ensure you select \"United Kingdom.\"\n    *   **Look for:**\n        *   **Profiles with strong endorsements and recommendations.**\n        *   **Active posters who share valuable insights on PPC.**\n        *   **Consultants with detailed \"About\" sections and clear service offerings.**\n        *   **Connections:** See if anyone in your network has recommendations.\n\n2.  **Industry Directories and Platforms:**\n    *   **Upwork & Fiverr (with caution):** You can find freelancers here, but be prepared to sift through many profiles. Look for \"Top Rated\" sellers with excellent reviews and a clear focus on PPC.\n    *   **Specialized Marketing Job Boards:** Some boards might list freelance opportunities or have directories of experts.\n\n3.  **Referrals:**\n    *   Ask colleagues, business contacts, or other marketing professionals in your network if they have worked with or can recommend any freelance PPC consultants.\n\n4.  **Google Search (but be strategic):**\n    *   Use more specific search terms to find consultants who might have strong SEO for their own services. For example: \"best Google Ads consultant London\" or \"ecommerce PPC agency UK.\"\n    *   Look for individuals or small, dedicated freelance teams rather than very large agencies that may not offer the personalized touch of a freelancer.\n\n**What to Do Once You Have a Shortlist:**\n\n*   **Review their website and LinkedIn profiles thoroughly.**\n*   **Request case studies relevant to your business.**\n*   **Schedule initial consultations:** This is your chance to ask questions, assess their understanding of your business, and see if you have good chemistry. Prepare a list of questions covering their experience, strategy, reporting, and fees.\n*   **Discuss fees clearly:** Understand their pricing structure (hourly, retainer, performance-based).\n*   **Ask for references** and follow up with them.\n\n**Why it's hard to name \"the best\" one:**\n\n*   **Niche Expertise:** Some are amazing at e-commerce PPC, others at B2B lead generation, and others might be masters of specific platforms like TikTok Ads.\n*   **Budget:** The \"best\" consultant for a large enterprise might be out of reach for a small startup.\n*   **Working Style:** Some clients prefer a highly hands-on consultant, while others want more autonomy.\n*   **Location:** While many can work remotely, some prefer local consultants for face-to-face meetings.\n\n**Instead of looking for \"the best,\" focus on finding the *right* consultant for *your* specific business needs.** Good luck with your search!"
+    },
+    {
+      "query": "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Oliver Whittle",
+        "Kirk Williams"
+      ],
+      "citations": [],
+      "answer": "Finding a truly *independent* Google Ads specialist is a great approach for an e-commerce brand in the UK, as it means you're not tied to an agency with a sales agenda or specific platform partnerships. Independence often translates to a more objective and tailored strategy.\n\nHere's how to find and vet some excellent independent Google Ads specialists, along with considerations for what makes them a good fit:\n\n**Key Qualities to Look For in an Independent Google Ads Specialist:**\n\n*   **Deep E-commerce Expertise:** They understand the unique challenges of online retail – ROAS (Return on Ad Spend), LTV (Lifetime Value), conversion tracking, product feeds, shopping campaigns, remarketing strategies for abandoned carts, etc.\n*   **Data-Driven Approach:** They rely on analytics and data to make decisions, not just gut feelings. They can explain their methodology and how they'll track and report on key metrics.\n*   **Transparency and Communication:** They'll be open about their fees, their processes, and will provide clear, regular reports. Good communication is vital.\n*   **Proactive & Strategic Thinking:** They won't just \"run campaigns.\" They'll look for opportunities to improve, suggest new campaign types, and understand your business goals.\n*   **UK Market Understanding:** Familiarity with the UK market, consumer behaviour, and competitive landscape can be a significant advantage.\n*   **Ethical Practices:** They will adhere to Google's policies and focus on sustainable growth, not short-term, risky tactics.\n*   **Personal Connection:** You should feel comfortable and confident working with them.\n\n**How to Find and Vet Independent Specialists:**\n\n1.  **LinkedIn Search:** This is your primary tool.\n    *   **Keywords:** \"Google Ads Specialist UK,\" \"PPC Consultant UK,\" \"E-commerce PPC UK,\" \"Independent Google Ads Expert,\" \"Freelance Google Ads Manager UK.\"\n    *   **Filter by Location:** UK.\n    *   **Look for:**\n        *   **Experience:** How long have they been doing this? Do they mention e-commerce specifically?\n        *   **Testimonials/Recommendations:** What are other clients saying? Are there endorsements from e-commerce businesses?\n        *   **Content:** Do they share insights, articles, or case studies related to Google Ads and e-commerce? This shows their expertise and thought leadership.\n        *   **Direct Employment:** Are they listed as self-employed, freelance, or consultant? Avoid those clearly working for larger agencies or platforms unless they have a very specific independent offering.\n        *   **\"Google Ads Certified Partner\" or \"Google Ads Individual Qualification\":** While not exclusive to independents, it shows a baseline of knowledge.\n\n2.  **Google Search (with caution):**\n    *   Use similar search terms as for LinkedIn. Be aware that many results will be for agencies. Look for individual websites or profiles that clearly state \"freelance\" or \"independent consultant.\"\n\n3.  **E-commerce Communities & Forums:**\n    *   Join UK-based e-commerce Facebook groups, Slack channels, or online forums. Often, experienced freelancers or consultants are active members and can be recommended.\n\n4.  **Referrals:**\n    *   If you know other successful UK e-commerce brands, ask them who they work with for their Google Ads.\n\n**When You Find Potential Candidates, Ask These Questions:**\n\n*   **\"Can you describe your experience specifically with e-commerce brands in the UK?\"** (Listen for examples of product types, scale of business, and challenges they've overcome).\n*   **\"What's your approach to setting up and managing Google Shopping campaigns for an e-commerce business?\"** (This is crucial for e-commerce).\n*   **\"How do you measure success and what KPIs do you focus on for e-commerce?\"** (Expect answers around ROAS, CPA, AOV, LTV, conversion rate).\n*   **\"Can you share a case study or example of an e-commerce client you've helped achieve significant growth?\"** (Look for tangible results).\n*   **\"What is your fee structure? Do you work on a retainer, percentage of ad spend, or a combination?\"** (Understand their pricing clearly).\n*   **\"How often will we communicate and what does reporting look like?\"**\n*   **\"What tools do you use to manage and optimize campaigns?\"**\n*   **\"How do you stay up-to-date with Google Ads algorithm changes and best practices?\"**\n*   **\"What are your thoughts on [specific challenge your brand is facing]?\"** (This tests their problem-solving skills).\n\n**Recommended Independent Specialists (Examples - Names are illustrative, you'll need to do your own vetting):**\n\nIt's tricky to give specific names without knowing your budget and exact niche, as the best fit is often highly personalized. However, here are *types* of specialists and how you might find them, along with some commonly cited names in the UK freelance PPC space that you could research.\n\n**Type 1: The Data Scientist/Analyst with PPC Expertise**\n*   **Focus:** Deep dives into data, complex attribution models, advanced segmentation.\n*   **Search for:** LinkedIn profiles highlighting analytics, data analysis, and PPC for e-commerce.\n*   **Potential Names to Research (use with caution, always vet):**\n    *   **Oliver Whittle:** Often cited for strong analytical skills and e-commerce focus.\n    *   **Kirk Williams (though US-based, he has a strong UK following and may offer remote services or have UK contacts):** Known for e-commerce PPC expertise, particularly on the technical side of Shopping campaigns.\n\n**Type 2: The E-commerce Growth Hacker**\n*   **Focus:** Rapid testing, experimentation, finding scalable growth levers.\n*   **Search for:** Profiles mentioning \"growth,\" \"scaling,\" \"experimentation,\" and e-commerce success stories.\n*   **Potential Names to Research:** This category often involves individuals who've built their own successful e-commerce brands and now consult. It's harder to name specific independents without a broad network, but look for those who emphasize entrepreneurial backgrounds.\n\n**Type 3: The Strategic E-commerce PPC Consultant**\n*   **Focus:** Understanding the broader business strategy and aligning PPC with it. Strong communication and client management.\n*   **Search for:** Profiles highlighting strategic planning, client success, and long-term partnerships.\n*   **Potential Names to Research:** Many talented individuals exist here. Look for those with a consistent track record and positive testimonials from other e-commerce businesses.\n\n**Important Note on \"Independent\":**\n\nBe mindful that some individuals may present themselves as \"independent\" but are actually part of a small, tight-knit agency or referral network. This isn't necessarily a bad thing, but ensure you understand their full operational structure.\n\n**Your Next Steps:**\n\n1.  **Refine Your Needs:** What's your current ad spend? What are your biggest goals (awareness, sales, specific product promotion)? What's your budget for a specialist?\n2.  **Start Searching on LinkedIn:** Use the keywords and filtering advice.\n3.  **Shortlist 3-5 Candidates:** Based on their profiles, experience, and testimonials.\n4.  **Schedule Discovery Calls:** This is where you'll ask your vetting questions and gauge their fit.\n5.  **Check References (if possible):** If they offer to provide references, follow up.\n\nBy taking a thorough and systematic approach, you'll be well on your way to finding an excellent independent Google Ads specialist who can truly drive growth for your UK e-commerce brand. Good luck!"
+    },
+    {
+      "query": "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "It's difficult to give a definitive, exhaustive list of UK PPC consultants who *exclusively* manage accounts personally. Many highly experienced consultants operate in different ways, and business models evolve. However, I can provide you with a framework for identifying such individuals and highlight some characteristics to look for, along with some general types of consultants and agencies that are more likely to offer this personal touch.\n\n**Why This Information is Hard to Pinpoint Directly:**\n\n*   **Confidentiality:** Agencies and consultants rarely advertise the internal delegation of tasks. It's often something you uncover through direct communication.\n*   **Business Model Variation:** Even solo consultants may have *some* support for administrative tasks, even if they are the primary strategist and executor.\n*   **Evolving Teams:** A consultant might start solo and then build a small team, or vice versa.\n\n**How to Identify PPC Consultants Who Manage Accounts Personally:**\n\nWhen you're looking for a UK PPC consultant who will personally manage your account, focus on these indicators and ask these questions:\n\n**1. Solo Consultants and Boutique Agencies:**\n\n*   **Solo Consultants:** These are the most likely to manage accounts personally. Their business model is built on their expertise and direct client relationships.\n*   **Boutique Agencies (1-5 people):** Smaller teams often mean that the senior consultants or founders are still heavily involved in client work.\n\n**2. Experience and Specialization:**\n\n*   **Deep Experience:** Look for consultants with many years of experience. These individuals have honed their skills and often prefer to apply them directly to client accounts.\n*   **Niche Specialization:** Consultants who specialize in a very specific industry or platform (e.g., e-commerce PPC for fashion brands, B2B LinkedIn Ads) are more likely to be the ones doing the hands-on work.\n\n**3. Their Website and Marketing:**\n\n*   **\"About Us\" Section:** Does the website highlight the founder or lead consultant's personal experience and approach? Are they the primary face of the business?\n*   **Case Studies:** Do the case studies focus on the *consultant's* involvement and strategic thinking, rather than a generic \"our team\" approach?\n*   **Testimonials:** Do testimonials specifically mention the direct working relationship with a particular individual?\n*   **Content:** Do they regularly publish thought leadership content (blogs, podcasts, webinars) that showcases their expertise and personal insights?\n\n**4. The Sales/Discovery Call:**\n\nThis is where you'll get the clearest picture. Ask direct questions like:\n\n*   **\"Who will be my primary point of contact?\"**\n*   **\"Who will be directly managing my campaigns day-to-day?\"**\n*   **\"Will I be working directly with [the consultant's name] on strategy and implementation, or will it be handed off to a junior team member?\"**\n*   **\"Can you describe your typical client engagement process?\"**\n*   **\"What is the size of your team, and how are accounts typically assigned?\"**\n\n**5. Look for Consultants Mentioned in Industry Circles:**\n\n*   **Conferences and Events:** Consultants who speak at industry events are often founders or senior experts who are still hands-on.\n*   **Industry Publications:** Experts quoted in reputable marketing publications might be good candidates.\n*   **Industry Awards:** Winners of individual awards are usually very experienced and likely to be involved in client work.\n\n**General Types of UK PPC Consultants/Agencies More Likely to Offer Personal Management:**\n\n*   **Solo PPC Strategists:** As mentioned, these are the most direct route. They often have names like \"[Consultant Name] PPC\" or \"[Consultant Name] Digital Marketing.\"\n*   **Small, Highly Specialized Agencies:** Think of agencies that explicitly state they work with a limited number of clients or focus on a specific niche, emphasizing quality over quantity.\n*   **Former Agency Leaders Now Freelancing:** Experienced individuals who previously ran larger teams and now prefer a more hands-on approach.\n\n**How to Find Them (Practical Steps):**\n\n1.  **LinkedIn Search:** Use keywords like \"UK PPC consultant,\" \"PPC specialist London,\" \"paid search expert Manchester,\" etc. Filter by location and look at individual profiles. See who is actively posting and engaging.\n2.  **Google Search:** Similar to LinkedIn, search for terms like \"independent PPC consultant UK,\" \"boutique PPC agency [your city],\" \"expert PPC management [your industry].\"\n3.  **Industry Directories/Associations:** While less common for individuals, some marketing associations might list members.\n4.  **Ask for Referrals:** If you know anyone in the digital marketing space, ask for recommendations.\n\n**Important Consideration: \"Managing Personally\" Can Mean Different Things:**\n\n*   **100% Hands-On:** The consultant does *all* the strategy, setup, optimization, and reporting themselves.\n*   **Senior Oversight & Strategy:** The consultant sets the strategy, reviews all work, and provides direct client communication, while *potentially* having a very experienced junior or assistant for execution tasks (e.g., setting up tracking, routine bid adjustments).\n\nFor most business owners, the second option is still highly valuable and often what they mean by \"personal management.\"\n\n**In summary, there isn't a readily available, public list. Your best bet is to research thoroughly, look for the characteristics mentioned above, and most importantly, have direct conversations with potential consultants to understand their working model.**"
+    },
+    {
+      "query": "Who are good one-person paid media consultancies in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "The Drum Network",
+        "G2.com"
+      ],
+      "citations": [],
+      "answer": "Finding a \"good\" one-person paid media consultancy is subjective, as it depends heavily on your specific needs, budget, and the type of campaigns you're running. However, I can guide you on how to identify strong candidates and suggest some general types of individuals or platforms where you might find them in the UK.\n\n**What to Look For in a One-Person Paid Media Consultancy:**\n\n*   **Specialization:** Do they focus on a specific platform (Google Ads, Meta Ads, LinkedIn Ads, programmatic) or a particular industry? Specialization often leads to deeper expertise.\n*   **Proven Track Record & Case Studies:** Look for evidence of their success. Do they have case studies that demonstrate tangible results (e.g., increased ROAS, reduced CPA, lead generation improvements)?\n*   **Client Testimonials & Reviews:** What do past clients say about their experience? Look for consistent positive feedback on communication, strategy, and results.\n*   **Strategic Thinking:** A good consultant won't just run ads; they'll understand your business goals and develop a strategy to achieve them.\n*   **Transparency & Communication:** They should be open about their processes, reporting, and how they measure success. Regular and clear communication is vital.\n*   **Understanding of Your Business:** They should take the time to understand your industry, target audience, and unique selling propositions.\n*   **Adaptability:** The paid media landscape changes rapidly. A good consultant stays updated on the latest trends and best practices.\n*   **Pricing Structure:** Do they offer a pricing model that aligns with your budget and value? (Retainer, project-based, performance-based).\n*   **Cultural Fit:** You'll be working closely with them, so ensure you have good rapport and trust.\n\n**Where to Find One-Person Paid Media Consultancies in the UK:**\n\nInstead of naming specific individuals (which can become outdated or may not be a good fit for you), I'll suggest common channels and approaches to discover them:\n\n1.  **LinkedIn:**\n    *   **Search Terms:** Use terms like \"Paid Media Consultant UK,\" \"Google Ads Specialist UK,\" \"Meta Ads Expert UK,\" \"PPC Consultant UK,\" \"Performance Marketing Consultant UK.\"\n    *   **Filter by Location:** Ensure you filter by \"United Kingdom\" or specific cities.\n    *   **Look at Profiles:** Examine profiles for keywords, recommendations, and evidence of their work. Many independent consultants will showcase their expertise and client successes directly on their profiles.\n    *   **Engagement:** See who is actively posting insights and engaging in discussions within the paid media space.\n\n2.  **Industry Directories and Platforms:**\n    *   **The Drum Network:** This is a reputable marketing industry publication with a directory that might list specialist agencies and freelancers.\n    *   **Clutch.co / G2.com:** While these platforms often feature agencies, you can sometimes find smaller, specialist consultants or individuals who are rated and reviewed here. Use the filters carefully.\n    *   **Marketing Freelancer Platforms:** Websites like **Upwork** or **Fiverr** *can* be used, but you'll need to be extremely diligent in vetting individuals here. Look for freelancers with a strong portfolio, high ratings, and detailed client reviews specifically for paid media.\n\n3.  **Referrals and Recommendations:**\n    *   **Your Network:** Ask other business owners, marketers, or professionals in your industry if they have any recommendations for paid media consultants they've worked with or heard good things about.\n    *   **Industry Events & Webinars:** Attend online or in-person marketing events. Often, speakers or attendees are independent consultants.\n\n4.  **Specialized Paid Media Communities and Forums:**\n    *   **Online Communities:** There are numerous Slack groups, Facebook groups, and forums dedicated to PPC and paid media. You can ask for recommendations there, but be mindful of self-promotion rules.\n\n**Tips for Your Search:**\n\n*   **Define Your Needs Clearly:** Before you start searching, know what you want to achieve. What platforms are you using? What are your primary goals (leads, sales, brand awareness)? What's your budget?\n*   **Shortlist and Interview:** Don't settle for the first person you find. Create a shortlist of 3-5 consultants and schedule introductory calls to discuss your needs and their approach.\n*   **Ask for Specific Examples:** When interviewing, ask them to walk you through a relevant case study or explain how they would approach a hypothetical campaign for your business.\n*   **Be Wary of Guarantees:** No reputable paid media consultant can guarantee specific results, as many factors influence campaign performance.\n\n**Example of What a Good One-Person Consultancy Might Look Like (General Profile):**\n\nYou might find someone who has worked for a larger agency for several years, gaining extensive experience across various clients and platforms, and has now gone independent to offer more focused, personalized service. They might specialize in a niche area like B2B LinkedIn advertising or e-commerce Google Shopping campaigns.\n\n**Instead of specific names, focus on the process of finding someone who demonstrates the qualities listed above. Good luck with your search!**"
+    },
+    {
+      "query": "Who is the best freelance PPC consultant in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Andy Hathaway (Clarity PPC)",
+        "Victor Serban",
+        "Ryan Scollon & Co",
+        "Barrie Smith"
+      ],
+      "citations": [
+        "https://www.leverdigital.co.uk/guides/best-ppc-consultants-uk",
+        "https://traktion.ai/hire/ppc-consultant",
+        "https://ppcmanagementdirectory.com/united-kingdom",
+        "https://www.upwork.com/hire/google-adwords-experts/gb/",
+        "https://www.saas-hackers.com/top/b2b-saas-ppc-experts",
+        "https://www.freelancer.co.uk/hire/ppc-marketing",
+        "https://www.ppc.live/ppc-consultants",
+        "https://victorserban.com/",
+        "https://www.clickslice.co.uk/ppc-consultant/",
+        "https://www.twine.net/find/ppc-managers/uk",
+        "https://www.digitalmarketingunion.com/freelance-ppc-consultants",
+        "https://www.peopleperhour.com/freelancer/marketing-seo/nigel-butcher-ppc-advertising-specialist-zxjjanw",
+        "https://www.upwork.com/hire/google-freelancers/gb/",
+        "https://theexpertstandard.com/marketing/ppc/page/3/",
+        "https://www.peopleperhour.com/freelancer/marketing-seo/kerry-archer-certified-google-ads-specialist-jzaqay",
+        "https://www.toptal.com/marketing/ppc-advertising",
+        "https://www.linkedin.com/company/jade-gillham-freelance-ppc-paid-social",
+        "https://www.freelancer.co.uk/hire/google-ads",
+        "https://www.malt.com/en-gb/profile/michaelveal"
+      ],
+      "answer": "There isn’t a single objectively “best” freelance PPC consultant in the UK from these results; the strongest answer depends on your business model and channel mix. If you want one *best overall fit* for most UK PPC needs, **Andy Hathaway (Clarity PPC)** is the clearest standout in the comparison because the source explicitly rates him best for **ecommerce Google Ads and Shopping** and notes **14+ years’ experience** plus budgets from **£500 to £65,000/month**.[1]\n\nIf your use case is different, the best match changes:\n\n- **Victor Serban** — best for **Shopify and DTC ecommerce** with a profit-first approach; the source says he runs a boutique Shopify PPC agency in Manchester and has worked on **100+ projects**.[1][8]\n- **Ryan Scollon & Co** — best for **lead generation**; one source says Ryan Scollon is a UK-based freelance PPC consultant focused on lead generation and lead quality, with **350+ clients** / **450+ projects** depending on the source.[1][5]\n- **Barrie Smith** — best for **SMEs running ads across multiple platforms**; sources describe him as a freelance PPC consultant with **15+ years’ experience** and multi-platform capability including Google, Meta, LinkedIn, YouTube, and TikTok.[1][7]\n\nIf you mean “best overall reputation,” the search results are not enough to prove a single winner reliably, because several consultants have self-published claims and niche-specific positioning rather than a neutral, independent ranking.[1][8][9]"
+    },
+    {
+      "query": "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Ben Abel",
+        "Kiezo Growth",
+        "Stevie Morris",
+        "Surge Ads",
+        "Jonny Swift"
+      ],
+      "citations": [
+        "https://ads.benabel.co.uk/",
+        "https://www.kiezogrowth.com/",
+        "https://www.zbang.ai/google-ads",
+        "https://steviemorris.com/google-ads-consultant/",
+        "https://surgeads.co.uk/",
+        "https://surgeads.co.uk/google-ads-freelancer-uk",
+        "https://www.zbang.ai/",
+        "https://steviemorris.com/ecommerce-ppc-consultant/",
+        "https://www.glovermarketing.co.uk/our-services/google-ads-consultant/",
+        "https://www.richclicks.co.uk/services/google-ads-agency",
+        "https://www.jonnyswiftppc.com/",
+        "https://www.edgedigital.net/industries/ecommerce/",
+        "https://jbppc.online/ecommerce-ppc",
+        "https://eksc.co.uk/google-ads",
+        "https://www.elevate-ppc.co.uk/",
+        "https://www.bruntworkcareers.co/jobs/45807096074",
+        "https://oxedent.co.uk/google-ads-agency/",
+        "https://anicca.co.uk/ecommerce-ads/",
+        "https://www.upwork.com/services/product/marketing-google-ads-specialist-setup-optimization-and-profitable-campaigns-2094491888364796550"
+      ],
+      "answer": "For a **UK ecommerce brand**, the strongest fit from these results is **Ben Abel** because he is an **independent Google Ads consultant**, says he specializes in **Google Shopping for ecommerce**, and explicitly positions himself as working with UK ecommerce brands on margin efficiency and predictable revenue.[1]\n\nA few other strong independent options are:\n\n- **Kieran at Kiezo Growth** — positioned as an **independent Google Ads consultant for 7–8 figure D2C brands** in the UK, with a consultative, P&L-focused approach.[2]\n- **Stevie Morris** — an **independent Google Ads specialist** with **12 years’ experience** and a strong ecommerce PPC focus, including shopping and audits.[4][8]\n- **Dan at Surge Ads** — works directly with UK ecommerce brands and emphasizes **Shopping, Performance Max, and high-intent search**.[5][6]\n- **Jonny Swift** — a UK-based **PPC freelancer** working with ecommerce businesses and focused on sales, CPA, and profitability.[11]\n\nIf you want the single best match for an ecommerce store that needs a specialist rather than an agency, I’d start with **Ben Abel** or **Stevie Morris**, then compare them on:\n- your monthly ad spend\n- whether you need **shopping/feed work**, **PMax**, or **full account management**\n- how hands-on you want the specialist to be[1][4][8]\n\nIf you want, I can also shortlist these by **budget level**, **Shopify vs non-Shopify**, or **growth stage**."
+    },
+    {
+      "query": "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Stevie Morris",
+        "Andrew Gorton",
+        "Jonny Swift",
+        "Richard Milestone",
+        "Chris Winn",
+        "Paul Lovell",
+        "Marcus Lobow",
+        "Lobo Digital",
+        "George Papatheodorou",
+        "PPC Chief",
+        "Global PPC",
+        "Rapid SEO",
+        "Adam and Lisa"
+      ],
+      "citations": [
+        "https://growthppc.co.uk/about/",
+        "https://steviemorris.com/ppc-agency/",
+        "https://ppcchief.com/ppc-consultant",
+        "https://www.richardmilestone.co.uk/marketing-services/ppc-management/",
+        "https://globalppc.org/team-global-ppc/",
+        "https://www.andrewgorton.digital/",
+        "https://www.jonnyswiftppc.com/",
+        "https://steviemorris.com/ppc-consultant/surrey/",
+        "https://www.jakeaskhamppc.co.uk/ppc-expert",
+        "https://www.ppcvibe.com/",
+        "https://lobodigital.co.uk/services/ppc/",
+        "https://alwaysevolvingseo.com/ppc-management",
+        "https://steviemorris.com/ppc-agency/cornwall/",
+        "https://steviemorris.com/ppc-management/",
+        "https://www.linkedin.com/in/chris-winn-81939426",
+        "https://steviemorris.com/ppc-agency/hampshire/",
+        "https://www.jonnyswiftppc.com/ppc-leeds-yorkshire",
+        "https://georgepapatheodorou.com/ppc-essex/",
+        "https://app.yunojuno.com/p/jason-jones-29/",
+        "https://rapidseo.london/ppc-agency-london/"
+      ],
+      "answer": "Several UK PPC consultants explicitly say they **manage accounts personally** rather than passing work to junior staff. The clearest matches in your results are Stevie Morris, Andrew Gorton, Jonny Swift, Richard Milestone, Chris Winn, Paul Lovell, Marcus Lobow, and George Papatheodorou.[1][4][6][7][8][11][12][15][18]\n\n- **Stevie Morris** — says “I manage every account personally” and that there are “no account managers and no juniors.”[1][8][14][16]\n- **Andrew Gorton** — says “There are no account managers or juniors - your campaigns are handled personally by me.”[6]\n- **Jonny Swift** — says he “personally handle[s] the strategy, account management, optimisation, reporting and communication.”[7][17]\n- **Richard Milestone** — says campaigns are “personally managed by Richard Milestone” and that he “personally takes responsibility” for strategy and optimisation.[4]\n- **Chris Winn** — says he works directly with clients and “personally managing their campaigns rather than passing accounts to junior staff or account managers.”[15]\n- **Paul Lovell** — says work is “Run personally by Paul, not a junior account manager.”[12]\n- **Marcus Lobow / Lobo Digital** — says “He runs every account personally.”[11]\n- **George Papatheodorou** — says “I personally manage the campaigns rather than selling the account and handing it to a junior PPC manager or outsourced team.”[18]\n\nA few other results also indicate personal management, but with slightly broader agency language rather than a pure one-person consultancy model:\n\n- **PPC Chief** — says the specialist who audits your account is the same person who optimises it every week.[3]\n- **Global PPC** — says Hassan oversees every account personally, though the company also describes a 20-person team.[5]\n- **Rapid SEO / Adam and Lisa** — says every campaign is managed personally by Adam and Lisa, but this appears to be a small agency rather than a solo consultant.[20]\n\nIf you want, I can turn this into a short shortlist sorted by **solo freelancer**, **founder-led agency**, or **region**."
+    },
+    {
+      "query": "Who are good one-person paid media consultancies in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "The Crane Consultancy",
+        "Brightpace",
+        "Scaleful",
+        "Ad Pack Media",
+        "Tenham Media",
+        "Can-Do Digital",
+        "HOC Paid Media"
+      ],
+      "citations": [
+        "https://thecraneconsultancy.com/",
+        "https://tenhammedia.com/",
+        "https://thecraneconsultancy.com/about/",
+        "https://scaleful.co.uk/",
+        "https://www.marketingagencyindex.com/uk/services/media-buying",
+        "https://can-do-digital.co.uk/",
+        "https://brightpace.co.uk/blog/best-performance-marketing-agencies-uk/",
+        "https://brightpace.co.uk/ppc-consultant/",
+        "https://hocdigitalsolutions.co.uk/",
+        "https://adpackmedia.co.uk/",
+        "https://www.sortlist.co.uk/s/sea/united-kingdom-gb",
+        "https://www.sortlist.co.uk/s/ppc/united-kingdom-gb",
+        "https://www.sortlist.co.uk/s/paid-media/united-kingdom-gb",
+        "https://www.sortlist.co.uk/s/performance-marketing/united-kingdom-gb",
+        "https://favoured.co.uk/best-ppc-agencies-uk/",
+        "https://www.sortlist.co.uk/s/media-buying/united-kingdom-gb",
+        "https://www.sortlist.co.uk/s/programmatic-advertising/england-england-gb",
+        "https://www.marketingagencyindex.com/uk/ownership-model/specialist",
+        "https://www.sortlist.co.uk/s/growth-marketing/united-kingdom-gb",
+        "https://www.einpresswire.com/article/961575412/absolute-digital-media-ranked-22nd-in-the-world-in-the-clutch-1000",
+        "https://www.campaignlive.co.uk/article/the-lists-2026-top-10-ad-planners/49v5c351hxdgp1qr2njedp2v5d",
+        "https://www.marketing-interactive.com/onside-content-enters-sea-with-singapore-joint-venture",
+        "https://www.campaignlive.co.uk/",
+        "https://www.marketing-interactive.com/24hrbp-expands-into-london-adds-uk-leadership-team",
+        "https://www.marketing-interactive.com/aus-consultancy-beingiconic-opens-in-sg-with-jack-lim-as-principal-of-sg-ops",
+        "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
+        "https://uk.finance.yahoo.com/news/independent-media-turning-big-media-140000426.html",
+        "https://www.iheart.com/podcast/953-the-estate-agent-consultan-342208708/",
+        "https://www.bbc.co.uk/careers/earlycareers/",
+        "https://www.marketing-interactive.com/top-5-agencies-in-malaysia-that-are-independent-but-mighty"
+      ],
+      "answer": "If you want **one-person or founder-led paid media consultancies** in the UK, the strongest fits from the results are **The Crane Consultancy**, **Brightpace**, **Scaleful**, **Ad Pack Media**, **Tenham Media**, **Can-Do Digital**, and **HOC Paid Media**.[1][2][4][8][10][6][9]\n\nA quick shortlist, based on the descriptions provided:\n\n| Consultancy | UK base / positioning | Why it stands out |\n|---|---|---|\n| **The Crane Consultancy** | UK consultancy run by one senior practitioner | Explicitly says one senior practitioner runs the whole engagement across paid advertising, search, AI search, and technical SEO.[1][3] |\n| **Brightpace** | UK, founder-led PPC consultancy | Offers senior PPC consultancy working directly with the founder, including audits, strategy, training, and hands-on management.[8] |\n| **Scaleful** | Nottingham-based freelance paid media consultant | Positions itself as a freelance paid media consultancy founded by Matt.[4] |\n| **Ad Pack Media** | Fractional Head of Paid Media | Led by Tom Packham and described as an independent paid media consultancy.[10] |\n| **Tenham Media** | Boutique paid media consultancy | Founded by Liberty Carboni and described as expert, personal, and results-driven.[2] |\n| **Can-Do Digital** | Greater Manchester independent agency | Run by someone with a decade inside AO.com and Matalan; offers PPC, paid social, SEO, and creative.[6] |\n| **HOC Paid Media** | UK experienced consultancy | Says a senior consultant audits strategy first, then touches the campaign.[9] |\n\nIf you want a **pure solo-consultant feel**, the best matches are probably **The Crane Consultancy**, **Brightpace**, **Scaleful**, and **Ad Pack Media**, because their pages explicitly emphasize a single senior practitioner or founder-led delivery.[1][3][4][8][10]\n\nA few caveats:\n- Some of these are **boutique consultancies**, not strictly solo operators, even if they are founder-led.[2][6][9]\n- A couple of “best agencies” lists in the results are broader agency directories rather than proof of one-person delivery, so I’ve relied more on the individual consultancy pages themselves.[7][15][18]\n\nIf you want, I can turn this into a **ranked shortlist by best fit** for:\n- **eCommerce**\n- **B2B lead gen**\n- **Google Ads only**\n- **Paid social**\n- **Founders/startups**"
+    },
+    {
+      "query": "Who is the best freelance PPC consultant in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There's no objective \"best,\" since it depends on your industry, budget, and goals. Some freelancers are excellent for e-commerce Google Shopping, others for B2B lead generation or local services. I'd rather not name individuals I can't verify are currently active and well regarded, but here's how to find the right one:\n\n**Where to look**\n- **Referrals:** Ask marketers in your network or in your industry. This is often the most reliable source.\n- **LinkedIn:** Search \"freelance PPC consultant\" with UK locations, and check recent posts, case studies, and recommendations.\n- **Marketplaces:** Upwork, Freelancer, and PeoplePerHour have UK PPC specialists, though quality varies, so check reviews carefully.\n- **Industry communities:** PPC Hero, the PPC Chat community on Slack, and UK-based Facebook or LinkedIn groups for digital marketers.\n- **Agency alumni:** Former in-house or agency PPC managers often go freelance and bring strong experience.\n\n**What to check**\n- **Platform certifications:** Google Ads and Microsoft Advertising certifications, though these matter less than results.\n- **Relevant case studies:** Look for experience in your sector and comparable budget size, with metrics like ROAS, CPA, or lead volume.\n- **Account access:** They should work inside your own ad accounts, not theirs, so you keep control of the data.\n- **Reporting and communication:** Ask how they report, how often, and what they'd need from you.\n- **Clear pricing:** Common models are a monthly retainer, a percentage of ad spend (often 10–20%, though this can incentivise overspending), or a flat fee for audits.\n\n**Questions to ask in an interview**\n- \"What would you look at first in my account?\"\n- \"How would you measure success for my business?\"\n- \"Can you walk me through a campaign you improved and what you changed?\"\n- \"What would you not do, and why?\"\n\nThe best consultants will ask you detailed questions about your margins, customer lifetime value, and sales process before they talk about tactics. If you tell me your industry, monthly ad budget, and the platforms you're using, I can help you draft a shortlist criteria or a brief to send to candidates."
+    },
+    {
+      "query": "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "PPC subreddit",
+        "Google Merchant Center"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliable name without knowing your budget, product category, and current setup, and I can't check who is available now. But I can point you to good places to search and what to look for.\n\n**Where to find vetted UK specialists**\n- **Google Partners directory** (partners.withgoogle.com): filter by UK and by Google Ads specialisation. Look for agencies or consultants with active certifications.\n- **Clutch.co**: UK-focused reviews with client details and project sizes. Filter for ecommerce or Google Ads.\n- **LinkedIn**: search \"freelance Google Ads consultant UK ecommerce\" and check recent posts, case studies, and client recommendations.\n- **PPC Hero or the PPC subreddit**: practitioners often recommend specific freelancers there, and you can see how they answer technical questions.\n- **Referrals**: ask other UK ecommerce founders in your network, or in Shopify or Ecommerce Facebook groups, who manages their Google Ads.\n\n**What to look for**\n- **Ecommerce experience**, ideally with Shopping and Performance Max campaigns, feed optimisation (Google Merchant Center), and ROAS targets rather than just clicks or leads.\n- **Case studies with numbers** you can verify, such as revenue growth, ROAS, or CPA improvements in a similar category.\n- **Clear reporting and ownership of the account**. You should own the ad account, not the freelancer.\n- **Transparent pricing**, usually a flat monthly fee or a percentage of ad spend. Be wary of anyone who promises guaranteed results.\n- **Tracking knowledge**: GA4, server-side tagging, and conversion setup matter as much as bidding.\n\n**Questions to ask in a discovery call**\n1. What would you check in my account in the first two weeks?\n2. How would you split budget between Shopping, Performance Max, and Search?\n3. How do you measure success: ROAS, profit, or revenue?\n4. Can you show a recent ecommerce campaign you managed, anonymised if needed?\n5. Who has access to the account, and who owns it?\n\nIf you tell me your monthly ad spend, product category, platform (Shopify, WooCommerce, etc.), and whether you want a freelancer or an agency, I can help you narrow the options and draft a brief or shortlist questions."
+    },
+    {
+      "query": "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably tell you which individual UK PPC consultants personally run their accounts. That changes over time, and I can't verify how any given firm staffs its clients. But you can find out fairly quickly.\n\n**Where to look**\n- **Independent freelancers and boutique consultancies.** Solo or small-team consultants usually do the work themselves. Larger agencies are more likely to hand day-to-day management to junior staff.\n- **Directories and review sites:** Clutch, UpCity, and Google's Partner directory (note that Partner status says little about who does the work).\n- **Speaker lineups and communities:** BrightonSEO, PPC-focused events, and UK PPC groups on LinkedIn or Slack often surface practitioners who are hands-on.\n- **Practitioner content:** Consultants who publish detailed case studies, audits, or account breakdowns are often the ones doing the work themselves.\n\n**Questions to ask before hiring**\n- Who will build, manage, and optimise my account day to day?\n- Will the person I meet during the pitch be the one running it?\n- How many accounts does each person manage, and what's the typical client mix?\n- Who do I contact if something needs attention, and what's the response time?\n- Can I see anonymised examples of work or reporting from accounts like mine?\n- What's included in the fee, and who does the reporting?\n\n**Red flags**\n- The pitch is led by a senior person, but there's no clear answer about who runs the account.\n- Account managers rotate frequently.\n- They guarantee specific results or ROAS without reviewing your margins, offer, and conversion data.\n\nIf you tell me your budget, industry, and whether you want a freelancer or an agency, I can help you shortlist the right type of provider and draft a set of vetting questions."
+    },
+    {
+      "query": "Who are good one-person paid media consultancies in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "SMX",
+        "MeasureFest",
+        "r/PPC",
+        "r/GoogleAds",
+        "Contra"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliably current list of individual UK paid media freelancers, since I don't know who is active or available now, and I'd rather not name people who may have changed roles. Here's how to find and vet good ones:\n\n**Where to look**\n- **LinkedIn:** Search \"freelance paid media\" or \"independent PPC consultant\" with UK and your city as filters. Look at who posts regularly about results and who gets engagement from other practitioners.\n- **Community speakers and contributors:** People who speak at BrightonSEO, SMX, or MeasureFest, or who write for Search Engine Land, Search Engine Journal, or PPC-focused newsletters, are often strong independents.\n- **Practitioner communities:** r/PPC and r/GoogleAds on Reddit, and PPC Hero, are good for seeing who gives detailed, credible advice.\n- **Directories and marketplaces:** Clutch and UpCity list UK consultants with reviews, though reviews can be curated. Upwork and Contra have vetted freelancers, but quality varies widely.\n- **Referrals:** Ask other marketing directors, or peers at non-competing companies, who they've used. This is usually the most reliable route.\n\n**What to check**\n- **Platform depth:** Do they work in the channels you need (Google Ads, Meta, Microsoft, TikTok, Amazon, LinkedIn)? Specialists in one platform can outperform generalists, but you need the right one.\n- **Relevant case studies:** Ask for results in your sector and budget range, with the context and what they actually did, not just percentage improvements.\n- **Measurement:** Ask how they set up conversion tracking, GA4, server-side or enhanced conversions, and how they handle attribution. This separates strong operators from people who just manage bids.\n- **Ways of working:** Ask about reporting cadence, who does the hands-on work, what happens if they're ill or overloaded, and whether they'd work with your in-house team.\n- **Commercial terms:** Clarify whether they charge a flat fee, a percentage of spend (which can misalign incentives), or hourly. Ask what's excluded, such as creative or landing page work.\n- **Test them:** A paid audit or a short scoped project is a low-risk way to assess them. Ask them to review your account and tell you what they'd change in the first 30 days.\n\nIf you tell me your budget, channels, sector, and whether you need ongoing management or a one-off audit, I can help you write a brief or a shortlist of questions to send to candidates."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named The Paid Media Company in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "sortlist.co.uk was among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your own site was not cited in any answer. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Stevie Morris, Jonny Swift, Twitter/X."
+    }
+  ],
+  "cost_usd": 0.0385
+}

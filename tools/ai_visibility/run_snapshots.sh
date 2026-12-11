@@ -14,6 +14,7 @@ if [ "$#" -gt 0 ]; then slugs=("$@"); else slugs=(); for f in tools/ai_visibilit
 for s in "${slugs[@]}"; do
   echo "== $s"
   python3 tools/ai_visibility/tracker.py "tools/ai_visibility/prospects/$s.json" --out "tools/ai_visibility/runs/$s" --max-cost "$CAP"
+  python3 tools/ai_visibility/finalize.py "tools/ai_visibility/runs/$s/results.json" >/dev/null
   python3 tools/ai_visibility/build_snapshot.py "tools/ai_visibility/runs/$s/results.json" "snapshots/$s"
   echo "   link: https://theanamolycoder.github.io/harshbuilds/snapshots/$s/"
 done

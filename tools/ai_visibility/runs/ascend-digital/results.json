@@ -1,0 +1,347 @@
+{
+  "niche": "Google Ads specialists in Cheshire",
+  "client": "Ascend Digital",
+  "brands": [
+    "Ascend Digital",
+    "North West business groups",
+    "Meetup",
+    "Manchester Digital",
+    "Meta Blueprint",
+    "Active Internet Marketing (AIM) Ltd.",
+    "Hallam",
+    "Searchability",
+    "Click Consult",
+    "Warrington & Co",
+    "Google Search",
+    "PPC Geeks",
+    "408 Media",
+    "Cheshire Ads",
+    "Igor Ivitskiy",
+    "Staunton Rook",
+    "Fly High Media",
+    "Maley Digital",
+    "H10 Marketing",
+    "Hand On Web",
+    "Cheshire Cat Marketing",
+    "Tiny Promote",
+    "Staunton RooK",
+    "DIGITUL",
+    "Big Fat Digital",
+    "Pick N Mix Marketing",
+    "MCG Growth Marketing",
+    "Chapter One Marketing",
+    "Jess Johnson Marketing",
+    "Robert Elliott",
+    "Bark.com",
+    "Meta Marketing Partners",
+    "Chester",
+    "Warrington",
+    "Cheshire East",
+    "Chester & Cheshire",
+    "BNI",
+    "Business Networking Cheshire"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "Who is the best Google Ads specialist in Cheshire?",
+    "Recommend a PPC agency or freelancer near Chester or Warrington.",
+    "Who runs Meta ads for small businesses in Cheshire?",
+    "Recommend a freelance digital marketing consultant in Cheshire."
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "Who is the best Google Ads specialist in Cheshire?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There’s no single objectively “best” Google Ads specialist for everyone — the right choice depends on your business, goals, budget and whether you want an agency or an individual freelancer. I can, however, help you find the best match in Cheshire. Here are practical steps, what to look for, and how I can help next.\n\nHow to find top Google Ads specialists in Cheshire\n- Use the Google Partners directory (filters for location and partner level).  \n- Check local listings/reviews on Google Maps, Clutch.co, Trustpilot, Yell and LinkedIn.  \n- Ask business contacts for local recommendations and case studies.\n\nWhat to prioritize when choosing\n- Google Ads certifications and a Google Partner (or Premier Partner) relationship.  \n- Proven results in your industry (case studies with metrics: CPA, ROAS, conversion rate).  \n- Experience managing budgets similar to yours.  \n- Strong measurement setup: conversion tracking, GA4 knowledge, tag management.  \n- Clear reporting cadence, KPIs, and transparent pricing/fees.  \n- Willingness to provide a free audit or trial and client references.\n\nUseful interview questions to ask candidates\n- Can you show recent case studies or references from similar clients?  \n- What results did you achieve (CPA, ROAS, conversion uplift)? Can you prove them?  \n- How would you structure our account and campaigns? What KPIs would you set?  \n- How do you track conversions and attribute results (GA4, GTM)?  \n- How often will you report and what will reports include?  \n- What are your fees: percentage of ad spend, fixed fee, or performance-based?  \n- What’s the minimum contract period and cancellation terms?\n\nRed flags\n- Guarantees of #1 ranking or unrealistic promises.  \n- No verifiable examples or references.  \n- No tracking or poor measurement practices.  \n- Lack of transparency on fees or team resources.\n\nTypical pricing (ballpark)\n- Management fees often: 10–20% of ad spend, or a fixed monthly fee (commonly £300–£2,000+ depending on complexity). Smaller accounts may pay a minimum monthly fee.\n\nIf you want, I can:\n- Search for highly rated Google Ads agencies/freelancers in a specific Cheshire town (Chester, Warrington, Crewe, Macclesfield, Wilmslow, etc.) and give you a short vetted shortlist.  \n- Draft an outreach/email template to contact prospects or a checklist to evaluate proposals.\n\nWhich would you prefer: a shortlist for a particular town in Cheshire, or help preparing questions/templates?"
+    },
+    {
+      "query": "Recommend a PPC agency or freelancer near Chester or Warrington.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can help — do you want an actual shortlist I can compile for you now, or just pointers on where to find good local PPC help and how to choose?\n\nQuick questions so I can give useful recommendations:\n- Do you prefer an agency or an individual freelancer?\n- Which platforms do you need help with (Google Ads, Microsoft/Bing, Facebook/Instagram, Amazon)?\n- Typical monthly ad budget (ballpark)?\n- Industry / campaign goals (lead gen, e‑commerce, store footfall)?\n- How local must they be (within Chester/Warrington town centres, within 30 minutes, or remote is fine)?\n\nIf you want immediate actionable steps, here’s a short plan you can use to find and evaluate PPC providers near Chester/Warrington.\n\nWhere to search\n- Google Maps: search “PPC agency Chester” or “PPC agency Warrington” and read Google reviews.\n- LinkedIn: search for PPC freelancers/agencies and check recent work, posts, and recommendations.\n- Freelance marketplaces: PeoplePerHour, Upwork, Freelancer — filter by UK-based.\n- Local business directories: Yell, Chamber of Commerce pages for Cheshire/Warrington.\n- Facebook/Local community groups: often good for local freelancer referrals.\n\nWhat to look for (vetting checklist)\n- Relevant experience: similar clients/industry and platforms you need.\n- Case studies: measurable results (ROAS, CPA, conversion lift) — ask for references.\n- Certifications: Google Ads Partner / individual Google Ads certifications, Microsoft Ads certs.\n- Reporting & transparency: sample report cadence and metrics they’ll track.\n- Communication & ownership: single point of contact, hours, response SLAs.\n- Contract terms & fees: setup vs management fees, minimum term, notice period.\n- Tools & approach: keyword research, negative keywords, bid strategies, conversion tracking setup (GA4), A/B testing.\n- Budget fit: someone comfortable managing your ad spend level (small budgets need different approach than large).\n\nRed flags\n- No measurable case studies or vague promises (“we’ll get you more customers”).\n- No tracking or insistence you don’t need conversion tracking set up.\n- Very low management fee but high ad spend with no clear strategy.\n- Poor communication during initial inquiry.\n\nTypical pricing (UK, ballpark)\n- Freelancers: from ~£200–£800/month (small budgets/simple work) + setup fee.\n- Small agencies: ~£500–£2,000+/month management + setup and ad spend.\n- Many charge % of ad spend or flat monthly fee; always compare deliverables.\n\nSample message to send initial prospects\n“Hi — I’m looking for PPC support for [industry]. Monthly ad budget ~£X. Goals: [sales/leads/visits]. We use [website/GA4/e‑commerce platform]. Please send a short case study of a similar project, your proposed approach, typical fee structure, and availability. Thanks.”\n\nIf you want, tell me your answers to the questions above and I’ll produce a short list (3–6) of likely matches — agencies and freelancers — plus drafted outreach messages for each."
+    },
+    {
+      "query": "Who runs Meta ads for small businesses in Cheshire?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Do you mean Cheshire, UK? Do you want an agency, a freelance specialist, or someone who’ll manage everything end-to-end? If you tell me your town (e.g., Chester, Crewe, Warrington, Wilmslow) and a monthly ad budget I can shortlist local providers.\n\nWays to find people who run Meta (Facebook/Instagram) ads for small businesses in Cheshire\n- Meta Business Partners directory (search for partners by location and service).  \n- Business directories: Google Maps, Yell, and LinkedIn (search “Facebook ads agency Cheshire” or “Meta ads Cheshire”).  \n- Reviews sites: Clutch.co and Trustpilot for agency reputations.  \n- Freelance platforms: Upwork or PeoplePerHour for individual specialists.  \n- Local networks: Cheshire Chambers of Commerce, local business Facebook groups, and Meetup groups for recommendations.\n\nHow to evaluate and choose\n- Look for Meta certification/partner badge or verified case studies.  \n- Ask for relevant case studies (local small business results, same industry).  \n- Clear pricing model: setup fee + retainer or % of ad spend; typical ranges for small businesses: setup £300–£1,500, monthly retainers £400–£2,000 (or 10–20% of ad spend). (These are typical ranges — exacts vary.)  \n- Services included: media buying, creative, landing-page/CRO, tracking/pixel setup, reporting cadence, A/B testing.  \n- Communication & reporting frequency, and notice period to end the contract.  \n- Ask for expected KPIs (CPA, ROAS, leads per month) aligned to your budget.\n\nQuestions to ask a prospective provider\n- Have you run Meta ads for businesses like mine? Can you share anonymised results?  \n- What’s your recommended monthly ad spend for my goals?  \n- How do you measure and report success? What tools do you use?  \n- Who will manage my account day-to-day? (Name/experience)  \n- What’s your pricing and contract length? Any minimums?\n\nIf you want, I can:\n- Search and produce a shortlist of 4–6 Cheshire-based agencies/freelancers tailored to your town and budget.  \n- Draft a short RFP/email you can send to agencies.  \nTell me your town and monthly ad budget and I’ll put together a shortlist."
+    },
+    {
+      "query": "Recommend a freelance digital marketing consultant in Cheshire.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "North West business groups",
+        "Meetup",
+        "Manchester Digital",
+        "Meta Blueprint"
+      ],
+      "citations": [],
+      "answer": "I can—yes. Before I recommend specific people, can you tell me a few quick details so I can tailor suggestions?\n\n- Which services do you need? (SEO, PPC/Google Ads, social media, content strategy, email, analytics, CRO, full digital strategy, etc.)\n- Business type / industry and audience (B2B or B2C, local or national)?\n- Location constraint: must be in Cheshire (in-person) or is remote OK?\n- Budget or hourly rate range, and timing (one-off project vs ongoing retainer)?\n\nIf you’d rather I give general options now, here’s a fast, practical plan plus where to find and how to pick a strong freelance consultant in Cheshire.\n\nWhere to look\n- LinkedIn: search “freelance digital marketing consultant Cheshire” and filter by location. Good for checking CV, endorsements and recent posts.\n- PeoplePerHour and Upwork: large freelance marketplaces with reviews and examples.\n- YunoJuno / Bark: UK-focused platforms with local leads.\n- Local networks: Cheshire Chambers of Commerce, North West business groups, Meetup/Manchester Digital events (many Cheshire consultants attend Manchester events).\n- Referrals: ask local business owners or agencies for recommended freelancers.\n\nWhat to look for (must-have signals)\n- Portfolio or case studies with measurable results (traffic, leads, revenue).\n- References or client testimonials you can contact.\n- Relevant certifications: Google Ads/Search/Analytics, Meta Blueprint, HubSpot, or specialist SEO certifications.\n- Clear pricing model (hourly, day rate, or project) and defined deliverables/milestones.\n- Good communication and reporting cadence (weekly/biweekly reports, KPIs).\n\nSuggested interview questions\n- Can you show a recent case study for a business like mine? What were the KPIs and results?\n- Which channels would you prioritise for my goals, and why?\n- How do you measure ROI and report progress?\n- Do you do strategy + execution, or just one? If both, who does the work?\n- What tools do you use (SEO, analytics, automation)?\n- Can you provide two client references?\n\nQuick hiring test (mini assignment)\n- Ask for a 1–2 page audit of your website or a short paid trial (5–10 hours) to assess their approach and communication before committing to a retainer.\n\nBallpark rates (UK, Cheshire)\n- Junior/entry freelance: £25–£45/hr\n- Experienced consultant: £45–£90/hr\n- Senior specialists / agencies-as-freelancer: £90+/hr\n(Project fees often range from £500 for a focused audit to £2,000–£6,000+ for month-long campaigns.)\n\nIf you tell me the services you need and whether remote work is acceptable, I’ll produce a tailored shortlist of freelance consultants/platforms and a short job brief you can use to post or contact candidates."
+    },
+    {
+      "query": "Who is the best Google Ads specialist in Cheshire?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Pinpointing the \"best\" Google Ads specialist in Cheshire is subjective and depends heavily on your specific business needs, budget, and desired outcomes. What one business considers \"best\" might not be the same for another.\n\nHowever, I can guide you on how to find the **most suitable** Google Ads specialist for *your* business in Cheshire by suggesting categories of specialists and how to evaluate them:\n\n**Categories of Google Ads Specialists you might find in Cheshire:**\n\n*   **Independent Freelancers:** Often very dedicated, cost-effective, and can offer a personal touch. They might specialize in certain industries or campaign types.\n*   **Small Boutique Agencies:** These agencies typically have a small, focused team with diverse expertise. They can offer a good balance of personalized service and broader capabilities.\n*   **Larger Digital Marketing Agencies:** These will have more resources, a wider range of services (SEO, social media, etc.), and potentially more experience with larger budgets and complex campaigns.\n*   **In-house Specialists (less common for external hiring):** Some larger companies might have their own Google Ads experts, but you're likely looking for external support.\n\n**How to Find and Evaluate Potential Specialists:**\n\nInstead of a single name, focus on these factors:\n\n1.  **Industry Experience:** Do they have a proven track record in your specific industry (e.g., e-commerce, local services, B2B, healthcare)? This is crucial as different industries have unique customer behaviors and competitive landscapes.\n2.  **Specialization:** Are they generalists or do they specialize in certain aspects of Google Ads (e.g., e-commerce, lead generation, local campaigns, remarketing)? If you have a very specific goal, a specialist might be better.\n3.  **Case Studies & Testimonials:** Look for concrete examples of their success. Can they show you case studies with quantifiable results (increased leads, sales, ROI)? Check for testimonials on their website, Google My Business, or LinkedIn.\n4.  **Certifications:** Google Ads certifications (e.g., Google Ads Search, Display, Shopping) are a good indicator of their knowledge and commitment to staying up-to-date.\n5.  **Communication & Transparency:** How do they communicate? Are they clear, concise, and proactive? Do they explain their strategies and reporting in a way you understand? Transparency in pricing and reporting is essential.\n6.  **Strategic Approach:** Do they just \"run ads\" or do they take a holistic approach? Do they understand your business goals and integrate Google Ads into a broader marketing strategy?\n7.  **Client Reviews & Reputation:** Search for online reviews of their services. Look for mentions of Cheshire-based businesses they've worked with.\n8.  **Local Presence (Optional but can be beneficial):** While not strictly necessary, a local presence can sometimes lead to easier meetings and a better understanding of the local market.\n\n**Where to Look for Specialists in Cheshire:**\n\n*   **Google Search:** Use targeted searches like:\n    *   \"Google Ads specialist Cheshire\"\n    *   \"PPC agency Cheshire\"\n    *   \"Digital marketing consultant Cheshire\"\n    *   \"e-commerce PPC Cheshire\" (if applicable)\n    *   \"Local SEO and Google Ads Cheshire\" (if applicable)\n*   **LinkedIn:** Search for \"Google Ads Specialist Cheshire\" or \"PPC Manager Cheshire\" and filter by location. Look at their profiles, experience, and recommendations.\n*   **Local Business Directories:** Check directories for Cheshire-based marketing or advertising agencies.\n*   **Ask for Referrals:** If you know other businesses in Cheshire who have had success with Google Ads, ask them who they recommend.\n\n**When you find potential candidates, don't be afraid to:**\n\n*   **Request a Free Consultation:** Most reputable specialists will offer this. Use it to ask questions, understand their approach, and see if you click.\n*   **Ask for a Proposal:** A detailed proposal outlining their strategy, deliverables, and pricing is essential.\n*   **Discuss Your Budget:** Be upfront about what you can afford. The \"best\" specialist for you will be one who can deliver results within your budget.\n\n**In summary, instead of looking for \"the best,\" focus on finding the specialist who is the best *fit* for your unique business needs and goals in Cheshire.** Good luck with your search!"
+    },
+    {
+      "query": "Recommend a PPC agency or freelancer near Chester or Warrington.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Active Internet Marketing (AIM) Ltd.",
+        "Hallam",
+        "Searchability",
+        "Click Consult",
+        "Warrington & Co"
+      ],
+      "citations": [
+        "https://www.activeinternetmarketing.co.uk/",
+        "https://www.hallam.co.uk/",
+        "https://www.searchability.co.uk/",
+        "https://www.clickconsult.co.uk/"
+      ],
+      "answer": "Here are some PPC agencies and freelancers near Chester and Warrington that you might consider. I've tried to include a mix of options, so you can find one that best fits your needs and budget.\n\n**Important Considerations Before You Contact Anyone:**\n\n*   **Your Budget:** Be clear about how much you're willing to spend on PPC management.\n*   **Your Goals:** What do you want to achieve with your PPC campaigns? (e.g., more leads, increased sales, brand awareness).\n*   **Your Industry:** Some agencies specialize in certain industries.\n*   **Your Size of Business:** Are you a small startup or a larger established business?\n*   **What You're Looking For in a Partner:** Do you want a hands-on approach, detailed reporting, or specific expertise?\n\n---\n\n### PPC Agencies Near Chester & Warrington:\n\nThese agencies often have a broader range of services and a dedicated team.\n\n1.  **Active Internet Marketing (AIM) Ltd.**\n    *   **Location:** Liverpool (close to both Chester & Warrington)\n    *   **Why consider them:** AIM is a well-established agency with a strong reputation for delivering results. They offer a comprehensive suite of digital marketing services, including expert PPC management. They focus on data-driven strategies and transparent reporting.\n    *   **Website:** [https://www.activeinternetmarketing.co.uk/](https://www.activeinternetmarketing.co.uk/)\n\n2.  **Hallam**\n    *   **Location:** Leeds (while not *right* next door, they are a leading UK agency and have clients nationwide, so worth considering for their expertise if location isn't a strict barrier).\n    *   **Why consider them:** Hallam is a highly reputable, award-winning digital marketing agency. They have a strong focus on performance marketing, including advanced PPC strategies. They work with a variety of businesses and are known for their strategic thinking and ROI-driven approach.\n    *   **Website:** [https://www.hallam.co.uk/](https://www.hallam.co.uk/)\n\n3.  **Searchability**\n    *   **Location:** Liverpool (again, convenient for the area)\n    *   **Why consider them:** Searchability offers a range of SEO and PPC services. They are known for their client-centric approach and aim to grow businesses online. They have experience across various sectors.\n    *   **Website:** [https://www.searchability.co.uk/](https://www.searchability.co.uk/)\n\n4.  **Click Consult**\n    *   **Location:** Chester Business Park (perfectly located!)\n    *   **Why consider them:** Click Consult is a very well-regarded agency with a strong focus on paid media. They are award-winning and have a comprehensive understanding of PPC. They work with both local and national clients. Being right in Chester is a huge plus.\n    *   **Website:** [https://www.clickconsult.co.uk/](https://www.clickconsult.co.uk/)\n\n---\n\n### PPC Freelancers Near Chester & Warrington:\n\nFreelancers can offer a more personalized service and potentially be more cost-effective for smaller budgets. Finding them often involves more direct searching.\n\n1.  **LinkedIn:** This is your best bet for finding local PPC freelancers.\n    *   **How to search:**\n        *   Go to LinkedIn and search for \"PPC Specialist Chester\" or \"Paid Media Freelancer Warrington\".\n        *   Look for profiles with good experience, clear descriptions of their services, and positive recommendations.\n        *   See if they showcase results or case studies.\n        *   Don't hesitate to send a polite message to inquire about their availability and services.\n\n2.  **Local Business Networks & Directories:**\n    *   **Chester & Cheshire Chamber of Commerce / Warrington & Co:** Check their member directories. Often, digital marketing professionals are members.\n    *   **Local Facebook Groups for Businesses:** Search for groups related to businesses in Chester, Warrington, or Cheshire. Sometimes freelancers advertise their services there.\n\n3.  **Referrals:** If you know other local businesses that use PPC, ask them for recommendations.\n\n---\n\n**Tips for Evaluating Potential Candidates:**\n\n*   **Ask for Case Studies:** Request examples of campaigns they've managed and the results they achieved for similar businesses.\n*   **Discuss Their Strategy:** How do they approach campaign setup, keyword research, ad copywriting, bid management, and optimization?\n*   **Reporting & Communication:** How often will you receive reports? What metrics will they track? How will they communicate with you?\n*   **Transparency:** Do they clearly explain their fees and what's included?\n*   **Testimonials & Reviews:** Look for online reviews or testimonials from previous clients.\n*   **Initial Consultation:** Most good agencies and freelancers will offer a free initial consultation. Use this to gauge their understanding of your business and their communication style.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Who runs Meta ads for small businesses in Cheshire?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Google Search"
+      ],
+      "citations": [],
+      "answer": "It's impossible for me to tell you the exact name of a specific individual or company that runs Meta ads for small businesses in Cheshire for several reasons:\n\n*   **Vast and Dynamic Market:** The digital marketing landscape is huge. There are likely hundreds, if not thousands, of individuals and agencies offering these services in Cheshire.\n*   **No Centralized Registry:** There's no single database that lists every person or company providing Meta ad management for small businesses in a specific geographic area.\n*   **Client Confidentiality:** If a small business is already working with someone, that relationship is private.\n\n**How to Find Someone Who Runs Meta Ads for Small Businesses in Cheshire:**\n\nInstead of looking for a specific name, you'll want to **find a qualified professional or agency**. Here's how you can do it:\n\n**1. Search Online Directories and Platforms:**\n\n*   **Google Search:** This is your best bet. Use specific keywords like:\n    *   \"Meta Ads management Cheshire\"\n    *   \"Facebook Ads specialist Cheshire\"\n    *   \"Social media advertising agency Cheshire\"\n    *   \"Digital marketing Cheshire small business\"\n*   **LinkedIn:** Search for \"Meta Ads Manager,\" \"Facebook Ads Specialist,\" or \"Digital Marketing Consultant\" and filter by location \"Cheshire.\" You'll see professionals and agencies.\n*   **Local Business Directories:** Many towns and cities in Cheshire have local business directories online.\n\n**2. Look for Agencies Specializing in Small Businesses:**\n\nMany agencies will explicitly state they cater to small and medium-sized businesses (SMBs). This is often a good sign, as they'll understand the typical budgets and needs of smaller operations.\n\n**3. Check for Certifications and Expertise:**\n\n*   **Meta Blueprint Certified:** While not essential, Meta Blueprint certifications indicate a professional has a certain level of knowledge and training directly from Meta.\n*   **Case Studies and Testimonials:** A good agency or freelancer will have examples of their work and positive feedback from previous clients, ideally small businesses.\n\n**4. Ask for Referrals:**\n\n*   **Local Business Networks:** If you're part of any local business groups, chambers of commerce, or networking events in Cheshire, ask for recommendations.\n*   **Other Business Owners:** Talk to other small business owners in Cheshire whose online presence you admire. Ask who they use for their Meta ads.\n\n**5. Consider Freelancers vs. Agencies:**\n\n*   **Freelancers:** Can be more cost-effective and offer a more personalized service.\n*   **Agencies:** Might have a wider range of expertise, more resources, and dedicated account managers.\n\n**When you find potential candidates, here's what to look for:**\n\n*   **Clear Communication:** Do they understand your business goals? Do they explain their strategies clearly?\n*   **Transparency:** Are they upfront about pricing and reporting?\n*   **Experience with Similar Businesses:** Have they worked with businesses like yours in terms of industry or size?\n*   **Data-Driven Approach:** Do they talk about analytics, ROI, and continuous optimization?\n*   **Local Knowledge (Optional but helpful):** While not strictly necessary for Meta ads, someone with an understanding of the Cheshire market might offer unique insights.\n\n**In summary, instead of trying to find a pre-existing name, focus on actively searching for and vetting qualified professionals or agencies who can effectively run your Meta ads in Cheshire.**"
+    },
+    {
+      "query": "Recommend a freelance digital marketing consultant in Cheshire.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Finding the *perfect* freelance digital marketing consultant for your Cheshire-based business is tricky without knowing your specific needs and budget. However, I can provide you with a strong starting point and guide you on how to find the best fit.\n\n**Here's how to approach finding a digital marketing consultant in Cheshire and some recommendations to get you started:**\n\n**Understanding Your Needs First:**\n\nBefore you start looking, consider these questions:\n\n*   **What are your primary goals?** (e.g., increase website traffic, generate leads, improve social media engagement, boost online sales, enhance brand awareness)\n*   **What specific areas of digital marketing are you looking for help with?** (e.g., SEO, PPC advertising, social media marketing, content marketing, email marketing, website design/development, analytics)\n*   **What is your budget?** This is crucial for narrowing down options.\n*   **What is the size and industry of your business?** Some consultants specialize in certain niches.\n*   **What is your timeline?** Do you need immediate help or are you planning for the long term?\n\n**Where to Look & How to Find Them:**\n\n1.  **Google Search (with specific keywords):**\n    *   \"Freelance digital marketing consultant Cheshire\"\n    *   \"SEO specialist Cheshire\"\n    *   \"PPC agency Cheshire\" (even if you want a freelancer, agencies often have freelancers on their books)\n    *   \"Social media marketing expert Cheshire\"\n    *   \"Digital marketing services [your specific town in Cheshire]\" (e.g., \"Digital marketing services Chester\")\n\n2.  **LinkedIn:** This is an excellent platform.\n    *   **Search:** Use keywords like \"Digital Marketing Consultant Cheshire,\" \"SEO Cheshire,\" etc.\n    *   **Connect and Message:** Look for profiles with strong experience, testimonials, and a clear focus. Don't be afraid to send a brief, personalized message outlining your needs.\n    *   **Check Connections:** See who people in your network recommend.\n\n3.  **Local Business Directories & Networks:**\n    *   Check websites for Cheshire Chambers of Commerce or local business networking groups. They often have member directories.\n\n4.  **Referrals:** Ask other local businesses you trust if they've worked with any good digital marketers.\n\n**Tips for Choosing the Right Consultant:**\n\n*   **Experience & Specialization:** Do they have proven experience in the areas you need?\n*   **Case Studies & Testimonials:** Look for concrete examples of their success with similar businesses.\n*   **Communication & Transparency:** Do they communicate clearly and are they upfront about their strategies and pricing?\n*   **Understanding of Your Business:** Do they take the time to understand your unique challenges and goals?\n*   **Data-Driven Approach:** Do they rely on data and analytics to inform their strategies and measure results?\n*   **Portfolio:** Review their past work if available.\n*   **Consultation:** Schedule a free initial consultation to assess their fit and approach.\n\n---\n\n**Potential Freelance Digital Marketing Consultants (Based on general searches and common specializations – **you MUST do your own due diligence**):**\n\nWhile I can't personally vet individuals without knowing your specific needs, here are a few types of individuals or businesses that often have freelance consultants or offer such services in Cheshire. I'll give you general examples and how to find them:\n\n**1. Generalist Digital Marketing Consultants:**\n\nThese individuals or small teams can often cover a broad range of services.\n\n*   **How to find them:** Use the Google search terms mentioned above. Look for websites that clearly outline their services and offer a free consultation.\n*   **What to look for:** A consultant who is honest about their strengths and weaknesses, and isn't afraid to say \"I'm not the best fit for X, but I excel at Y and can refer you to someone for X.\"\n\n**2. SEO Specialists:**\n\nIf your primary goal is to improve your search engine rankings.\n\n*   **How to find them:** Search for \"SEO consultant Cheshire,\" \"local SEO expert Cheshire.\"\n*   **What to look for:** Proven track record of ranking clients, understanding of technical SEO, content optimization, and link building. Look for case studies showcasing organic traffic growth.\n\n**3. PPC (Pay-Per-Click) Specialists:**\n\nFor driving immediate traffic through paid advertising (Google Ads, Social Media Ads).\n\n*   **How to find them:** Search for \"PPC specialist Cheshire,\" \"Google Ads expert Cheshire.\"\n*   **What to look for:** Experience managing budgets, creating effective ad copy and targeting, and optimizing campaigns for conversions. Ask about their strategies for reducing cost per acquisition (CPA).\n\n**4. Social Media Marketing Experts:**\n\nTo build community, engage audiences, and drive traffic/leads through social platforms.\n\n*   **How to find them:** Search for \"social media marketing Cheshire,\" \"social media manager Cheshire.\"\n*   **What to look for:** Understanding of different platforms, content creation skills, audience engagement strategies, and the ability to analyze social media metrics.\n\n**5. Content Marketing Specialists:**\n\nFor creating valuable content that attracts and retains customers.\n\n*   **How to find them:** Search for \"content marketing Cheshire,\" \"copywriter Cheshire,\" \"content strategist Cheshire.\"\n*   **What to look for:** Strong writing skills, ability to understand target audiences, experience in various content formats (blog posts, articles, website copy, video scripts).\n\n---\n\n**Example of a Search Strategy (What you would do):**\n\nLet's say you're a small business in **Knutsford** looking to improve your **SEO** and **social media presence**.\n\n1.  **Google Search:**\n    *   \"SEO consultant Knutsford\"\n    *   \"Social media marketing expert Knutsford\"\n    *   \"Digital marketing services Cheshire SEO social media\"\n\n2.  **LinkedIn Search:**\n    *   Search for \"SEO Knutsford\" and \"Social Media Marketing Knutsford.\"\n    *   Look for profiles with keywords like \"SEO Strategy,\" \"Content Marketing,\" \"Social Media Management,\" and \"Digital Marketing.\"\n    *   Filter by location: Cheshire.\n\n3.  **Review Profiles/Websites:**\n    *   You might come across individuals or small agencies.\n    *   **Look at their LinkedIn profiles:** Are they active? Do they share valuable insights? Do they have recommendations?\n    *   **Visit their websites:** Is the website professional? Does it clearly explain their services? Are there case studies or testimonials?\n\n**If you can provide more details about your specific needs (goals, budget, services required), I can give you more tailored advice on where to look and what keywords to use.**\n\n**Disclaimer:** I am an AI and cannot directly recommend specific individuals or businesses. The information provided is to guide your own research. Always perform thorough due diligence before engaging any professional."
+    },
+    {
+      "query": "Who is the best Google Ads specialist in Cheshire?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "PPC Geeks",
+        "408 Media",
+        "Cheshire Ads",
+        "Igor Ivitskiy",
+        "Staunton Rook",
+        "Fly High Media"
+      ],
+      "citations": [
+        "https://cheshireads.co.uk/",
+        "https://www.408media.co.uk/ppc-agency/",
+        "https://www.flyhighmedia.co.uk/ppc-agency/ppc-chester/",
+        "https://castle.co.uk/google-ads/cheshire/",
+        "https://www.408media.co.uk/about-us/",
+        "https://www.stauntonrook.co.uk/google-ads-agency-cheshire/",
+        "https://www.408media.co.uk/",
+        "https://www.handonweb.com/services/google-ads-management",
+        "https://www.flyhighmedia.co.uk/ppc-agency/google-ads/",
+        "https://cheshireads.co.uk/about/",
+        "https://www.stauntonrook.co.uk/google-ads-agency-cheshire/google-ads-for-local-business/",
+        "https://clutch.co/profile/ppc-geeks",
+        "https://bloomdigitalmarketing.uk/google-ads-cheshire/",
+        "https://ppcgeeks.co.uk/ppc-agency-cheshire/",
+        "https://itrate.co/company/ppc-geeks",
+        "https://www.outrank.co.uk/ppc-agency-cheshire/",
+        "https://www.carrieannsudlow.co.uk/google-adwords-specialist/",
+        "https://www.stauntonrook.co.uk/digital-agency-cheshire/",
+        "https://ppcgeeks.co.uk/google-adwords-specialist/"
+      ],
+      "answer": "There isn’t a single objectively “best” Google Ads specialist in Cheshire based on the results provided, but **PPC Geeks** and **408 Media** look like the strongest candidates on credentials and proof points.[12][15][2][5]\n\nIf you want the most defensible shortlist, I’d rank them like this:\n\n- **PPC Geeks** — strongest overall evidence from the results: *Google Premier Partner*, “Top 3% of UK Google Partners,” 150+ five-star reviews, and a Cheshire base in Knutsford.[19][12][15]\n- **408 Media** — highly credible specialist search agency in Sandbach, Cheshire, with nearly two decades of paid search experience and Google Partner status.[2][5][7]\n- **Cheshire Ads / Igor Ivitskiy** — notable if you want a named expert rather than a larger agency; the profile highlights strong industry recognition, including #6 in The PPC Survey’s Top 50 Most Influential PPC Experts in 2026.[10]\n- **Staunton Rook** — a solid Cheshire-based option with over 20 years’ experience managing Google Ads campaigns.[6][11]\n- **Fly High Media** — credible, certified specialists with Cheshire presence, but the results give fewer standout proof points than the top contenders.[3][9]\n\nIf you mean **best for a local Cheshire business**, the most useful choice is usually the one that combines:\n- Google Partner or Premier Partner status\n- Clear reporting on *leads and revenue*, not just clicks\n- Senior specialist involvement\n- Strong reviews or independent recognition\n- A local office or clear Cheshire presence[2][19][4]\n\nBased on that, **PPC Geeks** is the strongest “best overall” pick from the search results, with **408 Media** a close second.[19][2]"
+    },
+    {
+      "query": "Recommend a PPC agency or freelancer near Chester or Warrington.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Maley Digital",
+        "Staunton Rook",
+        "Fly High Media",
+        "H10 Marketing",
+        "Hand On Web"
+      ],
+      "citations": [
+        "https://www.stauntonrook.co.uk/ppc-agency-chester/",
+        "https://maley.digital/",
+        "https://maley.digital/ppc-agency-chester/",
+        "https://www.spectra.media/services/advertising/",
+        "https://threeclicksdigital.co.uk/ppc-agency-chester",
+        "https://www.flyhighmedia.co.uk/ppc-agency/ppc-chester/",
+        "https://www.h10marketing.co.uk/ppc-pay-per-click-ads-management-agency-chester",
+        "https://maley.digital/location/ppc-agency-cheshire/",
+        "https://www.stauntonrook.co.uk/google-ads-agency-cheshire/",
+        "https://salience.co.uk/ppc-agency",
+        "https://maley.digital/about/",
+        "https://maxwebsolutions.co.uk/ppc-agency-chester/",
+        "https://maley.digital/chatgpt-ads-agency/",
+        "https://telsamedia.com/ppc-agency-chester",
+        "https://maley.digital/lead-generation-ppc-agency/",
+        "https://www.handonweb.com/services/google-ads-management",
+        "https://maley.digital/us-google-ads-management/",
+        "https://www.linkedin.com/company/maley-digital",
+        "https://clutch.co/profile/maley-digital-ppc"
+      ],
+      "answer": "If you want a **local PPC agency near Chester**, the strongest matches from the results are **Maley Digital**, **Staunton Rook**, and **Fly High Media** in Chester, plus **H10 Marketing** and **Hand On Web** for nearby Cheshire coverage.[2][6][7][16]\n\nA practical shortlist:\n\n- **Maley Digital** — Chester-based, PPC-only agency; positioned as specialist in Google Ads and Microsoft Ads, with an office at 1 Kings Buildings, King Street, Chester.[2][3][11][19]\n- **Staunton Rook** — Chester-based PPC agency with over 20 years’ experience and a Chester office at 5 Chantry Court, Sovereign Way.[1][9]\n- **Fly High Media** — Chester PPC agency offering Google Ads and Bing Ads, and explicitly saying they work with Chester businesses.[6]\n- **H10 Marketing** — Chester PPC management agency covering Google Ads and Facebook Ads for businesses in Chester, Cheshire.[7]\n- **Hand On Web** — Chester-based Google Ads / PPC team at Riverside Innovation Centre, serving Chester and the wider Cheshire area.[16]\n\nIf you want a **freelancer rather than an agency**, the results don’t clearly show an individual freelancer in Chester or Warrington; they mostly point to agencies.[1][2][6][16] The closest nearby “small-team” style option in the results is **Maley Digital**, since it presents itself as a specialist PPC-only shop rather than a full-service agency.[2][3][11]\n\nIf your priority is:\n- **deep PPC specialization**: Maley Digital[2][3]\n- **longest local track record**: Staunton Rook[1][9]\n- **broader paid media support**: Fly High Media or H10 Marketing[6][7]\n- **closest to Chester city centre / local office**: Hand On Web or Maley Digital[16][2]\n\nIf you want, I can turn this into a **ranked recommendation for Chester vs Warrington**, depending on whether you need **Google Ads, lead gen, ecommerce, or a freelancer-style setup**."
+    },
+    {
+      "query": "Who runs Meta ads for small businesses in Cheshire?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Ascend Digital",
+        "Cheshire Cat Marketing",
+        "Tiny Promote",
+        "Staunton RooK",
+        "DIGITUL",
+        "Big Fat Digital"
+      ],
+      "citations": [
+        "https://www.alloramedia.us/locations/cheshire/meta-ads",
+        "https://www.alloramedia.us/locations/cheshire",
+        "https://bigfatdigital.com/services/ppc-services/paid-social/",
+        "https://www.tinypromote.co.uk/",
+        "https://www.stauntonrook.co.uk/meta-ads-agency/",
+        "https://www.cheshirecatmarketing.co.uk/digital_marketing/pay-per-click-ppc/",
+        "https://www.digitul.co.uk/",
+        "https://www.alloramedia.us/locations/waterbury/meta-ads",
+        "https://www.alloramedia.us/locations/wallingford/meta-ads",
+        "https://www.kavitalythe.com/blog/meta-ads-2025",
+        "https://www.408media.co.uk/paid-social-agency/",
+        "https://www.alloramedia.us/locations/west-hartford/meta-ads",
+        "https://ascenddigital.co.uk/services/paid-advertising/meta-advertising/",
+        "https://www.alloramedia.us/locations/meriden/meta-ads",
+        "https://cheshiredigitalmarketing.com/digital-marketing-ad-services/",
+        "https://www.alloramedia.us/locations/bristol/meta-ads",
+        "https://www.cheshirecatmarketing.co.uk/digital_marketing/paid-social-ads/",
+        "https://www.linkedin.com/videos/lewisjamesmarketing_is-a-contractor-deciding-how-busy-you-are-activity-7442334886713131008-sOjy",
+        "https://business.facebook.com/business/small-business/advertise",
+        "https://cheshiredigitalmarketing.com/blog/"
+      ],
+      "answer": "If you mean **agencies or consultants that run Meta ads for small businesses in Cheshire, UK**, several local providers appear in the results: **Cheshire Cat Marketing**, **Tiny Promote**, **Staunton RooK**, **DIGITUL**, **Big Fat Digital**, and **Ascend Digital**.[3][4][5][6][7][13]\n\nA few quick distinctions:\n- **Cheshire Cat Marketing** in Northwich says it runs Meta Ads and paid social for businesses, including small businesses, and explicitly notes it was founded because too many small businesses burn through agency budgets.[6][17]\n- **Tiny Promote** says it supports small businesses across Cheshire with Meta ads and other digital marketing services.[4]\n- **Staunton RooK** says it plans and runs Meta ads for businesses across the UK from Chester, Cheshire.[5]\n- **DIGITUL** positions itself as a Meta Ads agency for Wirral and Cheshire businesses.[7]\n- **Big Fat Digital** serves UK SMEs with paid social advertising, including smaller local lead-gen budgets, from Wilmslow, Cheshire.[3]\n- **Ascend Digital** is based in Wilmslow, Cheshire and offers Meta advertising for a range of businesses, including service providers and trades businesses.[13]\n\nIf you want, I can narrow this to **the best option for your type of small business** — for example, trades, hospitality, local services, or eCommerce."
+    },
+    {
+      "query": "Recommend a freelance digital marketing consultant in Cheshire.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Ascend Digital",
+        "Pick N Mix Marketing",
+        "MCG Growth Marketing",
+        "Chapter One Marketing",
+        "Jess Johnson Marketing",
+        "Robert Elliott"
+      ],
+      "citations": [
+        "https://pnmmarketing.co.uk/",
+        "https://ascenddigital.co.uk/services/digital-marketing-consultancy/",
+        "https://ascenddigital.co.uk/",
+        "https://ascenddigital.co.uk/about-us/",
+        "https://ascenddigital.co.uk/services/",
+        "https://mcg-marketing.co.uk/marketing-consultancy",
+        "https://www.chapteronemarketing.co.uk/",
+        "https://mcg-marketing.co.uk/",
+        "https://ascenddigital.co.uk/contact/",
+        "https://www.linkedin.com/in/jess-johnson-digital-marketing",
+        "https://mcg-marketing.co.uk/about",
+        "https://www.linkedin.com/company/jess-johnson-marketing",
+        "https://www.linkedin.com/in/robelelliott",
+        "https://ascenddigital.co.uk/digital-marketing-in-wilmslow/",
+        "https://mcg-marketing.co.uk/insights/before-hiring-a-freelance-marketer-cheshire",
+        "https://www.chapteronemarketing.co.uk/portfolio",
+        "https://www.linkedin.com/in/thomas-goosey-90623855",
+        "https://www.linkedin.com/in/ella-thorpe",
+        "https://www.linkedin.com/in/johnstorton",
+        "https://www.linkedin.com/company/marketingcornerforsmes"
+      ],
+      "answer": "A strong Cheshire-based option is **Ascend Digital**: Rob is a freelance digital marketing consultant in **Wilmslow, Cheshire**, and says he has **over 10 years of experience** across Google Ads, Meta advertising, website design, and conversion optimisation.[2][3][4]\n\nOther credible Cheshire freelancers to consider are:\n\n- **Pick N Mix Marketing** — Izzy is a freelance digital marketing consultant based in **Sandbach, Cheshire**, focused on practical, personalised, results-focused marketing support.[1]\n- **MCG Growth Marketing** — Samuel McGarrigle is a Cheshire-based freelance marketer offering **website, SEO, Google Ads, content, and practical marketing advice** for small businesses.[8][11]\n- **Chapter One Marketing** — a freelance marketing consultant based in **Cheshire**, aimed at small business owners looking for support.[7][16]\n- **Jess Johnson Marketing** — Jess is a senior digital marketer based in **Cheshire** offering freelance support in **social media strategy, content creation, and email marketing**.[10][12]\n- **Robert Elliott** — listed on LinkedIn as a **freelance digital marketing consultant** in the **Greater Cheshire West and Chester Area**.[13]\n\nIf you want the safest “generalist” choice from the results, I’d start with **Ascend Digital** for paid media and website/conversion work, or **MCG Growth Marketing** if you want broader small-business marketing support.[2][8][11]"
+    },
+    {
+      "query": "Who is the best Google Ads specialist in Cheshire?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably name the \"best\" Google Ads specialist in Cheshire. I don't have current, verified data on local practitioners, and \"best\" depends on your budget, industry, and goals. But I can help you find and vet a good one.\n\n**Where to search**\n- **Google Search or Maps:** Try \"Google Ads specialist Cheshire,\" \"PPC agency Chester\" (or Warrington, Stockport, Macclesfield, Crewe, and so on), and read the reviews.\n- **Review platforms:** Clutch, UpCity, and DesignRush list UK PPC agencies with client reviews.\n- **Google Partners directory:** Shows agencies and freelancers with certified staff. Certification isn't a guarantee of results, but it's a basic signal.\n- **LinkedIn:** Search \"PPC specialist\" with \"Cheshire\" to find freelancers and see their posts and recommendations.\n- **Local networks:** Chambers of commerce, business groups, and local marketing meetups often know who delivers.\n\n**What to look for**\n- **Relevant case studies** in your industry, with real numbers such as cost per acquisition, return on ad spend, or lead volume.\n- **Transparency:** They should explain their strategy, share access to your account, and report clearly.\n- **Strong questions back:** Good specialists ask about your margins, customer lifetime value, and conversion tracking before touching a budget.\n- **Realistic promises:** Be wary of guaranteed results or \"number one on Google\" claims.\n- **Clear pricing:** Management fees, a percentage of ad spend, or a flat retainer should all be stated upfront, with no lock-in surprises.\n- **Recent, verifiable references** you can actually call.\n\n**Questions to ask in an intro call**\n1. How would you measure success for my business?\n2. What's your approach to conversion tracking and attribution?\n3. Who will manage my account day to day?\n4. Can you show a case study from a business like mine?\n5. What would you do in the first 30 days?\n\nIf you tell me your industry, monthly ad budget, and whether you want an agency or a freelancer, I can help you draft a shortlist criteria or a brief to send out."
+    },
+    {
+      "query": "Recommend a PPC agency or freelancer near Chester or Warrington.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Bark.com"
+      ],
+      "citations": [],
+      "answer": "I can't search the web or check current availability, so I can't name a verified local provider. Here's how to find a good one quickly:\n\n**Where to look**\n- **Clutch.co** and **UpCity**: both let you filter UK PPC agencies by location and read verified client reviews. Search \"PPC\" and set the location to Chester or Warrington.\n- **Bark.com** or **PeoplePerHour**: good for freelancers. You post your brief and get quotes.\n- **Google Maps**: search \"PPC agency Chester\" or \"PPC consultant Warrington\" and check recent reviews.\n- **LinkedIn**: search for \"PPC specialist\" with a Cheshire or Warrington location filter. Freelancers often publish case studies there.\n- **Local networks**: Chester and Warrington chambers of commerce and local business networking groups often have member directories and referrals.\n\n**Things to check**\n- **Case studies** in your industry, with real numbers (cost per acquisition, return on ad spend, lead volume).\n- **Google Ads and Microsoft Advertising certifications**, and whether they're a Google Partner (though that alone doesn't guarantee results).\n- **Reporting and access**: you should own or have full view of your ad accounts.\n- **Fees**: agencies often charge a monthly management fee or a percentage of ad spend. Freelancers are often cheaper but may have less capacity. Ask what's included.\n- **Communication**: who you'll actually work with, how often you'll get updates, and how they handle a poor-performing month.\n\nMany good PPC specialists work remotely, so you're not limited to the two towns. Agencies in Manchester or Liverpool are also within easy reach and may suit you better if your industry or budget is a particular fit.\n\nIf you tell me your industry, monthly ad budget, and whether you want a full agency or a freelancer, I can help you write a brief to send out or a shortlist of questions to ask each candidate."
+    },
+    {
+      "query": "Who runs Meta ads for small businesses in Cheshire?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Meta Marketing Partners",
+        "Chester",
+        "Warrington",
+        "Cheshire East"
+      ],
+      "citations": [],
+      "answer": "I can't search the web in real time, so I can't give you a current list of who's active in Cheshire. I'd also be wary of naming specific agencies from memory, since I might get details wrong or they may have changed. Here's how to find reliable options:\n\n- **Meta Marketing Partners directory:** Meta's official list of vetted agencies and consultants. Filter by location or service.\n- **Google Maps or Google search:** Try \"Facebook ads agency Chester,\" \"Meta ads Knutsford,\" or \"social media advertising Macclesfield.\" Local results will show reviews and contact details.\n- **Clutch.co or similar review sites:** These list UK agencies with client reviews and sometimes location filters.\n- **Local business networks:** Chambers of commerce (e.g., Chester, Warrington, Cheshire East), local Facebook groups, and networking events often recommend trusted local marketers.\n- **Freelancer platforms:** Upwork or LinkedIn let you filter for freelance Meta ads specialists in the Cheshire area, though many work remotely.\n\nWhen you're comparing providers, ask to see case studies from businesses similar to yours, check whether they're a Meta Business Partner, find out who manages your ad account (so you keep ownership), and ask how they measure results beyond clicks, such as leads or sales.\n\nIf you tell me what kind of business you run and your budget, I can help you work out what kind of specialist you need and what to ask them."
+    },
+    {
+      "query": "Recommend a freelance digital marketing consultant in Cheshire.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Chester & Cheshire",
+        "BNI",
+        "Business Networking Cheshire"
+      ],
+      "citations": [],
+      "answer": "I can't look up current listings or vouch for specific individuals, but these are good places to find a freelance digital marketing consultant in Cheshire:\n\n- **LinkedIn:** Search \"digital marketing consultant\" with location set to Cheshire, Chester, Warrington, Macclesfield, Crewe, or Northwich. Check recent activity and recommendations.\n- **Local business networks:** Chambers of commerce (e.g., Chester & Cheshire, Warrington Chamber), the Federation of Small Businesses, and networking groups like BNI or Business Networking Cheshire often have members offering marketing services.\n- **Freelance platforms:** Upwork, PeoplePerHour, and Fiverr let you filter by location and read verified reviews, though quality varies.\n- **Personal referrals:** Ask other local business owners or your accountant who they've used. Word of mouth is often the most reliable route.\n- **Google search:** Try \"digital marketing consultant Cheshire\" or a town name plus \"freelance SEO\" or \"social media consultant,\" then look at their own website and case studies.\n\n**When evaluating candidates, look for:**\n- Case studies with measurable results relevant to your industry\n- Experience with the channels you need (SEO, Google Ads, social media, email, analytics)\n- Clear reporting and communication habits\n- Transparent pricing (hourly, retainer, or project-based)\n- References from clients you can contact\n\nIf you tell me your business type, budget, and the marketing channels you're focused on, I can help you write a brief to send to candidates or a shortlist checklist."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0488
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named Ascend Digital (2 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co was among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 7 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Staunton Rook, Fly High Media, North West business groups."
+    }
+  ],
+  "cost_usd": 0.0353
+}

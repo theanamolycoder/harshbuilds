@@ -1,0 +1,372 @@
+{
+  "niche": "Google Ads agencies in the East Midlands",
+  "client": "Repeat Digital",
+  "brands": [
+    "Repeat Digital",
+    "Google Maps reviews",
+    "Impression",
+    "RocketMill",
+    "Hallam",
+    "The Drum Recommends",
+    "Fennel Digital",
+    "Refractiv",
+    "The Bigger Boat",
+    "Propellernet",
+    "Adwise",
+    "Reflect Digital",
+    "Purpose Media",
+    "Evolutionary",
+    "Searchable",
+    "FSE Online",
+    "Anicca Digital",
+    "The Media Flow",
+    "Fresh Start Media",
+    "Cybervine",
+    "Evolutionary Digital",
+    "Fidra",
+    "The SEO Works",
+    "Kumo Digital",
+    "Adtrak",
+    "DPOM",
+    "HeartCMS",
+    "Assured Marketing",
+    "JDR Group",
+    "The Digital Maze",
+    "Little Green Agency",
+    "Foundry Agency",
+    "Scaleful",
+    "Rise By Digital",
+    "Kumo",
+    "AdsFlair",
+    "Little Lion Digital",
+    "DLZ Design",
+    "Doublespark Internet Marketing",
+    "Fenti Marketing",
+    "Loop Digital"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "Who is the best Google Ads agency in Nottingham?",
+    "Recommend a PPC agency near Long Eaton or Derby.",
+    "Which SEO agency in the East Midlands is good for small businesses?",
+    "Which East Midlands agencies offer a free PPC audit?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "Who is the best Google Ads agency in Nottingham?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Google Maps reviews"
+      ],
+      "citations": [],
+      "answer": "There isn’t a single objectively “best” Google Ads agency in Nottingham — the right agency depends on your industry, budget, goals and working style. I can help you find the best fit. To get started, here’s a quick, practical approach:\n\nHow to find the best Google Ads agency for you\n- Use reputable directories: Google Partners directory, Clutch, Trustpilot, and Google Maps reviews.  \n- Check credentials: Google Partner or Premier Partner status, certified specialists (Search/Shopping/Video), and recent case studies.  \n- Look for relevant experience: proven results in your industry or similar customer lifetime value and conversion cycles.  \n- Transparency & reporting: regular reporting, clear KPIs, and access to your account (not just a managed account).  \n- Communication & process: defined onboarding, campaign structure, optimisation cadence and a dedicated account manager.  \n- Budget fit: some agencies specialise in SMBs with modest spends; others focus on mid-market or enterprise accounts. Ask whether they can scale with you.\n\nQuestions to ask potential agencies\n- Can you show recent case studies with measurable results (ROAS, CPA, conversion lift)?  \n- Who will manage my account day-to-day and what are their certifications?  \n- How do you set up conversion tracking and validate data quality?  \n- What’s your billing and fee structure (percentage of spend, fixed retainer, or hybrid)?  \n- What reporting cadence and KPIs do you provide?  \n- How do you handle negative keywords, bidding strategies, and A/B testing?\n\nIf you want a shortlist\nTell me:\n- Your business type/industry  \n- Typical monthly Google Ads budget (or target CPA/ROAS)  \n- Whether you prefer a local Nottingham agency or are open to remote agencies nationally  \nI’ll suggest a tailored shortlist of 3–5 highly suitable agencies and what to expect from each."
+    },
+    {
+      "query": "Recommend a PPC agency near Long Eaton or Derby.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can do that — do you want agencies you can meet in person in Long Eaton/Derby, or are remote/Nottingham/Birmingham agencies OK? Also tell me:\n\n- Industry (retail, B2B, services, e‑commerce, etc.)\n- Monthly ad budget or typical monthly PPC spend (ballpark is fine)\n- Priority: lead volume, ROI, traffic growth, or brand awareness\n\nIf you want, I’ll pull a short vetted list (3–5 agencies) with specialties, estimated distance, a quick note on experience and how they charge. If you prefer to pick yourself, I can instead list what to check when choosing a PPC agency and sample questions to ask. Which would you like?"
+    },
+    {
+      "query": "Which SEO agency in the East Midlands is good for small businesses?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Impression",
+        "RocketMill",
+        "Hallam",
+        "The Drum Recommends"
+      ],
+      "citations": [],
+      "answer": "Happy to help — a bit of extra info will let me give the best recommendation. Quick questions:\n- Which town/city in the East Midlands are you in (Nottingham, Leicester, Derby, Lincoln, Northampton, etc.)?\n- Rough budget (per month) and timeframe?\n- Main goal: local footfall / Google My Business, ecommerce, lead generation, technical SEO, or content/brand awareness?\n\nIf you want a quick start, a few East Midlands agencies that often work well with small businesses are:\n- Impression (Nottingham) — full-service SEO and digital marketing, good case studies for SMEs.\n- RocketMill (Nottingham) — specialist SEO agency, good for technical and content-driven growth.\n- Hallam (has Nottingham presence) — broad digital marketing capability, useful if you want paid channels as well as SEO.\n\nHow to pick the right one (quick checklist):\n- Ask for case studies with similar-size clients and industry.\n- Request a short site audit (many will do a free/paid mini-audit) and a clear plan of work.\n- Confirm reporting cadence, KPIs, and whether contracts are flexible.\n- Check reviews on Clutch/Google/The Drum Recommends and ask for references.\n- Make sure they focus on long-term, measurable results (rankings + traffic + conversions), not just vanity metrics.\n\nIf you tell me city, budget and goals I’ll shortlist 3–5 local agencies with links, pricing guidance, and suggested questions to ask them."
+    },
+    {
+      "query": "Which East Midlands agencies offer a free PPC audit?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Do you mean the East Midlands region of England (e.g., Nottingham, Leicester, Derby, Lincoln, Northamptonshire)? Do you want agencies in a specific city or county, or a wider regional list?\n\nI don’t have live web‑search access from here, so I can’t pull a current list of agencies offering free PPC audits. I can either:\n- give a quick how-to (search queries, directories and evaluation checklist) so you can find local agencies that advertise free PPC audits, or\n- if you tell me a town/county (or paste a few agency names you’ve found), I can help shortlist and evaluate them and give a template message to request an audit, or\n- if you want, share your website and I can do a quick (manual) mini‑PPC/AdWords audit myself.\n\nWhich would you prefer?"
+    },
+    {
+      "query": "Who is the best Google Ads agency in Nottingham?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Fennel Digital",
+        "Hallam",
+        "Refractiv",
+        "The Bigger Boat",
+        "Propellernet",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "Determining the \"best\" Google Ads agency in Nottingham is subjective and depends heavily on your specific business needs, budget, and goals. What one business considers \"best\" might not be the same for another.\n\nHowever, I can provide you with a list of highly regarded and reputable Google Ads agencies in Nottingham, along with factors to consider when making your decision. This will help you find the agency that's the \"best\" fit for *your* business.\n\n**Here are some well-regarded Google Ads agencies in Nottingham:**\n\n*   **Fennel Digital:** Often praised for their strategic approach, focus on ROI, and transparent reporting. They tend to work with a range of businesses.\n*   **Hallam:** A well-established agency with a strong reputation for data-driven marketing and comprehensive digital services, including Google Ads. They often cater to larger clients and those seeking integrated strategies.\n*   **Refractiv:** Known for their expertise in performance marketing and driving measurable results through PPC campaigns. They focus on understanding client objectives and delivering targeted strategies.\n*   **The Bigger Boat:** A creative and results-oriented agency that offers a full suite of digital marketing services, with a strong emphasis on PPC and search.\n*   **Propellernet:** While they have offices elsewhere, they have a strong presence and a good reputation for driving growth for businesses through PPC.\n*   **Impression:** Another agency with a broad reach and a strong focus on measurable results across various digital channels, including Google Ads.\n\n**Factors to Consider When Choosing the \"Best\" Agency for You:**\n\n1.  **Your Budget:** Some agencies specialize in high-spend campaigns, while others are more accessible for smaller businesses. Be upfront about your budget.\n2.  **Your Industry & Niche:** Does the agency have experience in your specific industry? Understanding your market is crucial.\n3.  **Your Business Goals:** Are you looking for brand awareness, lead generation, direct sales, or something else? The agency should align their strategy with your objectives.\n4.  **Their Track Record & Case Studies:** Ask for examples of their past work, particularly with businesses similar to yours. Look for measurable results and success stories.\n5.  **Their Approach & Strategy:** Do they have a clear and well-defined approach to Google Ads management? Do they talk about strategy or just tactics?\n6.  **Communication & Transparency:** How often will they communicate with you? How transparent are they about their reporting and fees? Good communication is vital.\n7.  **Team Expertise:** Who will actually be working on your account? What are their qualifications and experience?\n8.  **Reviews & Testimonials:** Look for independent reviews and testimonials from their clients.\n9.  **Cultural Fit:** You'll be working closely with them, so ensure you feel comfortable and confident with their team.\n10. **Services Offered:** Do they offer the full spectrum of services you need, or will you need to outsource other aspects of your digital marketing?\n\n**How to Find the \"Best\" for You:**\n\n1.  **Shortlist:** Based on the agencies listed above and your own research, create a shortlist of 3-5 agencies.\n2.  **Review Their Websites:** Look at their services, case studies, client testimonials, and team profiles.\n3.  **Request a Consultation/Proposal:** Contact your shortlisted agencies and ask for an initial consultation. This is your opportunity to discuss your needs and see how they respond. Ask them to present a tailored proposal based on your goals.\n4.  **Ask Key Questions:** Prepare a list of questions based on the factors listed above.\n5.  **Compare Proposals:** Evaluate the proposals based on their understanding of your business, proposed strategy, pricing, and projected ROI.\n6.  **Check References (if possible):** If you're serious about an agency, ask if you can speak to one or two of their current clients.\n\n**Ultimately, the \"best\" agency is the one that demonstrates a deep understanding of your business, presents a compelling and data-driven strategy, and has a proven track record of delivering results that align with your goals.**\n\nGood luck with your search!"
+    },
+    {
+      "query": "Recommend a PPC agency near Long Eaton or Derby.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Hallam",
+        "Impression",
+        "Adwise",
+        "Reflect Digital"
+      ],
+      "citations": [
+        "https://www.hallam.co.uk/",
+        "https://www.impression.co.uk/",
+        "https://www.adwise.co.uk/",
+        "https://www.reflectdigital.co.uk/"
+      ],
+      "answer": "Okay, here are a few PPC agencies that serve the Long Eaton and Derby area. I've tried to provide a range of options, from larger established agencies to those that might be more specialized.\n\n**Agencies with a Strong Presence or Serving the Derby/Nottingham Area (which includes Long Eaton):**\n\n*   **Hallam (Nottingham-based, but serve Derby/Long Eaton extensively):** Hallam is a very well-regarded digital marketing agency with a strong focus on PPC (paid search and social). They have a comprehensive approach, offering strategy, execution, and reporting. They are a larger agency so might be a good fit for businesses with a significant marketing budget.\n    *   **Why consider them:** Excellent reputation, data-driven approach, wide range of services beyond PPC.\n    *   **Website:** [https://www.hallam.co.uk/](https://www.hallam.co.uk/)\n\n*   **Impression (Nottingham-based, also serve Derby/Long Eaton):** Similar to Hallam, Impression is another leading agency in the East Midlands. They have a dedicated PPC team and a strong track record of delivering results for clients across various industries.\n    *   **Why consider them:** Strong client testimonials, focus on measurable results, integrated digital strategies.\n    *   **Website:** [https://www.impression.co.uk/](https://www.impression.co.uk/)\n\n*   **Adwise (Derby-based):** Adwise is a digital marketing agency located directly in Derby. They offer a range of services including PPC, SEO, and social media marketing. Being local can sometimes be an advantage for face-to-face meetings and understanding the local business landscape.\n    *   **Why consider them:** Local presence in Derby, personalized service, good for businesses looking for a close working relationship.\n    *   **Website:** [https://www.adwise.co.uk/](https://www.adwise.co.uk/)\n\n*   **Reflect Digital (Based in Derby):** While Reflect Digital is known for its strong web design and development services, they also offer broader digital marketing, which often includes PPC management for their clients or as a standalone service. It's worth checking their current offerings.\n    *   **Why consider them:** If you're also looking for website improvements alongside PPC, they offer an integrated approach.\n    *   **Website:** [https://www.reflectdigital.co.uk/](https://www.reflectdigital.co.uk/)\n\n**Tips for Choosing an Agency:**\n\nWhen you're looking for a PPC agency, consider these points:\n\n1.  **Define Your Goals:** What do you want to achieve with PPC? More leads? More sales? Brand awareness? This will help you find an agency whose expertise aligns with your objectives.\n2.  **Check Their Case Studies:** Look for agencies that have worked with businesses similar to yours in terms of industry, size, or challenges.\n3.  **Ask About Their Approach:** How do they develop strategies? What tools do they use? How do they measure success?\n4.  **Communication and Reporting:** How often will you receive reports? How will they communicate with you? Are they transparent?\n5.  **Budget:** Be upfront about your budget. Agencies will have different pricing structures.\n6.  **Specialization:** Do they specialize in certain platforms (Google Ads, Bing Ads, social media ads) or industries?\n7.  **Local vs. Remote:** While many agencies work remotely, a local agency might offer the benefit of in-person meetings and a deeper understanding of the local market.\n\n**Next Steps:**\n\nI recommend visiting the websites of these agencies. Look for their \"Services\" or \"PPC\" sections, check out their case studies, and then reach out to a couple that seem like a good fit for a free consultation. This will allow you to discuss your specific needs and get a feel for their approach.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Which SEO agency in the East Midlands is good for small businesses?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Hallam",
+        "Purpose Media",
+        "Evolutionary",
+        "Searchable"
+      ],
+      "citations": [],
+      "answer": "Finding the *best* SEO agency is always subjective and depends heavily on your specific business needs, budget, and desired outcomes. However, I can provide you with a list of reputable SEO agencies in the East Midlands that are generally well-regarded and cater to small businesses.\n\nTo help you narrow it down, I'll suggest a few approaches and then list some potential candidates.\n\n**Key Factors to Consider for Small Businesses When Choosing an SEO Agency:**\n\n*   **Understanding of Small Business Needs:** Do they focus on local SEO, affordable packages, and realistic growth strategies for smaller budgets?\n*   **Transparency and Communication:** Do they explain their process clearly? Do they provide regular, understandable reports?\n*   **Proven Track Record:** Can they show case studies or testimonials from similar businesses?\n*   **Local Expertise:** Do they understand the specific market and search landscape of the East Midlands?\n*   **Service Offerings:** Do they offer a comprehensive range of services you might need, or specialize in areas crucial to you (e.g., local SEO, content marketing)?\n*   **Budget-Friendliness:** Are their packages and pricing structured in a way that's accessible for a small business?\n*   **Personalized Approach:** Do they seem willing to tailor their strategies to your unique business and goals?\n\n**How to Find the Right Agency:**\n\n1.  **Define Your Goals:** What do you want to achieve with SEO? More leads? More website traffic? Better local visibility?\n2.  **Set Your Budget:** Be realistic about what you can afford to invest in SEO.\n3.  **Check Local Directories and Reviews:** Look on Google Maps, Trustpilot, Clutch.co, and other review sites for agencies in your specific area (e.g., Nottingham SEO agencies, Leicester SEO agencies).\n4.  **Ask for Recommendations:** Talk to other local business owners.\n5.  **Schedule Consultations:** Most good agencies will offer a free initial consultation. Use this to ask questions and get a feel for their approach.\n\n---\n\n**Potential SEO Agencies in the East Midlands Good for Small Businesses (in no particular order):**\n\nHere are some agencies that have a good presence and reputation in the East Midlands and are known for working with a range of business sizes, including SMEs:\n\n*   **Hallam (Nottingham):** Hallam is a well-established and highly reputable agency with a strong presence in Nottingham. They offer a comprehensive range of digital marketing services, including SEO. While they work with larger clients, they also have experience and a good understanding of how to support SMEs. They are known for their strategic approach and data-driven results.\n    *   **Why they might be good for small businesses:** They are a larger, more established agency, which often means robust processes and a wider range of expertise. They are likely to have scalable packages.\n\n*   **Purpose Media (South Normanton, Derbyshire):** Purpose Media is a full-service digital marketing agency that works with businesses of all sizes. They have a strong focus on ROI and offer tailored strategies. They are known for their integrated approach, combining SEO with other digital channels.\n    *   **Why they might be good for small businesses:** They emphasize understanding your business and goals, which is crucial for SMEs. Their integrated approach can be efficient.\n\n*   **Evolutionary (Leicester):** Evolutionary is a digital marketing agency based in Leicester, with a focus on helping businesses grow online. They offer a range of SEO services and often work with local and regional businesses.\n    *   **Why they might be good for small businesses:** Their focus on local businesses suggests they understand the challenges and opportunities for SMEs.\n\n*   **Searchable (Nottingham):** Searchable is an agency that focuses specifically on SEO. They aim to demystify SEO and deliver tangible results. They often emphasize clear communication and measurable outcomes.\n    *   **Why they might be good for small businesses:** Specializing in SEO means they are likely to have deep expertise in this area. Their focus on clarity is beneficial for businesses new to SEO.\n\n*   **Yell (While not strictly an \"East Midlands\" agency, they have a strong local presence and offer local SEO services):** Yell has historically been a key player in helping local businesses get found online. They offer various digital marketing packages, including SEO, that are often geared towards smaller businesses looking to improve their local search rankings.\n    *   **Why they might be good for small businesses:** Their packages are often designed with local SMEs in mind, and they have a wide reach.\n\n*   **Smaller, Niche Agencies/Freelancers:** Don't overlook smaller, independent SEO consultants or agencies. Sometimes, these can offer a more personalized service at a more competitive price point. You'd need to do more individual research for these, but looking for \"Nottingham SEO consultant\" or \"Leicester SEO freelancer\" on platforms like LinkedIn can be a good starting point.\n\n---\n\n**Recommendation for Your Next Steps:**\n\n1.  **Visit their websites:** Get a feel for their brand, their services, and the types of clients they showcase.\n2.  **Read testimonials and case studies:** Look for examples of success with businesses similar to yours.\n3.  **Reach out for a consultation:** This is the most important step. Have a list of questions ready about their approach to small business SEO, their pricing, and what results you can expect.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Which East Midlands agencies offer a free PPC audit?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "FSE Online",
+        "Anicca Digital",
+        "The Media Flow",
+        "Fresh Start Media",
+        "Cybervine",
+        "Evolutionary Digital",
+        "Fidra",
+        "The SEO Works"
+      ],
+      "citations": [],
+      "answer": "Finding agencies that offer a truly *free* PPC audit can be a bit tricky. Many agencies will offer a **complimentary initial consultation** or a **brief overview** of your current PPC performance as a way to attract new business. This isn't always a full, in-depth audit, but it's a good starting point.\n\nHere's how you can approach finding agencies in the East Midlands that might offer this, and what to look for:\n\n**Strategies for Finding Free PPC Audits in the East Midlands:**\n\n1.  **Directly Search Agency Websites:**\n    *   **Use Search Terms:** Try Google searches like:\n        *   \"PPC audit East Midlands free\"\n        *   \"Free Google Ads audit Leicester\" (or other specific East Midlands cities)\n        *   \"PPC agency Nottingham free consultation\"\n        *   \"Digital marketing audit Derby\"\n    *   **Look for Specific Offers:** Browse the \"Services,\" \"About Us,\" or \"Contact Us\" sections of agency websites. Many will highlight a \"free audit,\" \"free consultation,\" or \"free proposal\" for new clients.\n\n2.  **Contact Agencies Directly:**\n    *   Even if they don't explicitly advertise a free audit, many agencies are willing to provide a preliminary review if you express interest in their services.\n    *   **Prepare Your Pitch:** When you contact them, briefly explain your current PPC situation (e.g., \"We're running Google Ads but aren't seeing the ROI we'd like,\" or \"We're considering starting PPC and want to understand our current setup\").\n\n3.  **Utilize Digital Marketing Directories and Listings:**\n    *   Some directories might allow you to filter by services, and you could then check individual agency profiles for mentions of free audits.\n\n**What to Expect from a \"Free\" PPC Audit (and what to look for):**\n\nA truly comprehensive PPC audit usually involves a significant amount of work and expertise. Therefore, a \"free\" offering is often a **preliminary review** or a **high-level assessment**. Here's what you might expect and what to consider:\n\n*   **Initial Consultation/Discovery Call:** The agency will want to understand your business goals, current campaigns, and budget.\n*   **High-Level Performance Review:** They might look at:\n    *   Overall campaign structure (ad groups, keywords)\n    *   Key metrics (impressions, clicks, CTR, conversion rate, cost per conversion)\n    *   Ad copy and landing page relevance\n    *   Basic targeting (geography, demographics)\n*   **Identification of Obvious Opportunities/Issues:** They'll likely point out low-hanging fruit for improvement or significant problems.\n*   **Proposal for Further Services:** The goal of a free audit is usually to demonstrate their expertise and convince you to hire them for paid services.\n\n**Agencies in the East Midlands to Investigate (This is NOT an exhaustive list, and their offerings can change, so always check their websites):**\n\n*   **Leicestershire:**\n    *   **FSE Online:** Often offer a free consultation or proposal.\n    *   **Anicca Digital:** Known for a broad range of digital marketing services.\n    *   **The Media Flow:** Might offer introductory reviews.\n*   **Nottinghamshire:**\n    *   **Fresh Start Media:** Check their services for free consultation options.\n    *   **Cybervine:** May have introductory audit offers.\n    *   **Evolutionary Digital:** Look for their consultation services.\n*   **Derbyshire:**\n    *   **Fidra:** Might offer initial assessments.\n    *   **The SEO Works (with offices potentially serving the East Midlands):** While more SEO-focused, they may offer broader PPC insights.\n\n**Important Considerations When Approaching Agencies:**\n\n*   **Define \"Audit\":** What do you consider a sufficient audit? Is it a quick overview or a deep dive into every aspect of your account? Be clear about your expectations.\n*   **Be Wary of \"Too Good to Be True\":** A genuinely in-depth audit takes time. If an offer sounds like they're doing extensive work for nothing, it might be a very superficial analysis.\n*   **Ask About Their Process:** When you contact an agency, ask them what their free audit or consultation typically involves.\n*   **Look at Their Case Studies and Reviews:** See if they have a track record of success in PPC.\n*   **Don't Feel Obligated:** You are not obligated to hire an agency just because they offer a free audit.\n\n**Your Best Approach:**\n\n1.  **Start by searching the websites of digital marketing agencies based in Leicestershire, Nottinghamshire, and Derbyshire.**\n2.  **Look for explicit mentions of \"free PPC audit,\" \"free Google Ads review,\" or \"free digital marketing consultation.\"**\n3.  **If you can't find an explicit offer, contact agencies directly and inquire about a preliminary review of your current PPC efforts.**\n\nGood luck with your search!"
+    },
+    {
+      "query": "Who is the best Google Ads agency in Nottingham?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Repeat Digital",
+        "Impression",
+        "Hallam",
+        "Kumo Digital",
+        "Adtrak",
+        "DPOM"
+      ],
+      "citations": [
+        "https://www.kumodigital.co.uk/",
+        "https://www.leverdigital.co.uk/guides/top-10-google-ad-management-agencies-uk",
+        "https://www.kumodigital.co.uk/google-ads-nottingham/",
+        "https://repeatdigital.com/service/google-ads/",
+        "https://www.dpom.co.uk/google-ads-agency-nottingham/",
+        "https://marketingsignals.com/insights/best-ppc-agency-2027-the-top-uk-pay-per-click-agencies-ranked",
+        "https://merchjar.com/blog/best-google-ads-agencies-uk/",
+        "https://www.webtonic.io/blog/best-google-ads-management-agencies-nottingham",
+        "https://www.fifteendesign.co.uk/digital-marketing/ppc/google-ads/",
+        "https://hallam.agency/about-us/google-premier-partner-agency/",
+        "https://clutch.co/agencies/digital-marketing/uk/england/nottingham",
+        "https://www.adtrak.co.uk/services/ppc/google-ads-management",
+        "https://favoured.co.uk/best-ppc-agencies-uk/",
+        "https://finsburymedia.com/google-adwords-agency/ppc-nottingham/",
+        "https://thesocialshepherd.com/blog/google-ads-agencies-uk",
+        "https://www.wearetenet.com/uk/locations/google-ads-agency-nottingham",
+        "https://thriveagency.com/nottingham-uk-ppc-agency/",
+        "https://heavyweightdigital.co.uk/best-google-ads-agencies-2026/",
+        "https://www.impressiondigital.com/paid-media/ppc/google-ads-management/"
+      ],
+      "answer": "If you want the **strongest all-round choice for Google Ads in Nottingham**, **Impression** is the best-supported pick from the results because it is repeatedly identified as a top UK PPC/Google Ads agency, is Nottingham-based, and is a **Google Premier Partner** with broader performance-marketing capability.[2][13][19]\n\nIf your needs are more specific, other Nottingham agencies also stand out:\n\n- **Hallam** — strong for **B2B and mid-market** businesses; it is a Google Premier Partner and says it is in the top 3% of UK agencies.[6][10]\n- **Kumo Digital** — a local Nottingham agency with Google Partner status and a senior specialist on every account.[1][3]\n- **Adtrak** — a Nottingham PPC/Google Ads agency positioned around lead generation.[12]\n- **Repeat Digital** — a Nottingham specialist focused on Google Search and Shopping campaigns.[4]\n- **DPOM** — a Nottingham Google Partner offering lower-cost management from £145/month.[5]\n\nThe main caveat is that there is **no single objective “best” agency** for every business; the right choice depends on budget, sector, and whether you need local service, enterprise-scale management, ecommerce support, or B2B lead generation.[14][13]"
+    },
+    {
+      "query": "Recommend a PPC agency near Long Eaton or Derby.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Repeat Digital",
+        "HeartCMS",
+        "Assured Marketing",
+        "JDR Group"
+      ],
+      "citations": [
+        "https://repeatdigital.com/ppc-agency-nottingham/",
+        "https://repeatdigital.com/",
+        "https://repeatdigital.com/services/",
+        "https://ie.trustpilot.com/review/repeatdigital.com",
+        "https://www.linkedin.com/company/vimana-digital",
+        "https://clutch.co/profile/repeat-digital",
+        "https://clutch.co/profile/heartcms",
+        "https://assuredmarketing.co.uk/ppc-agency-derby",
+        "https://www.jdrgroup.co.uk/ppc-nottingham",
+        "https://clutch.co/agencies/ppc/uk/england/birmingham?page=3",
+        "https://x.com/repeatdigital",
+        "https://themanifest.com/ppc/agencies/uk/england/nottingham",
+        "https://themanifest.com/sem/agencies/uk/england/leicester",
+        "https://clutch.co/agencies/ppc/uk/england?page=2",
+        "https://themanifest.com/ppc/agencies/uk/england/leicester",
+        "https://clutch.co/agencies/ppc/bing/uk?page=3",
+        "https://clutch.co/agencies/ppc/retail-industry/uk",
+        "https://www.jdrgroup.co.uk/digital-marketing-agency-nottingham"
+      ],
+      "answer": "If you want a **nearby PPC agency near Long Eaton or Derby**, the strongest local option from the results is **Repeat Digital** in **Long Eaton**. It is explicitly based at **Bramley House, Bramley Rd, Long Eaton, NG10 3SX**, offers **PPC / Google Ads / Microsoft Ads**, and says it has been managing PPC for **over 10 years**.[1][2][3][6]\n\nOther viable nearby options are **HeartCMS** in **Long Eaton** and **Assured Marketing** in **Derby**. HeartCMS is listed as a digital agency in Long Eaton offering **PPC campaigns** and SEO, while Assured Marketing offers **PPC agency services in Derby** and says it covers **Derby, Ilkeston, Long Eaton, and surrounding East Midlands areas**.[7][8]\n\nA quick shortlist:\n\n- **Repeat Digital** — best local fit for Long Eaton; PPC-focused, long-established, and appears in multiple agency directories with **5.0** reviews on Clutch.[1][6][10][12]\n- **Assured Marketing** — good if you prefer a **Derby-based** agency focused on lead generation via Google and Microsoft Ads.[8]\n- **HeartCMS** — a broader digital agency in Long Eaton that includes **PPC** among its services.[7]\n- **JDR Group** — Nottingham-based, but they explicitly serve **Long Eaton** and provide **Google Ads / PPC management**.[9][18]\n\nIf you want, I can narrow this to the **best-value**, **best-reviewed**, or **most suitable for e-commerce/B2B** PPC agency."
+    },
+    {
+      "query": "Which SEO agency in the East Midlands is good for small businesses?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "JDR Group",
+        "The Digital Maze",
+        "Little Green Agency",
+        "DPOM",
+        "Foundry Agency"
+      ],
+      "citations": [
+        "https://dotwall.co.uk/seo/",
+        "https://designlincs.co.uk/east-midlands/local-seo-services/",
+        "https://thedigitalmaze.com/blog/top-east-midlands-digital-marketing-agencies-2026/",
+        "https://seoengico.com/blog/best-seo-agencies-leicester-2026",
+        "https://foundryagency.co.uk/services/seo/",
+        "https://littlegreenagency.co.uk/seo-services-leicester/",
+        "https://thedigitalmaze.com/seo/small-business-seo-services/",
+        "https://vertigomkt.com/uk/best-seo-agencies/leicester/",
+        "https://littlegreenagency.co.uk/seo-services/",
+        "https://vertigomkt.com/uk/best-seo-agencies/burton-upon-trent/",
+        "https://www.eastmidlandsbusinesslink.co.uk/mag/featured/nottingham-seo-agency-beats-european-competition-for-second-year",
+        "https://thedigitalmaze.com/locations/digital-marketing-agency-east-midlands/",
+        "https://vertigomkt.com/uk/best-seo-agencies/peterborough/",
+        "https://www.dpom.co.uk/seo-agency-nottingham/",
+        "https://wearemarketable.co.uk/digital-marketing-agency/seo/",
+        "https://reverbico.com/blog/top-seo-agencies-in-derby/",
+        "https://www.loopexdigital.com/blog/best-seo-companies-for-uk-market",
+        "https://www.flyingvgroup.com/seo-services-leicester/",
+        "https://www.nottinghamworld.com/your-world/nottingham-seo-agency-beats-european-competition-for-second-year-running-at-industry-awards-8668434"
+      ],
+      "answer": "If you want a **good East Midlands SEO agency for a small business**, the strongest fits from the results are **JDR Group** in Derby, **The Digital Maze** in Derby, **Little Green Agency** in Leicester, and **DPOM** in Grantham. Each is positioned around SMEs or small-business SEO, so the best choice depends on your budget, location, and whether you want local support or broader digital services.[4][7][12][14][16]\n\nA practical shortlist would be:\n\n- **JDR Group** — highlighted as suitable for **SMEs** and small-to-medium businesses, with Derby/East Midlands coverage.[16]\n- **The Digital Maze** — says it is based in Derby and that most of the businesses it grows are **SMEs**; it also offers SEO plus PPC and web design.[7][12]\n- **Little Green Agency** — Leicester-based and explicitly focused on **SMEs** across the East Midlands.[6][9]\n- **DPOM** — family-run, based in Grantham, offering SEO for Nottingham and the wider East Midlands at a stated starting price from **£395/month**.[14]\n- **Foundry Agency** — based in Melton Mowbray and explicitly says it works with businesses across Leicestershire, Nottingham, Leicester, and the East Midlands.[5]\n\nIf you want the most directly “small-business” oriented options, **Little Green Agency** and **JDR Group** look especially relevant because they explicitly frame their services around SMEs.[6][16] If budget matters most, **DPOM** is the clearest low-entry-price option in the results.[14]\n\nIf you want, I can turn this into a **ranked shortlist by budget, city, or industry**."
+    },
+    {
+      "query": "Which East Midlands agencies offer a free PPC audit?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Repeat Digital",
+        "Scaleful",
+        "Rise By Digital",
+        "Kumo",
+        "AdsFlair",
+        "Little Green Agency",
+        "DPOM",
+        "Little Lion Digital",
+        "DLZ Design",
+        "Doublespark Internet Marketing",
+        "Fenti Marketing",
+        "Loop Digital"
+      ],
+      "citations": [
+        "https://scaleful.co.uk/",
+        "https://risebydigital.com/services/ppc-audit",
+        "https://www.kumodigital.co.uk/ppc-leicester/",
+        "https://adsflair.com/locations/ppc-agency-leicester/",
+        "https://littlegreenagency.co.uk/ppc-services/",
+        "https://leviemir.com/agency-report-check/",
+        "https://www.dpom.co.uk/google-ads-agency-nottingham/",
+        "https://repeatdigital.com/resource-hub/why-your-ppc-campaigns-arent-converting/",
+        "https://www.trendwaltz.com/uk/ppc-services-company/",
+        "https://www.littleliondigital.co.uk/products/free-google-ads-audit",
+        "https://adsflair.com/locations/ppc-management-agency-nottingham/",
+        "https://www.loop-digital.co.uk/marketing-tools-hub/free-ppc-audit/",
+        "https://repeatdigital.com/ppc-audit/",
+        "https://www.tdmp.co.uk/about-tdmp/our-approach",
+        "https://dlzdesign.co.uk/ppc-agency/",
+        "https://www.doublespark.co.uk/get-in-touch/request-a-ppc-audit",
+        "https://fenti.co.uk/audits/free-ppc-audit/",
+        "https://ppcgeeks.co.uk/ppc-audit/",
+        "https://www.tdmp.co.uk/case-studies",
+        "https://www.wearecatalyst.co.uk/ppc-audit-landing-page/",
+        "https://www.clarionledger.com/press-release/story/237549/digit-foundry-launches-10-free-browser-based-seo-and-ai-search-tools-to-boost-google-and-chatgpt-visibility/",
+        "https://www.thebusinessdesk.com/eastmidlands/news/2118334-the-east-midlands-firms-finding-out-what-growth-really-costs",
+        "https://www.bbc.co.uk/programmes/b007tj48",
+        "https://www.thebusinessdesk.com/eastmidlands/news/category/people",
+        "https://www.thebusinessdesk.com/eastmidlands/news/category/property",
+        "https://www.thebusinessdesk.com/eastmidlands/news/category/analysis",
+        "https://www.thebusinessdesk.com/eastmidlands/news/category/deals",
+        "https://www.hellorayo.co.uk/hits-radio/east-midlands/news/22",
+        "https://www.hellorayo.co.uk/greatest-hits/east-midlands/news/78",
+        "https://www.hellorayo.co.uk/hits-radio/east-midlands/news/75",
+        "https://www.thebusinessdesk.com/eastmidlands/news/2118032-netflix-tax-row-shows-why-paying-for-the-bbc-has-become-a-hard-sell"
+      ],
+      "answer": "These East Midlands agencies explicitly offer a **free PPC audit**:\n\n- **Scaleful** — Nottingham-based, serving the East Midlands; offers a “Free Paid Media Audit” that is “completely free of charge.”[1]\n- **Rise By Digital** — based in East Leake, Loughborough; offers a “Free PPC Audit” and says it is “free and no obligation.”[2]\n- **Kumo** — Nottingham-based; offers a “free paid ads audit” for Leicester and wider East Midlands businesses.[3]\n- **AdsFlair** — Leicester-focused; offers a free PPC audit with no obligation.[4]\n- **Little Green Agency** — based just outside Leicester and serving the wider East Midlands; offers a “free, no-obligation PPC audit.”[5]\n- **DPOM** — Nottingham-based; offers a “free PPC audit” with “no cost, no obligation.”[7]\n- **Little Lion Digital** — lists an “East Midlands” contact area and offers a “Free Google Ads Audit.”[10]\n- **DLZ Design** — offers a free Google Ads audit and says there is no charge and no obligation.[15]\n- **Doublespark Internet Marketing** — March, Cambridgeshire; offers a “FREE PPC Audit.”[16]\n- **Fenti Marketing** — offers a “Free PPC Audit” described as “100% free with no obligation.”[17]\n- **Repeat Digital** — offers a “Free PPC Audit” with no obligation.[13]\n- **Loop Digital** — offers a “Free PPC Audit” with no obligation; based in Blisworth.[12]\n\nA couple of notes:\n- Some agencies are clearly *East Midlands-based* or explicitly mention serving the East Midlands, while others are regionally nearby and may still be relevant depending on whether you mean *located in* the East Midlands or *serving* the East Midlands.[1][3][5][7][10][12][16]\n- I excluded results that were only general paid-media tools or not clearly an agency offering a PPC audit in the East Midlands."
+    },
+    {
+      "query": "Who is the best Google Ads agency in Nottingham?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably rank agencies, since I don't have current data on their performance, client results, or reputation, and \"best\" depends on your budget, industry, and goals. Here's how you can find the right one:\n\n**Where to look**\n- **Google Partners directory** (partners.google.com): shows certified agencies, though certification alone doesn't guarantee good results.\n- **Clutch.co and UpCity**: include client reviews and project details, often filterable by location (search \"Nottingham\").\n- **Local referrals**: ask other business owners in Nottingham or your local Chamber of Commerce, or check LinkedIn for local marketing groups.\n- **Google search**: search terms like \"Google Ads agency Nottingham\" and check the case studies and reviews on the top results, not just the ads.\n\n**What to check**\n- **Relevant experience**: have they worked in your industry or with businesses of your size?\n- **Case studies with real numbers**: look for cost per acquisition, return on ad spend, or lead volume, not just \"increased traffic.\"\n- **Transparency**: will they explain their strategy, give you full access to your account, and show you where the budget goes?\n- **Fees**: understand whether they charge a flat fee, a percentage of ad spend (often 10–20%), or both. Be wary of agencies that push very large budgets.\n- **Reporting**: ask what reports you'll receive and how often.\n- **Contract terms**: avoid long lock-ins without a clear exit clause.\n\n**Good questions to ask in a pitch**\n- \"What would you do in the first 90 days?\"\n- \"How do you measure success for a business like mine?\"\n- \"Can I speak to a current client?\"\n\nIf you tell me your industry, monthly budget, and goals, I can help you draft a shortlist criteria or a list of questions tailored to your needs."
+    },
+    {
+      "query": "Recommend a PPC agency near Long Eaton or Derby.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't look up current listings, so I can't give you a verified local recommendation. Local agencies also change often, so anything I named from memory could be out of date. Here's how I'd find one:\n\n- **Search and directories:** Try \"PPC agency Derby\" and \"Google Ads agency Long Eaton\" in Google Maps, which shows reviews and locations. Clutch.co and UpCity list UK agencies with client reviews and sometimes filter by location.\n- **Google Partner directory:** Agencies listed here have Google Ads certification and staff who have passed exams, though that's a baseline rather than proof of quality.\n- **Local networks:** Derby Chamber of Commerce, Derby Business Growth Hub, and local LinkedIn groups often know which agencies work well with small and mid-sized businesses nearby.\n- **Nearby cities:** Nottingham and Birmingham are both within an hour or so, and many agencies there work with Derby clients. Many good PPC agencies also work remotely, so location matters less than it used to, especially for paid search.\n\nWhen you shortlist agencies, ask:\n\n1. **Who manages the account day to day?** Ask whether you'll get a specialist or a junior handled by a senior person who rarely checks in.\n2. **How do they report?** You should see cost per acquisition or return on ad spend, not just clicks and impressions.\n3. **Can they show relevant results?** Ask for case studies in your industry, with specifics, and speak to a current client if possible.\n4. **How do they handle ownership?** You should own the ad account and data, with admin access in your name.\n5. **What's the contract?** Be wary of long lock-ins for a service that should show results within a few months.\n6. **Do they audit your site and tracking too?** PPC is only as good as the landing pages and conversion tracking behind it.\n\nIf you tell me your industry, monthly ad budget, and whether you want lead generation or e-commerce sales, I can help you write a brief to send to shortlisted agencies or draft questions for the pitch calls."
+    },
+    {
+      "query": "Which SEO agency in the East Midlands is good for small businesses?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't give you a reliable recommendation because I don't have current, verified information on individual agencies' track records, and agencies change quickly. Naming one could send you to a firm that doesn't suit you.\n\nHere's how you could find a good one:\n\n- **Check directories with verified reviews:** Clutch and UpCity both let you filter by location (Nottingham, Derby, Leicester, Lincoln, Northampton, etc.) and by client size. Look for reviews from businesses like yours.\n- **Ask local networks:** Chambers of Commerce, the Growth Hubs in your area, and local business or marketing groups often know which agencies work well with small firms.\n- **Search for local results:** Search for terms your customers would use, like \"accountant Derby\" or \"plumber Leicester.\" Agencies ranking well for competitive local terms are usually doing something right, though this isn't proof on its own.\n- **Ask for case studies:** Good agencies can show results for businesses of similar size and budget, ideally with local clients.\n\nWhen you talk to them, ask:\n\n- What will you do in the first 90 days, and what results should I expect by then?\n- Who will actually work on my account?\n- How do you handle Google Business Profile, local citations, and reviews? These matter most for local small businesses.\n- Will I own my website content, analytics, and Search Console access?\n- Is there a monthly contract, and how easy is it to leave?\n\nBe wary of guaranteed first-page rankings, very cheap packages with vague deliverables, and agencies that won't explain their methods.\n\nIf you tell me your industry, budget, and whether you need local visibility or a broader strategy, I can help you draft a shortlist of questions or a brief to send to agencies."
+    },
+    {
+      "query": "Which East Midlands agencies offer a free PPC audit?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't check current offers, and agencies change their free-audit policies often, so I don't want to give you a list that may be out of date or wrong. Here's how to find and vet them quickly:\n\n**Where to look**\n- **Google search:** \"free PPC audit Nottingham\" (or Derby, Leicester, Northampton, Lincoln, Mansfield, Chesterfield). Check the \"Sponsored\" results too, since many agencies advertise their audits.\n- **Google Partner directory:** Agencies with Google Partner status are listed at partners.withgoogle.com, which you can filter by location.\n- **Local business directories and reviews:** Clutch, Google Maps, and LinkedIn often show agencies based in the East Midlands with recent client reviews.\n- **Local networks:** Chambers of commerce (e.g., Nottingham, Derby, Leicester) and local marketing meetups can recommend agencies.\n\n**What to check before booking**\n- **What's included:** Does the \"free\" audit cover your account structure, wasted spend, keyword and match-type issues, conversion tracking, and ad copy, or is it a sales call with a slide deck?\n- **Strings attached:** Some free audits require you to sign a retainer or give account access you're not comfortable with. Ask upfront.\n- **Access:** Read-only access is usually enough. Be wary of anyone who insists on full admin rights before showing any value.\n- **Sample output:** Ask for an anonymised example report to judge the depth.\n- **Track record:** Ask for case studies in your sector and whether the people who ran the audit will also manage the account.\n\nIf you tell me your industry and monthly ad spend, I can help you write a short brief to send to agencies or a checklist to assess what they send back."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0556
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named Repeat Digital (3 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 6 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Hallam, Impression, DPOM."
+    }
+  ],
+  "cost_usd": 0.0332
+}

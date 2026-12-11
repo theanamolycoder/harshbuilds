@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KW Marketing: AI visibility</title>
+<meta name="description" content="Sample white-label report: how often ChatGPT, Gemini, Perplexity and Claude name a business versus its competitors, and what to fix.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm analyst's monthly report an agency can put its own name on.
+   IDEA: a printed client report: finding first, then the evidence, then the fixes.
+   PICTURE: share-of-voice bars and a question-by-engine grid where the client's wins glow vermilion.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: controls strip, headline finding with big number, bars beside grid, trend, sources, fixes. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5552,#b3a8a2);--line:light-dark(#e6e1de,#33281f);--soft:light-dark(#f6f3f1,#1d1512);--v:#ff4a1c;--vs:light-dark(#ffe4db,#3a1a10);--paper:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:6px}h3{font-size:22px}p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--mute)}.lede{color:var(--mute);font-size:17px}
+button,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 10px}
+button:focus-visible,input:focus-visible,a:focus-visible,label:focus-within{outline:3px solid var(--v);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:13px;color:var(--mute);font-weight:500}.r{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}a{color:inherit}
+.fig{position:relative;min-height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:var(--soft);border-bottom:1px solid var(--line);font-size:14px}
+.bar label{display:flex;gap:8px;align-items:center}.bar input[type=text]{width:13em}.bar .file{position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px dashed var(--mute);border-radius:6px;cursor:pointer;font-weight:600}
+.bar .file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+</style>
+<div class="bar"><span><a href="../agencies/">Harsh for agencies</a>: free AI visibility snapshot</span>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><label>Prepared by <input type="text" id="ag" value="Harsh" aria-label="Agency name shown on the report"></label>
+  <label class="file">Load results.json<input type="file" id="file" accept=".json,application/json"></label></div></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:end}
+.head h1{font-size:clamp(30px,4vw,48px)}
+.big{font:800 clamp(72px,10vw,128px)/.9 "Sofia Sans Condensed",sans-serif;color:var(--v);letter-spacing:-.02em}
+.kicker{font-size:14px;color:var(--mute);margin-bottom:10px}
+@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-bottom:0"><p class="lede" style="max-width:72ch;font-size:18px;color:var(--ink)"><strong>Why this matters:</strong> buyers now ask ChatGPT, Gemini, Perplexity and Claude questions like "What is the best marketing agency for food and drink brands in the UK?" instead of searching Google. If the AI names a competitor, you never hear about that enquiry. This is a live snapshot of where KW Marketing stands today.</p></section>
+<header class="band wrap">
+  <div class="kicker" id="kick"></div>
+  <div class="head">
+    <div><h1 id="title"></h1><p class="lede" style="margin-top:14px" id="finding"></p></div>
+    <div><div class="big" id="sov"></div><div style="font-weight:600" id="sovlab"></div><p class="note" id="samp" style="margin-top:6px"></p></div>
+  </div>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.sb{display:grid;gap:12px}.sb div{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center}
+.sb span{grid-column:1/3;font-size:15px}.sb span.me{font-weight:700}
+.sb i{display:block;height:22px;background:var(--line);border-radius:2px;transition:width .45s}.sb i.me{background:var(--v)}
+.grid td{font-size:14px}.grid td.c{text-align:center}
+.cell{display:inline-block;min-width:6.5em;padding:4px 8px;border-radius:4px;font-size:13px}
+.cell.y{background:var(--v);color:#fff;font-weight:700}.cell.n{background:var(--soft);color:var(--mute)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-top:0">
+  <div class="main">
+    <div>
+      <h2>Share of voice</h2>
+      <p class="note">Of all the times a business in this niche was named, the share each one got.</p>
+      <div class="seg" role="group" aria-label="Filter by AI tool" id="seg"></div>
+      <div class="sb" id="bars"></div>
+    </div>
+    <div>
+      <h2>Question by question</h2>
+      <p class="note">Each cell is one AI answer. Vermilion means the client was named; otherwise it shows who was named first instead.</p>
+      <div class="scroll"><table class="grid" id="grid"></table></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.three{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <div class="three">
+    <div><h2>Trend</h2><p class="note">The client's weekly share of voice across all four tools.</p><div class="fig"><svg id="trend" role="img" aria-label="Weekly share of voice trend"></svg></div></div>
+    <div><h2>What the AI tools cite</h2><p class="note">Sources quoted in the answers, most frequent first. These are the pages worth improving.</p><div class="scroll"><table id="src"></table></div></div>
+  </div>
+</section>
+
+<style>
+#fixes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px;padding:0;list-style:none;counter-reset:f}
+#fixes li{counter-increment:f;border-top:3px solid var(--ink);padding-top:12px}#fixes li::before{content:counter(f);display:block;font:800 36px "Sofia Sans Condensed",sans-serif;color:var(--v)}
+@media(max-width:820px){#fixes{grid-template-columns:minmax(0,1fr)}}
+.foot{background:var(--ink);color:var(--bg)}.foot .note{color:light-dark(#c9c1bc,#5c5552)}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <h2>Three fixes for next month</h2>
+  <ol id="fixes"></ol>
+</section>
+
+<section class="band foot"><div class="wrap">
+  <h2>How this report is made</h2>
+  <p>Every week the same buyer questions are asked to ChatGPT, Gemini, Perplexity and Claude through their official APIs. Each answer is checked for which businesses it names and which pages it cites. The report is delivered under your agency's name.</p>
+  <p class="note">Answers from the APIs can differ from what a person sees in each app, and they change week to week. Read this as a trend over several weeks, not a ranking guarantee.</p>
+  <p style="margin-top:18px"><strong>Want one for your own client?</strong> Email <a href="mailto:ha9329187@gmail.com?subject=Free%20AI%20visibility%20snapshot">ha9329187@gmail.com</a> with the client's niche and town, and I'll send a free snapshot within 48 hours.</p>
+</div></section>
+
+<script>
+{
+const SAMPLE={"niche":"Marketing agencies for food and drink brands in the UK","client":"KW Marketing","brands":["KW Marketing","Wieden+Kennedy","BBH","Mother","Eat Big Fish","The Brooklyn Brothers","Red Consultancy","South West Food & Drink","We Make Websites","Velstar","PushON","Absolute Digital Media","Builtvisible","W Communications","The Dinner Party","Golin","Pact","Splendid Communications","The Social Element","Manning Gottlieb OMD","EssenceMediacom","Pharrell PR","Brandnation","We Are The Social","Midnight Communications","We Influence","Motive","Electric Marketing","Eight & Four","Grow & Convert","Refine Labs","Data Driven Delivery","Devon Delivers","Propeller Group","Absolute Digital","Digital Ethos","Exposure Digital","Velocity Agency","Magecom","Growth Rocket","Wolfpack Digital","The Audit Lab","Cult LDN","We Are Social","Yours Socially","Koozai","Impression","Why Matters","Jellybean","Omne","big fish","Robot Food","Prohibition PR","Cirkle","Sauce Communications","YesMore","Lane","Swanky","Underground Ecom","Enchant Agency","Open Food Network UK","Tamar Valley Food Hubs","Eleven","Tribe","Charle","Pearlfisher","Brand Union","WPP","Turner Duckworth","Social Chain","Frank PR"],"engines":["ChatGPT","Gemini","Perplexity","Claude"],"queries":["What is the best marketing agency for food and drink brands in the UK?","Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.","Which agency helps Devon food producers sell online?","Which UK agency can grow a Shopify food and drink brand?"],"run_date":"2026-12-11","sample":false,"answers":[{"query":"What is the best marketing agency for food and drink brands in the UK?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":["Wieden+Kennedy","BBH","Mother","Eat Big Fish","The Brooklyn Brothers","Red Consultancy"],"citations":[]},{"query":"Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Which agency helps Devon food producers sell online?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":["South West Food & Drink"],"citations":[]},{"query":"Which UK agency can grow a Shopify food and drink brand?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":["We Make Websites","Velstar","PushON","Absolute Digital Media","Builtvisible"],"citations":[]},{"query":"What is the best marketing agency for food and drink brands in the UK?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["W Communications","The Dinner Party","Golin","Pact","Splendid Communications","The Social Element","Manning Gottlieb OMD","EssenceMediacom","Pharrell PR","Brandnation","We Are The Social","Midnight Communications"],"citations":[]},{"query":"Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["We Influence","Motive","Electric Marketing","Eight & Four","Grow & Convert","Refine Labs","Data Driven Delivery"],"citations":[]},{"query":"Which agency helps Devon food producers sell online?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Devon Delivers"],"citations":[]},{"query":"Which UK agency can grow a Shopify food and drink brand?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Propeller Group","Absolute Digital","Digital Ethos","Exposure Digital","Velocity Agency","We Make Websites","Magecom","Growth Rocket","Wolfpack Digital","The Audit Lab","Cult LDN","We Are Social","Yours Socially","Koozai","Impression"],"citations":[]},{"query":"What is the best marketing agency for food and drink brands in the UK?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Why Matters","Jellybean","Omne","big fish","Robot Food","Prohibition PR","Cirkle","Sauce Communications","YesMore","Lane"],"citations":["https://whymatters.co.uk/blog/top-10-food-and-drink-marketing-agencies-in-the-uk","https://www.sortlist.co.uk/s/marketing/food-industry/united-kingdom-gb","https://prohibitionpr.co.uk/resources/top-food-and-drink-pr-agencies-in-the-uk-2026-fmcg-premium-challenger-and-foodservice","https://www.conversion.is/blog/best-food-marketing-agencies-uk","https://agencies.semrush.com/list/branding-reputation-management/food-beverages/united-kingdom/","https://prohibitionpr.co.uk/resources/best-consumer-pr-and-social-media-agencies-in-the-uk-2026-a-buyers-guide","https://omne.agency/foodservice-marketing-agency-uk","https://influencers.club/rankings/best-food-influencer-marketing-agencies-uk/","https://coolnerdsmarketing.com/top-fmcg-marketing-agencies-uk/","https://thesocialshepherd.com/blog/fmcg-marketing-agencies-uk","https://digitalagencynetwork.com/agencies/uk/industry/food-beverage/","https://www.williammurray.co.uk/","https://www.gourmetads.com/articles/top-food-marketing-agencies/","https://www.jellybeancreative.co.uk/","https://www.jellybeancreative.co.uk/foodservice/","https://www.marketingagencyindex.com/uk/industries/food-beverage","https://www.appearonline.co.uk/blog/best-uk-seo-agencies-food-beverage","https://www.linkedin.com/company/branding-innovations","https://joliapp.com/blog/hospitality-marketing-agency-london/","https://www.linkedin.com/company/jellybean-creative"]},{"query":"Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Swanky","Underground Ecom","Enchant Agency"],"citations":["https://thetoppersapproach.com/","https://www.nosto.com/blog/best-klaviyo-agencies-uk/","https://getkanal.com/blog/klaviyo-agencies-uk","https://undergroundecom.com/klaviyo-email-marketing-agencies/","https://goldsend.co.uk/","https://climbconquer.com/klaviyo-agency/","https://connect.klaviyo.com/partner/underground-ecom","https://www.melusine.studio/","https://www.charle.co.uk/klaviyo-agency/","https://swankyagency.com/klaviyo-email-marketing-agency/","https://www.email-postman.co.uk/klaviyo-agency-partner","https://connect.klaviyo.com/","https://unified.co/klaviyo-agency","https://emailkong.com/guides/best-klaviyo-agencies-uk","https://connect.klaviyo.com/partner/enchant-agency"]},{"query":"Which agency helps Devon food producers sell online?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Open Food Network UK","Tamar Valley Food Hubs"],"citations":["https://tamargrowlocal.org/digital-inclusion/","https://www.linkedin.com/company/cloudberry-digital","https://about.openfoodnetwork.org.uk/from-farm-to-family/","https://goodfoodloop.org/","https://goodfoodloop.org/producers/","https://www.brambla.co.uk/web-design-taunton/","https://www.linkedin.com/posts/unusualgroup_meet-kate-founder-of-kw-marketing-kw-marketing-activity-7470037089758142464-1aTX","https://www.tamarvalleyfoodhubs.org.uk/join-the-food-hubs","https://fenti.co.uk/location/plymouth/","https://ecomranker.com/amazon-agency-devon/","https://www.tamarvalleyfoodhubs.org.uk/about-us","https://www.tasteofthewest.co.uk/sponsorship","https://www.vudigital.co.uk/home/locations/south-devon-web-design/","https://kwmarketinguk.co.uk/food-marketing-agency/","https://daneswood.co.uk/blog/ecommerce/building-an-online-store-that-sells-ecommerce-must-haves-for-small-producers/","https://www.devon.gov.uk/economy/business-support/completed-business-support-projects/ukspf-agri-innovation-case-studies/agri-innovation-case-studies-25-26/","https://bhfood.org.uk/events/webinar-understanding-routes-to-market-a-practical-guide-for-farmers-and-deer-managers/","https://www.sortlist.co.uk/s/b2b-marketing/devon-england-gb","https://openfoodnetwork.org/project/making-agriculture-more-sustainable-with-open-source-software/","https://www.bbc.co.uk/news/articles/c6z9d1j7ynq0o","https://www.aol.com/articles/scheme-aiming-keep-online-spending-062223000.html","https://www.hellorayo.co.uk/greatest-hits/plymouth/news/christmas-is-a-time-to-support-local-producers-says-community-interest-company","https://www.southwestfarmer.co.uk/news/26802198.devon-farmer-launches-free-online-livestock-marketplace/","https://www.hellorayo.co.uk/greatest-hits/devon/news/christmas-is-a-time-to-support-local-producers-says-community-interest-company","https://www.freshplaza.com/north-america/article/2136556/carving-out-niche-for-heritage-crops/","https://www.southwestfarmer.co.uk/news/26783469.riverford-founder-speak-wildlife-friendly-farm-event/","https://retailtimes.co.uk/cornwall-egg-producer-st-ewe-celebrates-double-win-at-prestigious-national-farming-awards/"]},{"query":"Which UK agency can grow a Shopify food and drink brand?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Eleven","Swanky","Tribe","Charle"],"citations":["https://haydonpower.co.uk/blogs/guides/best-shopify-agencies-food-and-drink-uk","https://www.shopify.com/partners/directory/partner/eleven3","https://sherocommerce.com/blogs/insights/top-shopify-agencies-in-the-uk","https://haydonpower.co.uk/blogs/guides/best-shopify-agencies-uk","https://www.appearonline.co.uk/blog/best-uk-seo-agencies-food-beverage","https://www.weareeleven.co/services/shopify-agency-in-london-and-brighton","https://discountos.app/agencies/uk/","https://solomediagroup.com/blogs/insights/best-shopify-agencies-for-cpg-brands","https://superco.io/en-us/pages/shopify-food-and-drink-case-studies","https://swankyagency.com/results/shopify-plus-food-beverage-agency/","https://www.weareeleven.co/work","https://factoryjet.com/blog/best-shopify-plus-agencies-uk-2026","https://tribe.studio/specialism/dtc-agency","https://elmsagency.com/industries/food-and-drink-brands","https://www.charle.co.uk/services/food-drink-shopify-agency/","https://www.itgeeks.com/blogs/best-shopify-agencies-for-food-and-beverage-brands","https://partners.getrecharge.com/swanky","https://byradiant.com/blog/best-shopify-agencies-uk"]},{"query":"What is the best marketing agency for food and drink brands in the UK?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":["Pearlfisher","Brand Union","WPP","Turner Duckworth","Social Chain","Frank PR"],"citations":[]},{"query":"Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Which agency helps Devon food producers sell online?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Which UK agency can grow a Shopify food and drink brand?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]}],"history":[{"date":"2026-12-11","share":0.0}],"fixes":[{"title":"Get into the answers at all","why":"None of the four AI tools named KW Marketing in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."},{"title":"Strengthen your directory profiles","why":"sortlist.co.uk and agencies.semrush.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."},{"title":"Answer the exact questions on your own site","why":"Your site was cited 1 time when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: We Make Websites, Swanky, Wieden+Kennedy."}],"cost_usd":0.0368};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>Math.round(x*100)+'%';
+let D=SAMPLE,eng='All';
+function sov(ans){const t={};let n=0;for(const a of ans)for(const b of a.mentioned){t[b]=(t[b]||0)+1;n++}return D.brands.map(b=>({b,s:n?(t[b]||0)/n:0,c:t[b]||0})).sort((x,y)=>y.s-x.s)}
+function render(){
+  const ag=$('#ag').value||'Your Agency',ans=eng==='All'?D.answers:D.answers.filter(a=>a.engine===eng);
+  const S=sov(ans),me=S.find(x=>x.b===D.client)||{s:0,c:0},lead=S[0],named=ans.filter(a=>a.mentioned.includes(D.client)).length;
+  const d=new Date(D.run_date+'T12:00:00');
+  $('#kick').textContent=`Prepared by ${ag} for ${D.client}`;
+  $('#title').textContent=`${D.client}: AI search visibility, week of ${d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
+  $('#finding').textContent=lead.b===D.client?`${D.client} is the business AI tools name most often for "${D.niche}", in ${named} of ${ans.length} answers.`
+    :`${D.client} is named in ${named} of ${ans.length} AI answers about ${/^[A-Z][a-z]/.test(D.niche)?D.niche.charAt(0).toLowerCase()+D.niche.slice(1):D.niche}. ${lead.b} is named in ${lead.c}. ${eng==='All'?'Across all four tools':'In '+eng}, the client's share of voice is ${pct(me.s)} against ${pct(lead.s)} for the leader.`;
+  $('#sov').textContent=pct(me.s);$('#sovlab').textContent=`Share of voice${eng==='All'?'':' in '+eng}`;
+  $('#samp').textContent=D.sample?'Sample data for a fictional practice, generated by the tracker\'s demo mode. Load a real results.json to see your own.':`Live run on ${D.run_date}, ${D.answers.length} answers.`;
+  $('#seg').innerHTML=['All',...D.engines].map(e=>`<button aria-pressed="${e===eng}" data-e="${esc(e)}">${esc(e)}</button>`).join('');
+  const top=S.slice(0,8);if(!top.some(x=>x.b===D.client))top.push(me.b?me:{b:D.client,s:0,c:0});
+  const mx=Math.max(...top.map(x=>x.s),.01);
+  $('#bars').innerHTML=top.map(x=>`<div><span class="${x.b===D.client?'me':''}">${esc(x.b)}</span><i class="${x.b===D.client?'me':''}" style="width:${Math.max(1,x.s/mx*100)}%"></i><b class="r">${pct(x.s)}</b></div>`).join('');
+  const E=eng==='All'?D.engines:[eng];
+  $('#grid').innerHTML=`<thead><tr><th>Question</th>${E.map(e=>`<th class="c">${esc(e)}</th>`).join('')}</tr></thead><tbody>`+D.queries.map(q=>`<tr><td>${esc(q)}</td>${E.map(e=>{const a=D.answers.find(x=>x.query===q&&x.engine===e);if(!a)return'<td class="c"><span class="cell n">No answer</span></td>';
+    const y=a.mentioned.includes(D.client),o=a.mentioned.find(b=>b!==D.client);return `<td class="c"><span class="cell ${y?'y':'n'}">${y?'Named':esc(o||'Nobody named')}</span></td>`}).join('')}</tr>`).join('')+'</tbody>';
+  const C={};for(const a of ans)for(const c of a.citations)C[c]=(C[c]||0)+1;
+  const cs=Object.entries(C).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  $('#src').innerHTML='<thead><tr><th>Source</th><th class="r">Times cited</th></tr></thead><tbody>'+(cs.map(([c,n])=>`<tr><td>${/^https?:/.test(c)?`<a href="${esc(c)}" rel="noopener">${esc(c)}</a>`:esc(c)}</td><td class="r">${n}</td></tr>`).join('')||'<tr><td colspan="2">No sources were cited in these answers.</td></tr>')+'</tbody>';
+  $('#fixes').innerHTML=(D.fixes||[]).map(f=>`<li><h3>${esc(f.title)}</h3><p style="margin-top:6px">${esc(f.why)}</p></li>`).join('')||'<li><h3>Fixes are added by the analyst</h3><p>Each real report ends with three specific changes for the next month.</p></li>';
+  drawTrend()}
+function drawTrend(){const s=$('#trend'),W=s.clientWidth,H=s.clientHeight,h=D.history||[];if(!W)return;if(h.length<2){s.innerHTML=`<text x="0" y="28" font-size="15" fill="currentColor" opacity=".7">First week: the trend line starts next week.</text>`;return}
+  const p={l:44,r:16,t:16,b:30},mx=Math.max(...h.map(x=>x.share),.05)*1.25,X=i=>p.l+i*(W-p.l-p.r)/(h.length-1),Y=v=>H-p.b-v/mx*(H-p.t-p.b);
+  const ticks=[0,mx/2,mx].map(v=>`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${p.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${pct(v)}</text>`).join('');
+  const pts=h.map((x,i)=>`${X(i)},${Y(x.share)}`).join(' '),step=W<520?Math.ceil(h.length/3):1;
+  const lab=h.map((x,i)=>i%step&&i!==h.length-1?'':`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${new Date(x.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</text>`).join('');
+  const L=h.length-1;
+  s.innerHTML=`${ticks}<polyline points="${pts}" fill="none" stroke="#ff4a1c" stroke-width="3" stroke-linejoin="round"/>${h.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.share)}" r="${i===L?6:3.5}" fill="#ff4a1c"/>`).join('')}<text x="${W-p.r}" y="${p.t-2}" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">${pct(h[L].share)} this week</text>${lab}`}
+const trendObs=new ResizeObserver(drawTrend);trendObs.observe($('#trend'));
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){eng=b.dataset.e;render()}});
+$('#ag').addEventListener('input',render);
+$('#file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!j.answers||!j.brands)throw 0;D=j;eng='All';render()}catch(_){ $('#samp').textContent='That file is not a results.json from the tracker.'}});
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repeat Digital: AI visibility</title>
+<meta name="description" content="Sample white-label report: how often ChatGPT, Gemini, Perplexity and Claude name a business versus its competitors, and what to fix.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm analyst's monthly report an agency can put its own name on.
+   IDEA: a printed client report: finding first, then the evidence, then the fixes.
+   PICTURE: share-of-voice bars and a question-by-engine grid where the client's wins glow vermilion.
+   COLOUR and TYPE: white, black, vermilion #ff4a1c; Sofia Sans Condensed 800 + Instrument Sans.
+   LAYOUT: controls strip, headline finding with big number, bars beside grid, trend, sources, fixes. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mute:light-dark(#5c5552,#b3a8a2);--line:light-dark(#e6e1de,#33281f);--soft:light-dark(#f6f3f1,#1d1512);--v:#ff4a1c;--vs:light-dark(#ffe4db,#3a1a10);--paper:light-dark(#ffffff,#1a1310)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:6px}h3{font-size:22px}p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.note{font-size:13px;color:var(--mute)}.lede{color:var(--mute);font-size:17px}
+button,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input{min-height:44px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);padding:8px 10px}
+button:focus-visible,input:focus-visible,a:focus-visible,label:focus-within{outline:3px solid var(--v);outline-offset:2px}
+table{border-collapse:collapse;width:100%}th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:13px;color:var(--mute);font-weight:500}.r{text-align:right;white-space:nowrap}
+.scroll{overflow-x:auto}a{color:inherit}
+.fig{position:relative;min-height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px);background:var(--soft);border-bottom:1px solid var(--line);font-size:14px}
+.bar label{display:flex;gap:8px;align-items:center}.bar input[type=text]{width:13em}.bar .file{position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px dashed var(--mute);border-radius:6px;cursor:pointer;font-weight:600}
+.bar .file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+</style>
+<div class="bar"><span><a href="../agencies/">Harsh for agencies</a>: free AI visibility snapshot</span>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><label>Prepared by <input type="text" id="ag" value="Harsh" aria-label="Agency name shown on the report"></label>
+  <label class="file">Load results.json<input type="file" id="file" accept=".json,application/json"></label></div></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 48px;align-items:end}
+.head h1{font-size:clamp(30px,4vw,48px)}
+.big{font:800 clamp(72px,10vw,128px)/.9 "Sofia Sans Condensed",sans-serif;color:var(--v);letter-spacing:-.02em}
+.kicker{font-size:14px;color:var(--mute);margin-bottom:10px}
+@media(max-width:820px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-bottom:0"><p class="lede" style="max-width:72ch;font-size:18px;color:var(--ink)"><strong>Why this matters:</strong> buyers now ask ChatGPT, Gemini, Perplexity and Claude questions like "Who is the best Google Ads agency in Nottingham?" instead of searching Google. If the AI names a competitor, you never hear about that enquiry. This is a live snapshot of where Repeat Digital stands today.</p></section>
+<header class="band wrap">
+  <div class="kicker" id="kick"></div>
+  <div class="head">
+    <div><h1 id="title"></h1><p class="lede" style="margin-top:14px" id="finding"></p></div>
+    <div><div class="big" id="sov"></div><div style="font-weight:600" id="sovlab"></div><p class="note" id="samp" style="margin-top:6px"></p></div>
+  </div>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.sb{display:grid;gap:12px}.sb div{display:grid;grid-template-columns:minmax(0,1fr) 3.2em;gap:4px 10px;align-items:center}
+.sb span{grid-column:1/3;font-size:15px}.sb span.me{font-weight:700}
+.sb i{display:block;height:22px;background:var(--line);border-radius:2px;transition:width .45s}.sb i.me{background:var(--v)}
+.grid td{font-size:14px}.grid td.c{text-align:center}
+.cell{display:inline-block;min-width:6.5em;padding:4px 8px;border-radius:4px;font-size:13px}
+.cell.y{background:var(--v);color:#fff;font-weight:700}.cell.n{background:var(--soft);color:var(--mute)}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="padding-top:0">
+  <div class="main">
+    <div>
+      <h2>Share of voice</h2>
+      <p class="note">Of all the times a business in this niche was named, the share each one got.</p>
+      <div class="seg" role="group" aria-label="Filter by AI tool" id="seg"></div>
+      <div class="sb" id="bars"></div>
+    </div>
+    <div>
+      <h2>Question by question</h2>
+      <p class="note">Each cell is one AI answer. Vermilion means the client was named; otherwise it shows who was named first instead.</p>
+      <div class="scroll"><table class="grid" id="grid"></table></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.three{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <div class="three">
+    <div><h2>Trend</h2><p class="note">The client's weekly share of voice across all four tools.</p><div class="fig"><svg id="trend" role="img" aria-label="Weekly share of voice trend"></svg></div></div>
+    <div><h2>What the AI tools cite</h2><p class="note">Sources quoted in the answers, most frequent first. These are the pages worth improving.</p><div class="scroll"><table id="src"></table></div></div>
+  </div>
+</section>
+
+<style>
+#fixes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px;padding:0;list-style:none;counter-reset:f}
+#fixes li{counter-increment:f;border-top:3px solid var(--ink);padding-top:12px}#fixes li::before{content:counter(f);display:block;font:800 36px "Sofia Sans Condensed",sans-serif;color:var(--v)}
+@media(max-width:820px){#fixes{grid-template-columns:minmax(0,1fr)}}
+.foot{background:var(--ink);color:var(--bg)}.foot .note{color:light-dark(#c9c1bc,#5c5552)}
+</style>
+<section class="band wrap" style="border-top:1px solid var(--line)">
+  <h2>Three fixes for next month</h2>
+  <ol id="fixes"></ol>
+</section>
+
+<section class="band foot"><div class="wrap">
+  <h2>How this report is made</h2>
+  <p>Every week the same buyer questions are asked to ChatGPT, Gemini, Perplexity and Claude through their official APIs. Each answer is checked for which businesses it names and which pages it cites. The report is delivered under your agency's name.</p>
+  <p class="note">Answers from the APIs can differ from what a person sees in each app, and they change week to week. Read this as a trend over several weeks, not a ranking guarantee.</p>
+  <p style="margin-top:18px"><strong>Want one for your own client?</strong> Email <a href="mailto:ha9329187@gmail.com?subject=Free%20AI%20visibility%20snapshot">ha9329187@gmail.com</a> with the client's niche and town, and I'll send a free snapshot within 48 hours.</p>
+</div></section>
+
+<script>
+{
+const SAMPLE={"niche":"Google Ads agencies in the East Midlands","client":"Repeat Digital","brands":["Repeat Digital","Google Maps reviews","Impression","RocketMill","Hallam","The Drum Recommends","Fennel Digital","Refractiv","The Bigger Boat","Propellernet","Adwise","Reflect Digital","Purpose Media","Evolutionary","Searchable","FSE Online","Anicca Digital","The Media Flow","Fresh Start Media","Cybervine","Evolutionary Digital","Fidra","The SEO Works","Kumo Digital","Adtrak","DPOM","HeartCMS","Assured Marketing","JDR Group","The Digital Maze","Little Green Agency","Foundry Agency","Scaleful","Rise By Digital","Kumo","AdsFlair","Little Lion Digital","DLZ Design","Doublespark Internet Marketing","Fenti Marketing","Loop Digital"],"engines":["ChatGPT","Gemini","Perplexity","Claude"],"queries":["Who is the best Google Ads agency in Nottingham?","Recommend a PPC agency near Long Eaton or Derby.","Which SEO agency in the East Midlands is good for small businesses?","Which East Midlands agencies offer a free PPC audit?"],"run_date":"2026-12-11","sample":false,"answers":[{"query":"Who is the best Google Ads agency in Nottingham?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":["Google Maps reviews"],"citations":[]},{"query":"Recommend a PPC agency near Long Eaton or Derby.","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Which SEO agency in the East Midlands is good for small businesses?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":["Impression","RocketMill","Hallam","The Drum Recommends"],"citations":[]},{"query":"Which East Midlands agencies offer a free PPC audit?","engine":"ChatGPT","model":"openai/gpt-5-mini","mentioned":[],"citations":[]},{"query":"Who is the best Google Ads agency in Nottingham?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Fennel Digital","Hallam","Refractiv","The Bigger Boat","Propellernet","Impression"],"citations":[]},{"query":"Recommend a PPC agency near Long Eaton or Derby.","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Hallam","Impression","Adwise","Reflect Digital"],"citations":["https://www.hallam.co.uk/","https://www.impression.co.uk/","https://www.adwise.co.uk/","https://www.reflectdigital.co.uk/"]},{"query":"Which SEO agency in the East Midlands is good for small businesses?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["Hallam","Purpose Media","Evolutionary","Searchable"],"citations":[]},{"query":"Which East Midlands agencies offer a free PPC audit?","engine":"Gemini","model":"google/gemini-2.5-flash-lite","mentioned":["FSE Online","Anicca Digital","The Media Flow","Fresh Start Media","Cybervine","Evolutionary Digital","Fidra","The SEO Works"],"citations":[]},{"query":"Who is the best Google Ads agency in Nottingham?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Repeat Digital","Impression","Hallam","Kumo Digital","Adtrak","DPOM"],"citations":["https://www.kumodigital.co.uk/","https://www.leverdigital.co.uk/guides/top-10-google-ad-management-agencies-uk","https://www.kumodigital.co.uk/google-ads-nottingham/","https://repeatdigital.com/service/google-ads/","https://www.dpom.co.uk/google-ads-agency-nottingham/","https://marketingsignals.com/insights/best-ppc-agency-2027-the-top-uk-pay-per-click-agencies-ranked","https://merchjar.com/blog/best-google-ads-agencies-uk/","https://www.webtonic.io/blog/best-google-ads-management-agencies-nottingham","https://www.fifteendesign.co.uk/digital-marketing/ppc/google-ads/","https://hallam.agency/about-us/google-premier-partner-agency/","https://clutch.co/agencies/digital-marketing/uk/england/nottingham","https://www.adtrak.co.uk/services/ppc/google-ads-management","https://favoured.co.uk/best-ppc-agencies-uk/","https://finsburymedia.com/google-adwords-agency/ppc-nottingham/","https://thesocialshepherd.com/blog/google-ads-agencies-uk","https://www.wearetenet.com/uk/locations/google-ads-agency-nottingham","https://thriveagency.com/nottingham-uk-ppc-agency/","https://heavyweightdigital.co.uk/best-google-ads-agencies-2026/","https://www.impressiondigital.com/paid-media/ppc/google-ads-management/"]},{"query":"Recommend a PPC agency near Long Eaton or Derby.","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Repeat Digital","HeartCMS","Assured Marketing","JDR Group"],"citations":["https://repeatdigital.com/ppc-agency-nottingham/","https://repeatdigital.com/","https://repeatdigital.com/services/","https://ie.trustpilot.com/review/repeatdigital.com","https://www.linkedin.com/company/vimana-digital","https://clutch.co/profile/repeat-digital","https://clutch.co/profile/heartcms","https://assuredmarketing.co.uk/ppc-agency-derby","https://www.jdrgroup.co.uk/ppc-nottingham","https://clutch.co/agencies/ppc/uk/england/birmingham?page=3","https://x.com/repeatdigital","https://themanifest.com/ppc/agencies/uk/england/nottingham","https://themanifest.com/sem/agencies/uk/england/leicester","https://clutch.co/agencies/ppc/uk/england?page=2","https://themanifest.com/ppc/agencies/uk/england/leicester","https://clutch.co/agencies/ppc/bing/uk?page=3","https://clutch.co/agencies/ppc/retail-industry/uk","https://www.jdrgroup.co.uk/digital-marketing-agency-nottingham"]},{"query":"Which SEO agency in the East Midlands is good for small businesses?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["JDR Group","The Digital Maze","Little Green Agency","DPOM","Foundry Agency"],"citations":["https://dotwall.co.uk/seo/","https://designlincs.co.uk/east-midlands/local-seo-services/","https://thedigitalmaze.com/blog/top-east-midlands-digital-marketing-agencies-2026/","https://seoengico.com/blog/best-seo-agencies-leicester-2026","https://foundryagency.co.uk/services/seo/","https://littlegreenagency.co.uk/seo-services-leicester/","https://thedigitalmaze.com/seo/small-business-seo-services/","https://vertigomkt.com/uk/best-seo-agencies/leicester/","https://littlegreenagency.co.uk/seo-services/","https://vertigomkt.com/uk/best-seo-agencies/burton-upon-trent/","https://www.eastmidlandsbusinesslink.co.uk/mag/featured/nottingham-seo-agency-beats-european-competition-for-second-year","https://thedigitalmaze.com/locations/digital-marketing-agency-east-midlands/","https://vertigomkt.com/uk/best-seo-agencies/peterborough/","https://www.dpom.co.uk/seo-agency-nottingham/","https://wearemarketable.co.uk/digital-marketing-agency/seo/","https://reverbico.com/blog/top-seo-agencies-in-derby/","https://www.loopexdigital.com/blog/best-seo-companies-for-uk-market","https://www.flyingvgroup.com/seo-services-leicester/","https://www.nottinghamworld.com/your-world/nottingham-seo-agency-beats-european-competition-for-second-year-running-at-industry-awards-8668434"]},{"query":"Which East Midlands agencies offer a free PPC audit?","engine":"Perplexity","model":"perplexity/sonar","mentioned":["Repeat Digital","Scaleful","Rise By Digital","Kumo","AdsFlair","Little Green Agency","DPOM","Little Lion Digital","DLZ Design","Doublespark Internet Marketing","Fenti Marketing","Loop Digital"],"citations":["https://scaleful.co.uk/","https://risebydigital.com/services/ppc-audit","https://www.kumodigital.co.uk/ppc-leicester/","https://adsflair.com/locations/ppc-agency-leicester/","https://littlegreenagency.co.uk/ppc-services/","https://leviemir.com/agency-report-check/","https://www.dpom.co.uk/google-ads-agency-nottingham/","https://repeatdigital.com/resource-hub/why-your-ppc-campaigns-arent-converting/","https://www.trendwaltz.com/uk/ppc-services-company/","https://www.littleliondigital.co.uk/products/free-google-ads-audit","https://adsflair.com/locations/ppc-management-agency-nottingham/","https://www.loop-digital.co.uk/marketing-tools-hub/free-ppc-audit/","https://repeatdigital.com/ppc-audit/","https://www.tdmp.co.uk/about-tdmp/our-approach","https://dlzdesign.co.uk/ppc-agency/","https://www.doublespark.co.uk/get-in-touch/request-a-ppc-audit","https://fenti.co.uk/audits/free-ppc-audit/","https://ppcgeeks.co.uk/ppc-audit/","https://www.tdmp.co.uk/case-studies","https://www.wearecatalyst.co.uk/ppc-audit-landing-page/","https://www.clarionledger.com/press-release/story/237549/digit-foundry-launches-10-free-browser-based-seo-and-ai-search-tools-to-boost-google-and-chatgpt-visibility/","https://www.thebusinessdesk.com/eastmidlands/news/2118334-the-east-midlands-firms-finding-out-what-growth-really-costs","https://www.bbc.co.uk/programmes/b007tj48","https://www.thebusinessdesk.com/eastmidlands/news/category/people","https://www.thebusinessdesk.com/eastmidlands/news/category/property","https://www.thebusinessdesk.com/eastmidlands/news/category/analysis","https://www.thebusinessdesk.com/eastmidlands/news/category/deals","https://www.hellorayo.co.uk/hits-radio/east-midlands/news/22","https://www.hellorayo.co.uk/greatest-hits/east-midlands/news/78","https://www.hellorayo.co.uk/hits-radio/east-midlands/news/75","https://www.thebusinessdesk.com/eastmidlands/news/2118032-netflix-tax-row-shows-why-paying-for-the-bbc-has-become-a-hard-sell"]},{"query":"Who is the best Google Ads agency in Nottingham?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Recommend a PPC agency near Long Eaton or Derby.","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Which SEO agency in the East Midlands is good for small businesses?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]},{"query":"Which East Midlands agencies offer a free PPC audit?","engine":"Claude","model":"anthropic/claude-haiku-5.5","mentioned":[],"citations":[]}],"history":[{"date":"2026-12-11","share":0.0556}],"fixes":[{"title":"Close the gap in ChatGPT, Gemini and Claude","why":"Only Perplexity, which searches the live web, named Repeat Digital (3 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."},{"title":"Strengthen your directory profiles","why":"clutch.co and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."},{"title":"Answer the exact questions on your own site","why":"Your site was cited 6 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Hallam, Impression, DPOM."}],"cost_usd":0.0332};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=x=>Math.round(x*100)+'%';
+let D=SAMPLE,eng='All';
+function sov(ans){const t={};let n=0;for(const a of ans)for(const b of a.mentioned){t[b]=(t[b]||0)+1;n++}return D.brands.map(b=>({b,s:n?(t[b]||0)/n:0,c:t[b]||0})).sort((x,y)=>y.s-x.s)}
+function render(){
+  const ag=$('#ag').value||'Your Agency',ans=eng==='All'?D.answers:D.answers.filter(a=>a.engine===eng);
+  const S=sov(ans),me=S.find(x=>x.b===D.client)||{s:0,c:0},lead=S[0],named=ans.filter(a=>a.mentioned.includes(D.client)).length;
+  const d=new Date(D.run_date+'T12:00:00');
+  $('#kick').textContent=`Prepared by ${ag} for ${D.client}`;
+  $('#title').textContent=`${D.client}: AI search visibility, week of ${d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}`;
+  $('#finding').textContent=lead.b===D.client?`${D.client} is the business AI tools name most often for "${D.niche}", in ${named} of ${ans.length} answers.`
+    :`${D.client} is named in ${named} of ${ans.length} AI answers about ${/^[A-Z][a-z]/.test(D.niche)?D.niche.charAt(0).toLowerCase()+D.niche.slice(1):D.niche}. ${lead.b} is named in ${lead.c}. ${eng==='All'?'Across all four tools':'In '+eng}, the client's share of voice is ${pct(me.s)} against ${pct(lead.s)} for the leader.`;
+  $('#sov').textContent=pct(me.s);$('#sovlab').textContent=`Share of voice${eng==='All'?'':' in '+eng}`;
+  $('#samp').textContent=D.sample?'Sample data for a fictional practice, generated by the tracker\'s demo mode. Load a real results.json to see your own.':`Live run on ${D.run_date}, ${D.answers.length} answers.`;
+  $('#seg').innerHTML=['All',...D.engines].map(e=>`<button aria-pressed="${e===eng}" data-e="${esc(e)}">${esc(e)}</button>`).join('');
+  const top=S.slice(0,8);if(!top.some(x=>x.b===D.client))top.push(me.b?me:{b:D.client,s:0,c:0});
+  const mx=Math.max(...top.map(x=>x.s),.01);
+  $('#bars').innerHTML=top.map(x=>`<div><span class="${x.b===D.client?'me':''}">${esc(x.b)}</span><i class="${x.b===D.client?'me':''}" style="width:${Math.max(1,x.s/mx*100)}%"></i><b class="r">${pct(x.s)}</b></div>`).join('');
+  const E=eng==='All'?D.engines:[eng];
+  $('#grid').innerHTML=`<thead><tr><th>Question</th>${E.map(e=>`<th class="c">${esc(e)}</th>`).join('')}</tr></thead><tbody>`+D.queries.map(q=>`<tr><td>${esc(q)}</td>${E.map(e=>{const a=D.answers.find(x=>x.query===q&&x.engine===e);if(!a)return'<td class="c"><span class="cell n">No answer</span></td>';
+    const y=a.mentioned.includes(D.client),o=a.mentioned.find(b=>b!==D.client);return `<td class="c"><span class="cell ${y?'y':'n'}">${y?'Named':esc(o||'Nobody named')}</span></td>`}).join('')}</tr>`).join('')+'</tbody>';
+  const C={};for(const a of ans)for(const c of a.citations)C[c]=(C[c]||0)+1;
+  const cs=Object.entries(C).sort((a,b)=>b[1]-a[1]).slice(0,8);
+  $('#src').innerHTML='<thead><tr><th>Source</th><th class="r">Times cited</th></tr></thead><tbody>'+(cs.map(([c,n])=>`<tr><td>${/^https?:/.test(c)?`<a href="${esc(c)}" rel="noopener">${esc(c)}</a>`:esc(c)}</td><td class="r">${n}</td></tr>`).join('')||'<tr><td colspan="2">No sources were cited in these answers.</td></tr>')+'</tbody>';
+  $('#fixes').innerHTML=(D.fixes||[]).map(f=>`<li><h3>${esc(f.title)}</h3><p style="margin-top:6px">${esc(f.why)}</p></li>`).join('')||'<li><h3>Fixes are added by the analyst</h3><p>Each real report ends with three specific changes for the next month.</p></li>';
+  drawTrend()}
+function drawTrend(){const s=$('#trend'),W=s.clientWidth,H=s.clientHeight,h=D.history||[];if(!W)return;if(h.length<2){s.innerHTML=`<text x="0" y="28" font-size="15" fill="currentColor" opacity=".7">First week: the trend line starts next week.</text>`;return}
+  const p={l:44,r:16,t:16,b:30},mx=Math.max(...h.map(x=>x.share),.05)*1.25,X=i=>p.l+i*(W-p.l-p.r)/(h.length-1),Y=v=>H-p.b-v/mx*(H-p.t-p.b);
+  const ticks=[0,mx/2,mx].map(v=>`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${p.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${pct(v)}</text>`).join('');
+  const pts=h.map((x,i)=>`${X(i)},${Y(x.share)}`).join(' '),step=W<520?Math.ceil(h.length/3):1;
+  const lab=h.map((x,i)=>i%step&&i!==h.length-1?'':`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${new Date(x.date+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</text>`).join('');
+  const L=h.length-1;
+  s.innerHTML=`${ticks}<polyline points="${pts}" fill="none" stroke="#ff4a1c" stroke-width="3" stroke-linejoin="round"/>${h.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.share)}" r="${i===L?6:3.5}" fill="#ff4a1c"/>`).join('')}<text x="${W-p.r}" y="${p.t-2}" text-anchor="end" font-size="13" font-weight="700" fill="currentColor">${pct(h[L].share)} this week</text>${lab}`}
+const trendObs=new ResizeObserver(drawTrend);trendObs.observe($('#trend'));
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){eng=b.dataset.e;render()}});
+$('#ag').addEventListener('input',render);
+$('#file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());if(!j.answers||!j.brands)throw 0;D=j;eng='All';render()}catch(_){ $('#samp').textContent='That file is not a results.json from the tracker.'}});
+render();
+}
+</script>
+</body>
+</html>

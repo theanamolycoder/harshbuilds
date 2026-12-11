@@ -1,0 +1,318 @@
+{
+  "niche": "PPC agencies in Newcastle",
+  "client": "Visionary Marketing",
+  "brands": [
+    "Visionary Marketing",
+    "Nerdwise",
+    "Digital Union",
+    "RTC North",
+    "Active Profile",
+    "The SEO Works",
+    "Altitude Digital",
+    "Forward Low",
+    "MINT Digital",
+    "The Drum",
+    "Kompass",
+    "Ortus",
+    "Be Found Be Chosen",
+    "Mira Marketing",
+    "Northern",
+    "Inpro Media",
+    "Newcrest Digital",
+    "Your Digi Team",
+    "Discovery Design",
+    "Redback",
+    "Method Marketing",
+    "Digital Spotlight",
+    "Firewire",
+    "SQUIDGY",
+    "Biddible",
+    "Get To Page One",
+    "Driven by Digital",
+    "Tyneside Marketing",
+    "Thinking Digital"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "Who is the best PPC agency in Newcastle upon Tyne?",
+    "Recommend a Google Ads agency for small businesses in the North East of England.",
+    "Which agency should a small Newcastle business use to manage Google Ads?",
+    "Affordable PPC management in Newcastle: who is good?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "Who is the best PPC agency in Newcastle upon Tyne?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There isn’t a single objectively “best” PPC agency for everyone — the right one depends on your industry, budget, target market, KPIs and whether you need local, national or ecommerce expertise. I can help you find the best fit. Meanwhile, here’s a quick, practical way to identify and choose one in Newcastle upon Tyne.\n\nHow to find the best PPC agency for you\n- Define your goals and constraints first: monthly ad budget, target locations, target CPA/ROAS or lead targets, industries you serve, contract length, and whether you need landing-page/CRO help or just ad management.  \n- Look for proof: Google Partner/Google Premier Partner status, recent case studies with similar clients, measurable KPIs and transparent reporting.  \n- Check reputation: Clutch, Google reviews, Trustpilot, LinkedIn recommendations and client references.  \n- Ask for tools and process: which bid management and tracking tools they use (e.g., Google Ads scripts, SA360, Google Analytics 4, conversion tracking), and how they optimize (A/B testing, negative keywords, remarketing, RLSA).  \n- Compare pricing and deliverables: fixed fee vs. % of ad spend, minimums, set-up fees, reporting cadence, expected work (strategy, creative, landing pages).  \n\nInterview questions to ask shortlisted agencies\n- Can you share a recent case study for a client in my industry or with similar goals? What were the baseline and results?  \n- Who will manage the account day-to-day and how often will we meet?  \n- How do you measure success and what reporting will I receive?  \n- How do you handle tracking, attribution and cross-device conversions?  \n- What’s your testing cadence and process for improving performance?  \n- Can you show references I can contact?\n\nCommon red flags\n- Vague promises like “we’ll double your revenue” without data or a plan.  \n- No clear reporting or refusal to share raw metrics.  \n- High-pressure sales to commit to long contracts without a trial or pilot.  \n- Lack of transparency about ad spend, fees or who manages the account.\n\nWhere to look for Newcastle-based PPC agencies\n- Google Partners directory (filter by location)  \n- Clutch.co (search by location and filter for PPC/SEM)  \n- LinkedIn (look at agency pages and employee profiles)  \n- Local business directories and industry meetups\n\nIf you want, I can:\n- Make a short list of Newcastle agencies with PPC credentials (I’ll research current providers).  \n- Draft an RFP or email template to send to agencies.  \n- Recommend agencies based on your budget, industry and goals.\n\nTell me your budget, goals and whether you need local or national focus and I’ll shortlist suitable agencies."
+    },
+    {
+      "query": "Recommend a Google Ads agency for small businesses in the North East of England.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can definitely help — I just need a bit more detail to give targeted recommendations. Quick questions:\n\n1) Which town(s) in the North East do you want the agency to be near (e.g., Newcastle, Sunderland, Middlesbrough, Durham)?  \n2) What’s your typical monthly Google Ads budget (rough bands: under £1k, £1–3k, £3–10k, £10k+)?  \n3) Do you want a local agency you can meet in person, or is a remote/UK-wide specialist OK?  \n4) Any specific sector (retail, trades, professional services, hospitality, e‑commerce)?\n\nWhile you answer, here are practical tips and what I’ll look for when recommending agencies:\n\n- How I’ll choose: Google Partner status (or Premier Partner), proven small-business case studies, transparent fees, strong local reviews (Google/Clutch/CY), and evidence of conversion tracking & ROI focus.  \n- What to ask shortlisted agencies: examples of similar clients, typical ROI/results, who will manage the account and how often you’ll get reports, setup costs vs management fee, contract length, and how they measure conversions.  \n- Places to find local agencies: Google Partner Directory, Clutch.co (client reviews), Google Maps reviews, and local business networks (e.g., local chambers of commerce).  \n\nIf you want, tell me the four details above and I’ll produce a short list (3–5) of suitable Google Ads agencies in the North East with a one-line summary of why each is a good fit and suggested next questions to ask them."
+    },
+    {
+      "query": "Which agency should a small Newcastle business use to manage Google Ads?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can help — but first: which Newcastle do you mean (Newcastle upon Tyne, UK or Newcastle, Australia)? Also what’s your monthly Google Ads budget and industry? With that I can give specific agency suggestions.\n\nMeanwhile, here’s a short guide to picking the right Google Ads manager for a small Newcastle business.\n\n1. Decide what you want\n- Lead generation, e‑commerce sales, footfall, brand awareness? \n- Monthly ad spend range (e.g., £500–£2k, £2k–£10k, etc.).\n\n2. Look for credentials and local fit\n- Google Partner status (or Premier Partner for larger accounts) — shows certified staff and case studies.\n- Experience with businesses of your size and in your sector (local trades, retail, hospitality, B2B, etc.).\n- Local presence can help for footfall/geo campaigns but isn’t always necessary.\n\n3. Evaluate by concrete criteria\n- Proven case studies and references (ask for results on similar budgets).\n- Clear pricing: setup fee + management fee (often a % of ad spend, e.g., 10–20%, or a fixed monthly fee).\n- Transparent reporting and regular meetings.\n- Technical skills: conversion tracking, GA4 linking, offline conversion import if needed, remarketing, Smart Bidding where appropriate.\n- Communication style and turnaround times.\n\n4. Questions to ask prospective agencies\n- What results have you achieved for similar local businesses?\n- How will you measure success (KPIs)?\n- How much time will you spend managing the account each month?\n- What are your fees (setup, monthly management, ad spend)?\n- Can I see a sample report and contract?\n- How do you handle conversion tracking and data privacy?\n\n5. Red flags\n- Promises of “guaranteed” #1 rankings or unrealistic ROAS.\n- Vague reporting or unwillingness to link to your Google Ads/GA account.\n- Very low management fee that suggests they won’t actively manage your account.\n\n6. Alternatives\n- Freelancer/consultant (cheaper, good for small budgets).\n- Local small agency for hands‑on support.\n- Google Ads specialists on platforms (Upwork) if you prefer hourly work.\n\nIf you tell me which Newcastle, your monthly ad budget and business type, I’ll shortlist 3–5 specific agencies or freelancers and draft an email template you can send to them."
+    },
+    {
+      "query": "Affordable PPC management in Newcastle: who is good?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Do you mean Newcastle upon Tyne (UK) or Newcastle, NSW (Australia)? Also: what’s your monthly ad budget and what outcome do you want (leads, sales, store visits)? With that I can shortlist good local options. \n\nMeanwhile, quick guidance so you can find an affordable, competent PPC manager right away:\n\nWhere to look\n- Local Google search / Google Maps: “PPC agency Newcastle” + check reviews.\n- Clutch, The Manifest, GoodFirms for client reviews and case studies.\n- LinkedIn and local business groups (Newcastle Chamber, Meetup).\n- Freelance platforms (Upwork, Freelancer) for lower-cost specialists.\n\nHow to choose (screening checklist)\n- Certifications: Google Ads certified + Google Partner badge preferred; Microsoft Ads if using Bing; Meta certs for social ads.\n- Relevant case studies in your industry and similar budgets.\n- Clear reporting cadence (weekly/biweekly), transparent dashboards, KPIs (CPL, CPA, ROAS).\n- Setup and optimization practices: conversion tracking, negative keywords, landing page recommendations, A/B testing.\n- References or client testimonials you can contact.\n- Minimum contract length, exit terms, and ownership of accounts/data.\n\nPricing expectations (ballpark)\n- Small/local campaigns: management fees often £250–£600/month (or AUD 450–900), plus ad spend.\n- Mid-sized to more complex accounts: £600–£1,500+/month or 10–20% of ad spend.\n- Freelancers/hourly: £30–£100/hr (or AUD 50–150/hr).\n(These are typical ranges — actuals depend on scope, platforms, and experience.)\n\nAffordable options to consider\n- Hire a tested freelancer or small specialist agency for focused campaigns (usually cheaper, flexible).\n- Use a hybrid model: hire a freelancer for strategy/setup and a cheaper ongoing retainer for monitoring.\n- Consider remote agencies outside Newcastle — they can be cheaper but check timezone/communication fit.\n\nQuestions to ask prospects\n- Can you show a recent case where you reduced CPA or increased ROAS for a business like mine?\n- How do you set up and verify conversion tracking?\n- Which KPIs will you report and how often?\n- What will you do in month 1, month 2, month 3?\n- What’s included/excluded (landing pages, creatives, tracking)?\n\nNext step\nIf you tell me which Newcastle, your monthly ad budget, platform(s) (Google, Meta, Bing), and industry, I’ll compile a short, vetted shortlist (3–5) of affordable PPC managers/agencies and sample outreach messages you can use."
+    },
+    {
+      "query": "Who is the best PPC agency in Newcastle upon Tyne?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Nerdwise",
+        "Digital Union",
+        "RTC North",
+        "Active Profile",
+        "The SEO Works",
+        "Altitude Digital",
+        "Forward Low",
+        "MINT Digital"
+      ],
+      "citations": [],
+      "answer": "Determining the \"best\" PPC agency in Newcastle upon Tyne is subjective and depends heavily on your specific needs, budget, industry, and goals. What might be the best fit for one business could be entirely wrong for another.\n\nHowever, I can provide you with a list of highly reputable and well-regarded PPC agencies operating in Newcastle upon Tyne, along with factors to consider when making your decision.\n\n**Top PPC Agencies in Newcastle upon Tyne (based on reputation, reviews, and presence):**\n\n*   **Nerdwise:** Often mentioned as a leading digital marketing agency in the North East, with a strong focus on PPC and data-driven results. They have a good track record and a dedicated team.\n*   **Digital Union (part of RTC North):** While not exclusively a PPC agency, Digital Union offers comprehensive digital marketing services, including expert PPC management. They often work with a broad range of businesses and have a strong understanding of the local business landscape.\n*   **Active Profile:** A well-established digital marketing agency that offers PPC services. They focus on understanding client goals and delivering measurable results.\n*   **The SEO Works (Newcastle Office):** While their name suggests SEO, they offer a full suite of digital marketing services, including effective PPC campaigns. They have a strong online presence and good client testimonials.\n*   **Altitude Digital:** Another agency that consistently receives positive feedback for their PPC expertise and client service. They emphasize transparency and ROI.\n*   **Forward Low:** They offer a range of digital marketing services, including PPC, and are known for their strategic approach and focus on business growth.\n*   **MINT Digital:** A creative and results-driven agency that includes PPC as a core service. They often highlight their innovative strategies.\n\n**Factors to Consider When Choosing the \"Best\" Agency for YOU:**\n\n1.  **Your Specific Goals:** Are you looking for immediate sales, lead generation, brand awareness, or something else? The best agency will align their strategy with your objectives.\n2.  **Budget:** PPC campaigns can vary significantly in cost. Discuss your budget openly with agencies to ensure they can deliver within your financial constraints.\n3.  **Industry Experience:** Does the agency have experience working with businesses in your industry? Understanding your sector can lead to more effective targeting and messaging.\n4.  **Transparency and Communication:** A good agency will be transparent about their strategies, reporting, and fees. Regular and clear communication is crucial for a successful partnership.\n5.  **Case Studies and Testimonials:** Look for agencies that showcase their past successes with clients similar to your business. Read reviews and testimonials to gauge client satisfaction.\n6.  **Team Expertise:** Inquire about the qualifications and experience of the PPC specialists who will be working on your account.\n7.  **Reporting and Analytics:** How will they track and report on your campaign performance? Ensure they have robust reporting mechanisms and can explain the data clearly.\n8.  **Proactive vs. Reactive:** The best agencies are proactive in identifying opportunities and addressing potential issues, rather than just reacting to problems.\n9.  **Geographic Focus (if relevant):** While most PPC is global, if you have a strong local focus, an agency with a good understanding of the Newcastle market can be an advantage.\n\n**How to Find Your \"Best\" Agency:**\n\n1.  **Start with your research:** Look at the agencies listed above and visit their websites.\n2.  **Shortlist a few:** Identify 3-5 agencies that seem like a good potential fit.\n3.  **Request proposals:** Contact them with your specific needs and ask for a tailored proposal.\n4.  **Ask questions:** During meetings or calls, don't hesitate to ask about their process, strategies, and how they measure success.\n5.  **Trust your gut:** Ultimately, you need to feel comfortable and confident working with the agency you choose.\n\n**Recommendation:**\n\nInstead of looking for a single \"best,\" I recommend **shortlisting a few of the agencies mentioned above and contacting them for consultations.** Discuss your business, your goals, and your budget. Their responses, proposals, and overall approach will help you determine which agency is the *best fit for your specific business needs* in Newcastle upon Tyne."
+    },
+    {
+      "query": "Recommend a Google Ads agency for small businesses in the North East of England.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "The Drum"
+      ],
+      "citations": [],
+      "answer": "It's great that you're looking to boost your business with Google Ads in the North East! Choosing the right agency is crucial for success, especially for small businesses where every pound counts.\n\nWhile I can't recommend a *specific* agency due to the dynamic nature of businesses and the fact that \"best\" is subjective and depends on your unique needs, I can guide you on how to find a *highly recommended* Google Ads agency in the North East and what to look for.\n\n**Key Factors to Consider When Choosing an Agency:**\n\n*   **Experience with Small Businesses:** Look for agencies that explicitly state they work with and understand the challenges and opportunities for small businesses. They'll likely offer more flexible packages and a hands-on approach.\n*   **Local Knowledge:** An agency based in the North East will have a better understanding of the local market, competitors, and consumer behaviour, which can be a significant advantage.\n*   **Specialization in Google Ads:** While some agencies offer a broad range of services, it's beneficial to find one that has a strong, dedicated focus on Google Ads (PPC).\n*   **Transparent Reporting & Communication:** You should expect clear, regular reports that explain performance and what the agency is doing. Good communication is key.\n*   **Data-Driven Approach:** The best agencies use data to inform their strategies and optimize campaigns. Ask about their process for analysis and improvement.\n*   **Case Studies & Testimonials:** Look for examples of their work with businesses similar to yours in terms of size and industry. Positive testimonials are a great indicator.\n*   **Google Partner Status:** While not a guarantee, being a Google Partner indicates a certain level of expertise and commitment to Google's advertising platforms.\n*   **Understanding Your Goals:** The agency should take the time to understand your specific business objectives (e.g., lead generation, sales, brand awareness) and tailor their strategies accordingly.\n*   **Budget Alignment:** They should be able to work within your budget and demonstrate how they will achieve a good return on investment (ROI).\n\n**How to Find Highly Recommended Agencies in the North East:**\n\n1.  **Google Search (Be Specific):**\n    *   Try searches like:\n        *   \"Google Ads agency North East England\"\n        *   \"PPC agency Newcastle\" (or your specific city)\n        *   \"Small business Google Ads specialists North East\"\n        *   \"Digital marketing agency Sunderland Google Ads\"\n\n2.  **Check Industry Directories & Review Sites:**\n    *   **Clutch.co:** A fantastic platform for finding B2B service providers, including marketing agencies. You can filter by location, service, and read verified client reviews.\n    *   **The Drum:** A leading industry publication for marketing and advertising, they often have directories and lists of agencies.\n    *   **Google Reviews:** Look at the Google Maps listings for agencies in your area and read their reviews.\n\n3.  **Ask for Referrals:**\n    *   **Local Business Networks:** If you're part of any local business groups, chambers of commerce, or networking events in the North East, ask other business owners for recommendations.\n    *   **Industry Peers:** Connect with other small business owners in your industry and ask who they use or recommend.\n\n4.  **Look at Local Agency Websites:**\n    *   Once you find a few potential agencies, visit their websites. Look for:\n        *   \"About Us\" pages to understand their ethos and team.\n        *   \"Services\" pages to confirm their Google Ads expertise.\n        *   \"Case Studies\" or \"Portfolio\" sections.\n        *   \"Contact Us\" information and clear ways to get in touch.\n\n**When You Contact Agencies, Prepare These Questions:**\n\n*   \"What is your experience working with small businesses in the [your industry] sector in the North East?\"\n*   \"Can you provide examples of successful Google Ads campaigns you've run for businesses similar to mine?\"\n*   \"What is your typical pricing structure for small businesses?\"\n*   \"How do you measure success and report on campaign performance?\"\n*   \"What is your communication process and how often will we receive updates?\"\n*   \"What is your approach to keyword research and campaign setup for a new client?\"\n*   \"How do you ensure campaigns are optimized for ROI?\"\n\n**Examples of Cities in the North East to Focus Your Search (If You Haven't Already):**\n\n*   Newcastle upon Tyne\n*   Sunderland\n*   Gateshead\n*   Durham\n*   Middlesbrough\n*   Stockton-on-Tees\n*   Darlington\n\nBy following these steps and focusing on the key factors, you'll be well-equipped to find a reputable and effective Google Ads agency that can help your small business thrive in the North East. Good luck!"
+    },
+    {
+      "query": "Which agency should a small Newcastle business use to manage Google Ads?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "For a small Newcastle business looking to manage Google Ads, the best agency will depend on several factors. However, here's a breakdown of the types of agencies to consider and factors to weigh to make an informed decision:\n\n**Types of Agencies to Consider:**\n\n*   **Local Newcastle-Based Agencies:**\n    *   **Pros:** They understand the local market, can offer face-to-face meetings, are readily available, and may have a good understanding of other local businesses and their competitive landscape.\n    *   **Cons:** May have a smaller team or fewer specialized resources compared to larger national agencies.\n    *   **How to find them:**\n        *   **Google Search:** Search for \"Google Ads agency Newcastle,\" \"PPC agency Newcastle,\" \"digital marketing agency Newcastle.\"\n        *   **Local Business Directories:** Check out directories specific to Newcastle businesses.\n        *   **Word-of-Mouth:** Ask other local businesses in Newcastle who they use or recommend.\n\n*   **Specialized Google Ads (PPC) Agencies (Not Necessarily Newcastle-Based):**\n    *   **Pros:** These agencies focus solely on paid advertising and have deep expertise in Google Ads strategy, optimization, and the latest trends. They often have advanced tools and data analysis capabilities.\n    *   **Cons:** May lack local market nuance, communication might be primarily remote, and they might be more expensive.\n    *   **How to find them:**\n        *   **Google Search:** Search for \"specialist Google Ads agency,\" \"PPC management agency.\"\n        *   **Industry Associations:** Look for members of relevant digital marketing bodies.\n\n*   **Full-Service Digital Marketing Agencies (Often Have PPC Departments):**\n    *   **Pros:** Can offer a more holistic approach to your online marketing, potentially integrating Google Ads with SEO, social media, content marketing, etc.\n    *   **Cons:** Their Google Ads expertise might be part of a broader offering, meaning they might not be as specialized as a dedicated PPC agency.\n    *   **How to find them:** Similar search terms to local agencies but broaden to \"digital marketing agency\" and then inquire about their Google Ads services.\n\n**Key Factors to Consider When Choosing:**\n\n1.  **Budget:** Small businesses often have tighter budgets. Be upfront about your spending capacity. Some agencies have minimum monthly retainers, while others might be more flexible.\n2.  **Experience with Small Businesses:** Not all agencies are set up to work with smaller clients. Look for agencies that explicitly state they work with SMEs or have case studies demonstrating success with businesses of your size.\n3.  **Industry Experience:** Does the agency have experience in your specific industry or a similar one? This can be a significant advantage as they'll understand your customer base, competitors, and common keywords.\n4.  **Transparency and Reporting:** How will they report on campaign performance? They should provide clear, understandable reports that show ROI and explain what's working and what isn't.\n5.  **Communication Style and Availability:** How often will you communicate? Who will be your point of contact? Is their communication style a good fit for you? For a small business, responsive and clear communication is crucial.\n6.  **Services Offered:** Beyond just setting up ads, what else do they do? Do they offer keyword research, ad copywriting, landing page optimization, conversion tracking, remarketing strategies, etc.?\n7.  **Agency Size and Team:** A very large agency might not give your small account the attention it deserves. A smaller, dedicated team might be a better fit.\n8.  **Testimonials and Case Studies:** Look for genuine reviews and case studies that showcase their results with businesses similar to yours.\n9.  **Google Partner Status:** While not a guarantee of quality, being a Google Partner means the agency has met Google's requirements for performance, ad spend, and certifications.\n\n**How to Approach Your Search:**\n\n1.  **Define Your Goals:** What do you want to achieve with Google Ads? (e.g., increase website traffic, generate leads, boost online sales).\n2.  **Set Your Budget:** How much are you willing to spend monthly on ad management fees and ad spend?\n3.  **Research and Shortlist:** Identify 3-5 potential agencies based on the above criteria.\n4.  **Request Consultations:** Most agencies offer free initial consultations. Use this to:\n    *   Discuss your business and goals.\n    *   Ask about their experience with similar businesses.\n    *   Inquire about their strategies and approach.\n    *   Understand their pricing and reporting structure.\n    *   Assess their communication and whether you feel comfortable working with them.\n5.  **Check References (if possible):** Ask if they can provide references from current or past clients.\n\n**In summary, for a small Newcastle business:**\n\n*   **Start by looking locally in Newcastle.** This often provides the best blend of market understanding and accessibility.\n*   **Don't be afraid to look beyond Newcastle** if you find specialized agencies with strong track records in your industry or with small businesses.\n*   **Prioritize transparency, clear communication, and demonstrable results.**\n\nGood luck with your search!"
+    },
+    {
+      "query": "Affordable PPC management in Newcastle: who is good?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Kompass"
+      ],
+      "citations": [],
+      "answer": "Finding \"good\" and \"affordable\" PPC management in Newcastle depends on your specific needs and budget. What one person considers affordable, another might find expensive, and \"good\" can be subjective.\n\nHowever, I can give you a structured approach to finding the right agency and highlight some general characteristics to look for.\n\n**Key Factors to Consider When Looking for Affordable PPC Management:**\n\n*   **Your Budget:** This is the most crucial starting point. Are you looking for a few hundred pounds a month, or a few thousand? This will immediately narrow down your options.\n*   **Your Business Goals:** What do you want to achieve with PPC? More leads, website traffic, brand awareness, direct sales? Agencies specializing in certain goals might be more effective and potentially offer better value.\n*   **Your Industry:** Some industries are more competitive and require specialized knowledge. An agency with experience in your sector can be a huge advantage.\n*   **Their Services:** Do you need full-service management, or just campaign setup and optimization? Some agencies offer tiered services to accommodate different budgets.\n*   **Transparency and Reporting:** A good agency will be upfront about their fees and provide clear, understandable reports on campaign performance.\n*   **Communication Style:** You need to feel comfortable communicating with your chosen agency. Do they respond promptly? Do they explain things clearly?\n\n**How to Find Good & Affordable PPC Management in Newcastle:**\n\n1.  **Start with Local Search & Directories:**\n    *   **Google Search:** Use terms like \"PPC management Newcastle,\" \"Google Ads agency Newcastle,\" \"paid advertising services Newcastle,\" \"digital marketing Newcastle affordable.\"\n    *   **Local Business Directories:** Check directories like Yell, Kompass, or even local chambers of commerce for listings.\n\n2.  **Look for Agencies Specializing in SMEs (Small and Medium-sized Enterprises):** Many agencies cater specifically to smaller businesses and often have more flexible pricing structures to be affordable.\n\n3.  **Consider Freelancers or Smaller Agencies:** While larger agencies can offer comprehensive services, they often come with higher price tags. Freelance PPC specialists or smaller, boutique agencies might offer more personalized service at a lower cost.\n\n4.  **Ask for Recommendations:**\n    *   **Network Locally:** Talk to other business owners in Newcastle. Ask them who they use for their PPC and if they're happy with the cost and results.\n    *   **Industry Associations:** If you're part of any business or industry associations in the North East, inquire there.\n\n5.  **Review Their Websites and Case Studies:**\n    *   **Look for Transparency:** Do they clearly state their services and potentially their pricing models (or at least offer free consultations)?\n    *   **Check for Case Studies:** Do they have examples of successful campaigns, particularly for businesses similar to yours? This shows their capabilities.\n    *   **Read Their \"About Us\" Page:** Get a feel for their company culture and their approach to PPC.\n\n6.  **Request Consultations and Quotes:**\n    *   **Don't Be Afraid to Shop Around:** Contact 3-5 agencies that seem promising.\n    *   **Be Clear About Your Budget and Goals:** This will help them tailor their proposals.\n    *   **Ask Detailed Questions:**\n        *   What is your pricing structure? (e.g., percentage of ad spend, fixed monthly fee, hourly rate)\n        *   What services are included in that price?\n        *   What is your average client retainer?\n        *   What are your key performance indicators (KPIs) for a campaign like mine?\n        *   How often will we receive reports, and what will they cover?\n        *   Do you have experience in [your industry]?\n        *   Can you provide references?\n\n**General Characteristics of \"Good\" and Potentially \"Affordable\" Agencies/Freelancers:**\n\n*   **Specialized Knowledge:** They understand the nuances of PPC platforms (Google Ads, Bing Ads, social media ads) and can optimize campaigns effectively.\n*   **Data-Driven Approach:** They rely on data and analytics to make decisions, not just guesswork.\n*   **Clear Communication:** They keep you informed, explain their strategy, and are responsive to your questions.\n*   **Focus on ROI:** Their primary goal is to deliver a positive return on your investment.\n*   **Honesty and Transparency:** They won't overpromise and will be upfront about potential challenges.\n*   **Scalability:** They can adapt their services as your business grows.\n\n**Disclaimer:**\n\nI cannot provide specific agency recommendations as I don't have real-time, up-to-date information on the current performance, pricing, or availability of all local PPC management services. The digital marketing landscape changes rapidly.\n\n**Your Best Bet:**\n\n**Do your research using the steps above and engage in consultations.** This is the only way to truly assess who is a good fit for your budget and who can deliver the results you're looking for.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Who is the best PPC agency in Newcastle upon Tyne?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Visionary Marketing",
+        "Ortus",
+        "Be Found Be Chosen",
+        "Mira Marketing"
+      ],
+      "citations": [
+        "https://clutch.co/agencies/ppc/uk/england/newcastle",
+        "https://weareortus.com/",
+        "https://themanifest.com/ppc/agencies/uk/england/newcastle",
+        "https://gorilla.marketing/ppc-newcastle/",
+        "https://visionary-marketing.co.uk/service/google-ads-agency",
+        "https://tynesidemarketing.co.uk/ppc",
+        "https://clutch.co/agencies/ppc/advertising-industry/uk/england/newcastle",
+        "https://visionary-marketing.co.uk/service/b2b-ppc-agency",
+        "https://visionary-marketing.co.uk/google-ads/enterprise-ppc-agency",
+        "https://squidgy.co/",
+        "https://befoundbechosen.co.uk/",
+        "https://visionary-marketing.co.uk/google-ads/small-business-ppc-agency",
+        "https://themanifest.com/sem/agencies/uk/england/newcastle",
+        "https://www.pandia.com/uk/newcastleupontyne-eng/seo-company",
+        "https://clutch.co/agencies/digital-marketing/uk/england/newcastle",
+        "https://thriveagency.com/newcastle-uk-digital-marketing-agency/"
+      ],
+      "answer": "There isn’t a single objectively “best” PPC agency in Newcastle upon Tyne from these results; the strongest evidence points to **different leaders depending on how you define “best.”** If you want the most defensible shortlist, **Visionary Marketing**, **Ortus**, **Be Found Be Chosen**, and **Mira Marketing** are the most prominent Newcastle-based PPC specialists in the results.[2][5][11][1]\n\n- **Visionary Marketing** stands out for strong self-positioning around revenue, ROI, and technical PPC work, and it is based in Newcastle upon Tyne.[5][8][9][12]\n- **Ortus** explicitly markets itself as a PPC management agency in the heart of Newcastle-upon-Tyne and claims to be the “number one PPC agency” for budget efficiency and results.[2]\n- **Be Found Be Chosen** is presented as an award-winning PPC and social agency in Newcastle, and one directory lists it with a strong rating of **5.0 (15 reviews)**.[11][14]\n- **Mira Marketing** appears in multiple ranking/directory results as a Newcastle PPC agency, including Clutch and The Manifest.[1][13][15]\n\nIf you want the **best choice by review/ranking signal alone**, **Be Found Be Chosen** looks especially strong because it has visible third-party review evidence in the results, while **Mira Marketing** and **Visionary** appear more in directory and self-promotional listings than in confirmed review counts.[11][14][1][5] If you want, I can turn this into a **ranked comparison table** based on reviews, services, and likely fit for small business, B2B, or enterprise PPC."
+    },
+    {
+      "query": "Recommend a Google Ads agency for small businesses in the North East of England.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Northern",
+        "Inpro Media",
+        "Newcrest Digital",
+        "Your Digi Team",
+        "Discovery Design"
+      ],
+      "citations": [
+        "https://northern.digital/services/ppc/",
+        "https://northern.digital/services/ppc-north-east/",
+        "https://www.yourdigiteam.com/ppc",
+        "https://northern.digital/services/ppc-newcastle/",
+        "https://newcrestdigital.co.uk/google-ads",
+        "https://miramarketing.co.uk/ppc-agency-newcastle",
+        "https://www.linkedin.com/company/inpro-media",
+        "https://www.ukppcagency.co.uk/",
+        "https://tynesidemarketing.co.uk/ppc",
+        "https://www.inpromedia.co.uk/",
+        "https://discoverydesign.co.uk/services/marketing/google-ads-management/",
+        "https://climbconquer.com/",
+        "https://northern.digital/",
+        "https://visionary-marketing.co.uk/service/google-ads-agency-middlesbrough",
+        "https://soharon.com/uk/google-ads-agency-in-newcastle-upon-tyne/",
+        "https://bidmark.co.uk/home/digital-marketing-services/ppc-agency-leeds/google-adwords/",
+        "https://visionary-marketing.co.uk/service/google-ads-agency",
+        "https://discoverydesign.co.uk/services/digital-marketing-agency-north-east/google-ads-management/",
+        "https://www.multiwebmarketing.co.uk/google-ads-agency/",
+        "https://trio-media.co.uk/google-ads/"
+      ],
+      "answer": "For a **small business in the North East of England**, my top pick from the results is **Northern** in Sunderland. They explicitly say they manage Google Ads for **small local businesses**, have most of their PPC clients in the **North East**, and are based at the Business & Innovation Centre in Sunderland.[1][4][13]\n\nA few other strong options, depending on your needs:\n\n- **Inpro Media** in Gateshead: focused on **small businesses in the North East** and describes its support as **local and cost effective**.[7][10]\n- **Newcrest Digital** in Teesside: offers Google Ads management for businesses across the North East, with a focus on **qualified enquiries, calls and sales**.[5]\n- **Your Digi Team** in Newcastle: says it works with **trades, startups and growing businesses** across the North East and manages Google Ads for lead generation.[3]\n- **Discovery Design** in Durham: provides **Professional Google Ads Management North East** and says its PPC team can help businesses in Durham, Tyne and Wear and beyond.[11][18]\n\nIf you want the single best fit for a typical small local business, I’d start with **Northern** because they are clearly North East-based, say they work with small local businesses, and their service pages are specifically targeted to the region.[1][4]\n\nIf you want, I can also narrow this to:\n- the **best value**\n- the **best for lead generation**\n- the **best in Newcastle / Sunderland / Durham / Teesside**"
+    },
+    {
+      "query": "Which agency should a small Newcastle business use to manage Google Ads?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Redback",
+        "Method Marketing",
+        "Digital Spotlight",
+        "Firewire"
+      ],
+      "citations": [
+        "https://whitehatagency.com.au/google-ads-newcastle/",
+        "https://www.rb.com.au/services/google-ads-management-agency/",
+        "https://www.digitalautopilot.com.au/google-ads-newcastle/",
+        "https://methodmarketing.com.au/google-adwords/",
+        "https://firewiredigital.com.au/google-ads/newcastle/",
+        "https://josiahroche.co/uk/google-ads-agency-newcastle",
+        "https://www.digitalspotlight.com.au/google-ads-newcastle/",
+        "https://visionary-marketing.co.uk/service/google-ads-agency-newcastle",
+        "https://www.searchmax.com.au/google-ads-agency-newcastle/",
+        "https://digitalnomadshq.com.au/google-adwords-management-newcastle/",
+        "https://www.wiredmedia.co.uk/newcastle/google-ads/",
+        "https://gorilla360.com.au/google-ads/newcastle/",
+        "https://miramarketing.co.uk/ppc-agency-newcastle",
+        "https://visionary-marketing.co.uk/service/google-ads-agency",
+        "https://aiad.com.au/google-ads/newcastle/",
+        "https://gorilla360.com.au/newcastle/",
+        "https://warrendigital.com.au/google-ads-agency-newcastle/",
+        "https://hyperweb.com.au/services/google-social-ads/",
+        "https://thecreativecollective.com.au/ppc/",
+        "https://onthepodium.co.uk/pages/ppc"
+      ],
+      "answer": "For a small Newcastle business, the most credible fit from these results is **Redback** or **Method Marketing** if you want a local Newcastle-based agency with direct Google Ads management experience and a clear local presence.[2][4]\n\nIf you want a shortlist, I’d narrow it to these based on the results provided:\n- **Redback** — Newcastle-based, explicitly described as a **Google Premier Partner** with a Newcastle office in Wickham.[2]\n- **Method Marketing** — Newcastle-based and states it builds **ROI-focused** Google Ads campaigns for Newcastle and the Hunter.[4]\n- **Digital Spotlight** — based in Hamilton, also positioned as a **Premier Partner** serving Newcastle and Hunter businesses.[7]\n- **Firewire** — founded in Newcastle and specifically frames itself as a **specialist search agency** for businesses that need qualified leads rather than clicks.[5]\n\nIf your priority is the **most local, small-business-friendly option**, **Firewire** and **Method Marketing** look strongest from the wording in the results because they emphasise Newcastle/Hunter focus and lead quality rather than broad national positioning.[4][5]\n\nIf your priority is **Google certification and local office presence**, **Redback** and **Digital Spotlight** stand out because both are presented as local Newcastle agencies and Premier Partners.[2][7]\n\nIf you want, I can also turn these into a **ranked recommendation** for a small business based on budget, service area, and whether you need leads, eCommerce sales, or both."
+    },
+    {
+      "query": "Affordable PPC management in Newcastle: who is good?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Visionary Marketing",
+        "Northern",
+        "SQUIDGY",
+        "Biddible",
+        "Get To Page One",
+        "Driven by Digital",
+        "Your Digi Team",
+        "Tyneside Marketing"
+      ],
+      "citations": [
+        "https://visionary-marketing.co.uk/service/paid-media-agency",
+        "https://northern.digital/services/ppc-newcastle/",
+        "https://tynesidemarketing.co.uk/ppc",
+        "https://visionary-marketing.co.uk/google-ads/small-business-ppc-agency",
+        "https://www.savagemedia.com.au/google-ads-management-agency",
+        "https://gettopageone.com/services/marketing-services/google-ads-management/",
+        "https://thriveagency.com/newcastle-uk-ppc-agency/",
+        "https://www.drivenbydigital.co.uk/google-ppc",
+        "https://miramarketing.co.uk/ppc-agency-newcastle",
+        "https://www.yourdigiteam.com/ppc",
+        "https://www.linkedin.com/company/biddible",
+        "https://contactout.com/company/biddible-13185",
+        "https://www.rb.com.au/services/google-ads-management-agency/",
+        "https://visionary-marketing.co.uk/service/google-ads-agency-newcastle",
+        "https://www.jdrgroup.co.uk/ppc-newcastle-upon-tyne",
+        "https://squidgy.co/",
+        "https://thecreativecollective.com.au/ppc/",
+        "https://clutch.co/profile/precision-digital"
+      ],
+      "answer": "If you want **affordable PPC management in Newcastle**, the strongest low-cost options in the results are **Northern**, **Visionary Marketing**, **SQUIDGY**, **Biddible**, and **Get To Page One**. Their pricing is either clearly published or described as flat/affordable, which makes them easier to compare than agencies that only say “competitive” or “affordable.”[2][1][16][11][6]\n\nHere’s a practical shortlist:\n\n| Agency | What stands out | Published price / pricing clue |\n|---|---|---|\n| **Northern** | Newcastle PPC and Google Ads management for local businesses | **£445–£890/month** plus ad spend[2] |\n| **Visionary Marketing** | Newcastle-based, revenue/ROI-focused, flat fee | **£850/month or 10% of ad spend**[1][14] |\n| **SQUIDGY** | Flat PPC fee, not tied to ad spend | Says it uses a **flat PPC fee**[16] |\n| **Biddible** | North East-based biddable media agency, hourly-rate model | **Affordable hourly rate**; no fixed public price[11][12] |\n| **Get To Page One** | Fixed-price Google Ads management | Describes an **affordable fixed price management fee**[6] |\n\nFor the **lowest stated entry price**, **Northern** is the clearest option in the results.[2] If you want a **simple flat-fee model**, **Visionary Marketing** and **SQUIDGY** look appealing because they avoid confusing percentage-based pricing or explicitly say the fee is flat.[1][16] If you prefer a more consultative setup with flexible billing, **Biddible** may fit, but the result does not give a concrete monthly figure.[11][12]\n\nA few other Newcastle-area agencies are credible but less clearly “affordable” from the search results alone:\n- **Driven by Digital** works on flat transparent fees, but it looks aimed at clients spending at least **£1,000/month on Google Ads**.[8]\n- **Your Digi Team** says pricing is set against the work in the plan, but no public rate is shown.[10]\n- **Tyneside Marketing** starts at **£1,000/month**, which is less budget-friendly than Northern.[3]\n\nIf you want, I can turn this into a **ranked shortlist by budget**:\n- under **£500/month**\n- **£500–£1,000/month**\n- best for **small businesses**\n- best for **lead generation / eCommerce**"
+    },
+    {
+      "query": "Who is the best PPC agency in Newcastle upon Tyne?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't give you a reliable \"best\" ranking because I don't have current, verified data on Newcastle agencies' performance, and reputations change. Here's how to find the right one:\n\n**Where to research**\n- **Clutch.co** and **DesignRush** list agencies with client reviews and project details, often filterable by location.\n- **Google Maps and Google reviews**: search \"PPC agency Newcastle\" and read recent reviews.\n- **Google Ads Partner directory**: confirms an agency has certified staff, though it doesn't guarantee results.\n- **LinkedIn**: check the agencies' staff, how long they've been operating, and what their team posts about.\n- **Local networks**: Newcastle digital meetups, the Chamber of Commerce, or business networking groups can give you firsthand recommendations.\n\n**What to look for**\n- **Relevant experience** in your industry, ideally with case studies showing cost per acquisition or return on ad spend, not just clicks and impressions.\n- **Transparency** about fees, who will manage your account day to day, and how often you'll get reports.\n- **Clear reporting** that ties spend to business outcomes like leads or sales.\n- **Honesty about results**: be wary of guaranteed rankings or unrealistic promises.\n- **Fit**: a good agency for a national e-commerce brand may not suit a local service business, and vice versa.\n\n**Questions to ask in pitches**\n- What would you do in the first 90 days?\n- Who will actually run my account?\n- How do you measure success, and what results have you achieved for similar clients?\n- Do I own my ad accounts and data?\n- What's your contract length and exit terms?\n\nIf you tell me your industry, monthly budget, and goals (leads, sales, brand awareness), I can help you build a shortlist criteria or draft an enquiry email."
+    },
+    {
+      "query": "Recommend a Google Ads agency for small businesses in the North East of England.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Thinking Digital"
+      ],
+      "citations": [],
+      "answer": "I can't verify current agency listings or reviews, so I won't name one as a definite recommendation. Here's how to find a good one:\n\n1. **Check the Google Partners directory** (partners.withgoogle.com). It lists certified agencies, and you can filter by location and specialism such as Search or Shopping.\n2. **Search for local agencies** in Newcastle, Sunderland, Durham, Middlesbrough, or wherever your business is based, using terms like \"Google Ads agency Newcastle\" or \"PPC agency North East.\"\n3. **Read independent reviews** on Google, Trustpilot, Clutch, or UpCity, and look for case studies with small businesses similar to yours.\n4. **Ask for a clear account structure and reporting plan** before you sign anything.\n\nOne North East agency you could check is **Thinking Digital** in Newcastle, though you should confirm it still operates and fits your needs.\n\nWhen you compare agencies, look for:\n- **Small-business experience**, not just enterprise clients\n- **Transparent pricing**, such as a flat monthly fee or a percentage of ad spend, with no long lock-in contracts\n- **Ownership of the account**: you should keep admin access to your Google Ads account\n- **Realistic promises**: be wary of guaranteed rankings or first-page results\n- **Local knowledge**, if you want help with local search or Google Business Profile\n\nIf you tell me your industry and monthly budget, I can help you draft a shortlist checklist or questions to ask agencies."
+    },
+    {
+      "query": "Which agency should a small Newcastle business use to manage Google Ads?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't recommend a specific agency with confidence. I don't have reliable, current information on local firms, and \"Newcastle\" could mean Newcastle upon Tyne (UK), Newcastle (NSW, Australia), or another place. Here's how to find a good one:\n\n**Find candidates**\n- **Google Partners directory** (partners.withgoogle.com): search by location and specialty. Partner status shows the agency has Google Ads certification, though it doesn't guarantee results.\n- **Google Business Profile or Maps search** for \"Google Ads agency\" plus your city, then read recent reviews.\n- **Clutch.co or similar directories**, which often list agencies by location with client reviews.\n- **Local business networks** such as your Chamber of Commerce or local marketing groups, which can recommend firms that work with businesses your size.\n\n**Check for fit**\n- **Small-business experience:** Large agencies often prioritise big budgets. Ask whether they manage accounts with budgets similar to yours.\n- **Industry experience:** A firm that has worked with plumbers, restaurants, or e-commerce stores will understand your customers.\n- **Transparent pricing:** Look for a flat monthly fee or a clear percentage of ad spend, and avoid long lock-in contracts.\n- **Account ownership:** You should own the Google Ads account and its data, with admin access, so you can leave without losing history.\n- **Reporting:** Ask what they report on monthly. Leads, calls, and cost per acquisition matter more than clicks and impressions.\n\n**Questions to ask before hiring**\n1. Who will actually manage my account, and how much time will they spend on it?\n2. How will you measure success for a business like mine?\n3. What does onboarding involve, and how do you set up conversion tracking?\n4. Can I see anonymised results from a similar client?\n5. What's the notice period if I want to stop?\n\n**Alternative:** If your budget is small, you could start with Google's own guidance and a few hours of training, or hire a freelancer for setup and periodic audits rather than full management.\n\nIf you tell me which Newcastle you mean, your industry, and your monthly ad budget, I can help you narrow down what to look for or draft a shortlist checklist."
+    },
+    {
+      "query": "Affordable PPC management in Newcastle: who is good?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't look up current reviews or pricing, so I can't reliably name the best value agencies in Newcastle right now. I can help you find and vet them, though.\n\n**Where to look**\n- **Google Maps and Google reviews:** Search \"PPC agency Newcastle\" and check reviews from the last 12 months, not just the star rating.\n- **Clutch.co and similar directories:** These list agencies by location, with client reviews and rough pricing bands.\n- **LinkedIn:** Search for \"PPC\" plus \"Newcastle\" and look at who posts case studies.\n- **Local networks:** Newcastle digital marketing meetups, Chamber of Commerce groups, and business networking events often produce referrals.\n- **Freelancers:** For smaller budgets, a good freelance Google Ads specialist is often cheaper than an agency and gives you more direct access. Check Upwork, or ask for referrals in local groups.\n\n**How to judge \"affordable\" and \"good\"**\n- **Ask what's included.** Some charge a flat monthly fee, others a percentage of ad spend (often 10–20%, sometimes with a minimum). A low fee with weak strategy can cost more than a higher fee with good results.\n- **Ask for case studies in your industry,** with real numbers such as cost per lead, conversion rate, or ROAS, and how they changed over time.\n- **Ask who will run your account.** Will you work with a senior strategist or a junior executing tasks?\n- **Check reporting.** You should get regular, plain-English reports and clear access to your ad account. You should own the account, not the agency.\n- **Watch for red flags:** guaranteed results, long lock-in contracts, vague answers about targeting or conversion tracking, and pressure to spend more.\n\n**Before you hire, ask them:**\n1. How would you audit my conversion tracking and landing pages?\n2. What would you do in the first 30 days?\n3. How do you decide when to pause or change a campaign?\n4. Can I see a sample monthly report?\n\nIf you tell me your industry, monthly ad budget, and whether you mean Newcastle upon Tyne, Newcastle-under-Lyme, or Newcastle in Australia, I can help you write a shortlist checklist or a brief to send to agencies."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0625
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named Visionary Marketing (2 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 11 times when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Northern, Your Digi Team, Nerdwise."
+    }
+  ],
+  "cost_usd": 0.0342
+}

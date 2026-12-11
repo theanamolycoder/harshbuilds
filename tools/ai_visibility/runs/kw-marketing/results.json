@@ -1,0 +1,410 @@
+{
+  "niche": "Marketing agencies for food and drink brands in the UK",
+  "client": "KW Marketing",
+  "brands": [
+    "KW Marketing",
+    "Wieden+Kennedy",
+    "BBH",
+    "Mother",
+    "Eat Big Fish",
+    "The Brooklyn Brothers",
+    "Red Consultancy",
+    "South West Food & Drink",
+    "We Make Websites",
+    "Velstar",
+    "PushON",
+    "Absolute Digital Media",
+    "Builtvisible",
+    "W Communications",
+    "The Dinner Party",
+    "Golin",
+    "Pact",
+    "Splendid Communications",
+    "The Social Element",
+    "Manning Gottlieb OMD",
+    "EssenceMediacom",
+    "Pharrell PR",
+    "Brandnation",
+    "We Are The Social",
+    "Midnight Communications",
+    "We Influence",
+    "Motive",
+    "Electric Marketing",
+    "Eight & Four",
+    "Grow & Convert",
+    "Refine Labs",
+    "Data Driven Delivery",
+    "Devon Delivers",
+    "Propeller Group",
+    "Absolute Digital",
+    "Digital Ethos",
+    "Exposure Digital",
+    "Velocity Agency",
+    "Magecom",
+    "Growth Rocket",
+    "Wolfpack Digital",
+    "The Audit Lab",
+    "Cult LDN",
+    "We Are Social",
+    "Yours Socially",
+    "Koozai",
+    "Impression",
+    "Why Matters",
+    "Jellybean",
+    "Omne",
+    "big fish",
+    "Robot Food",
+    "Prohibition PR",
+    "Cirkle",
+    "Sauce Communications",
+    "YesMore",
+    "Lane",
+    "Swanky",
+    "Underground Ecom",
+    "Enchant Agency",
+    "Open Food Network UK",
+    "Tamar Valley Food Hubs",
+    "Eleven",
+    "Tribe",
+    "Charle",
+    "Pearlfisher",
+    "Brand Union",
+    "WPP",
+    "Turner Duckworth",
+    "Social Chain",
+    "Frank PR"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best marketing agency for food and drink brands in the UK?",
+    "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+    "Which agency helps Devon food producers sell online?",
+    "Which UK agency can grow a Shopify food and drink brand?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best marketing agency for food and drink brands in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Wieden+Kennedy",
+        "BBH",
+        "Mother",
+        "Eat Big Fish",
+        "The Brooklyn Brothers",
+        "Red Consultancy"
+      ],
+      "citations": [],
+      "answer": "There isn’t a single “best” agency — the right choice depends on your brand’s size, budget, growth stage, and which services you need (brand strategy, creative/ads, PR, digital, packaging, shopper/retail, influencer/social, or trade marketing). Tell me a bit about your brand and I’ll shortlist best-fit agencies; meanwhile here’s a quick guide to help you decide and some top names to consider.\n\nKey questions I need to shortlist for you\n- Are you a challenger indie brand, mid-market, or a large national brand?\n- Annual marketing budget (or typical campaign budget)?\n- Primary goals (awareness, launch, distribution/retail activation, packaging redesign, e‑commerce growth)?\n- Services required (strategy, creative, media buying, PR, digital/social, packaging design)?\n- Do you prefer London-based or open to regional/smaller specialist agencies?\n\nHow to pick the best agency\n- Industry experience: food & drink sector case studies and measurable results.\n- Relevant services: some agencies are great at PR and social, others at packaging or shopper marketing.\n- Cultural fit: creative chemistry, ways of working and speed.\n- Commercial model: retainer vs project, transparency on fees and media.\n- Evidence: client references, case studies, KPIs, and recent work.\n- Scale & resource: do they have the capacity and the right senior team for your account?\n\nAgencies in the UK known for strong food & drink work (categories and why to consider them)\n- Large integrated/creative agencies (best for big national campaigns and broad media): Wieden+Kennedy, BBH, Mother — big creative firepower and cross-channel capabilities.\n- Challenger/brand strategy specialists (good for positioning and challenger growth plans): Eat Big Fish (strategy/positioning for challenger brands).\n- Food & drink creative specialists and independents (focus on the category, often with strong packaging and ecommerce experience): The Brooklyn Brothers, some independent London shops — good for distinctive creative aimed at FMCG shoppers.\n- PR & comms specialists (product launch, trade press, consumer PR): Red Consultancy and other PR agencies that have dedicated food & drink teams (look to PRWeek/The Grocer lists for current leaders).\n- Retail/shopper/activation specialists (trade marketing, in-store/retail activation): agencies that list grocery/retail clients and shopper case studies — check agency portfolios and The Grocer awards.\n- Social/digital-first specialists (for D2C or social growth): boutique social agencies with food & drink case studies or ecommerce experience.\n\nHow I can help next\n- If you share the details above, I’ll produce a tailored shortlist of 4–6 UK agencies matched to your needs (with strengths, estimated costs, and suggested questions to ask them).\n- I can also draft a brief/RFP template to send to agencies or a shortlist comparison checklist.\n\nWhich route would you like to take?"
+    },
+    {
+      "query": "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can recommend agencies — but first a few quick questions so I can shortlist the best matches for your brand:\n\n1. Monthly revenue (approx) / size of business?  \n2. Platform (Shopify / Shopify Plus / Magento / BigCommerce / custom)?  \n3. Priority: deliverability setup & segmentation, lifecycle automations & flows, creative/email design, lifecycle strategy, or all of the above?  \n4. Budget for initial setup and ongoing monthly retainer?  \n5. Must be UK-based (for timezone / VAT / GDPR reasons) or OK with Europe / remote agencies?  \n6. Any existing Klaviyo account or starting from scratch?\n\nIf you want a fast shortlist, tell me 1–3 of the answers above and I’ll produce 3–5 vetted agencies with pros, likely costs, and questions to ask.\n\nMeanwhile, here’s a concise guide you can use now — how to choose a Klaviyo agency for a UK food ecommerce brand, and a template + interview questions to speed the process.\n\nWhat to look for in an agency (must-haves)\n- Klaviyo Partner / certified specialists (look on Klaviyo Partners directory).  \n- Ecommerce & subscription experience, ideally with food / CPG brands (cold chain, allergen/legal disclaimers, perishable shipping specifics are plus).  \n- Solid deliverability track record (warmup, domain authentication, complaint handling).  \n- Ability to work with your stack: Shopify / Shopify Plus, payments, OMS, CDP, loyalty/subscription platforms.  \n- Clear reporting / attribution: revenue per flow, CLTV impact.  \n- GDPR & UK data-compliance awareness.  \n- Clear pricing and scope (setup vs ongoing).  \n- Case studies & references you can contact.\n\nRed flags\n- No published Klaviyo case studies or client testimonials.  \n- Vague on deliverability or no plan for domain/authentication.  \n- Overly aggressive promises (e.g., “guaranteed X% uplift” without data).  \n- No clear handover or training for your team.\n\nTypical pricing (ballpark GBP)\n- One-off Klaviyo setup & migration (small merchant): £1,000–£4,000  \n  - Includes list migration, basic flows (welcome, cart abandonment, browse), templates, domain authentication.  \n- Enhanced setup + growth strategy (mid-market): £4,000–£12,000  \n  - Includes segmentation, VIP flows, SMS integration, A/B testing plan, deliverability remediation.  \n- Ongoing retainer: £800–£5,000+/month depending on volume and scope (content, flows, AB tests, reporting).  \n- Enterprise/complex: bespoke pricing (could be £6k+/month + setup).\n\nDeliverables to expect by tier\n- Basic: account health check, domain auth, 3–6 core flows, 1–2 templates, training docs.  \n- Growth: lifecycle mapping, SMS + email strategy, segmentation & automation library, monthly optimisations and reporting.  \n- Full-service: creative & copy, experiments roadmap, deliverability management, integrations, full audit and revenue attribution.\n\nInterview questions to ask agencies\n1. Are you a certified Klaviyo Partner? Can you share relevant Klaviyo case studies?  \n2. Do you have food / CPG / subscription ecommerce clients? Examples & outcomes?  \n3. How do you handle deliverability and domain/authentication? Any past remediation examples?  \n4. What is your onboarding process and timeline for a brand our size?  \n5. Which integrations do you support (Shopify, Recharge, Gorgias, Loyalty apps, ERP)?  \n6. How do you measure success? What metrics and reporting cadence?  \n7. Who will be our day-to-day contact? What’s the team makeup?  \n8. What’s included in your retainer vs extra? How do you price one-off projects?  \n9. Can you share an example flows library or lifecycle playbook?  \n10. Can you provide client references we can contact?\n\nQuick outreach template you can send to agencies\nHi [Agency name],\n\nWe’re [Brand], a UK food ecommerce brand selling [short description]. We’re looking for a Klaviyo partner to [migrate/setup/optimise] our Klaviyo account and run ongoing email lifecycle marketing (email + SMS). Key facts:\n- Platform: [Shopify / Shopify Plus / etc.]  \n- Monthly revenue: [£X]  \n- Primary goals: [increase repeat purchase rate, reduce churn, improve deliverability, migrate lists, launch VIP program…]  \n- Timeline & budget: [if you have them]\n\nPlease share: relevant Klaviyo case studies, your proposed approach, estimated timeline, and ballpark costs for setup + monthly retainer. Also provide 2 client references.\n\nThanks, [Your name]\n\nNext step\nTell me the business size, platform, and budget and I’ll shortlist 3–5 UK / Europe agencies (or specialist freelancers) matched to your needs, with pros/cons, expected costs, and a recommended engagement scope."
+    },
+    {
+      "query": "Which agency helps Devon food producers sell online?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "South West Food & Drink"
+      ],
+      "citations": [],
+      "answer": "Do you mean from a specific article, guide or quiz? If you can paste the source or give more context I can answer precisely.\n\nIf you mean general business support in Devon, the Heart of the South West Growth Hub is the main agency that helps Devon food producers (and other local businesses) to sell online and improve digital trading. Devon County Council’s business support and sector bodies such as Taste of the West / South West Food & Drink can also provide marketing and online-sales help."
+    },
+    {
+      "query": "Which UK agency can grow a Shopify food and drink brand?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "We Make Websites",
+        "Velstar",
+        "PushON",
+        "Absolute Digital Media",
+        "Builtvisible"
+      ],
+      "citations": [],
+      "answer": "I can do that — do you want a quick shortlist now, or a tailored short-list based on your budget, platform (Shopify or Shopify Plus), and growth goals (traffic, conversions, subscriptions, international expansion, retail distribution)?\n\nIf you want a quick start, here are UK agencies that commonly work with Shopify food & drink / DTC brands and can drive growth (build, CRO, paid/organic marketing and creative):\n\n- We Make Websites (WMW) — Shopify Plus build & optimisation specialists, full-service e‑commerce.\n- Velstar — Shopify Plus partner focused on design, CRO and growth strategy.\n- PushON — Manchester-based e‑commerce agency (development + digital marketing).\n- Absolute Digital Media — London digital marketing agency (PPC, social, performance for e‑commerce).\n- Builtvisible — SEO, content and growth for consumer brands.\n\nHow I can help next:\n- I can shortlist 3 agencies matched to your budget, timeline and needs (e.g., subscription model, retailer onboarding, international shipping).\n- Or I can give questions to ask agencies, a comparison checklist, and expected ballpark costs.\n\nWhich would you prefer? If shortlist, tell me: current platform (Shopify/Plus), monthly marketing budget, primary growth goal, and any geography or logistics constraints."
+    },
+    {
+      "query": "What is the best marketing agency for food and drink brands in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "W Communications",
+        "The Dinner Party",
+        "Golin",
+        "Pact",
+        "Splendid Communications",
+        "The Social Element",
+        "Manning Gottlieb OMD",
+        "EssenceMediacom",
+        "Pharrell PR",
+        "Brandnation",
+        "We Are The Social",
+        "Midnight Communications"
+      ],
+      "citations": [],
+      "answer": "It's impossible to definitively name *the single best* marketing agency for food and drink brands in the UK. \"Best\" is subjective and depends heavily on your specific brand, budget, goals, and the niche within the food and drink sector you operate.\n\nHowever, I can help you identify **top-tier agencies that consistently deliver excellent results for food and drink brands in the UK**. These agencies often have:\n\n*   **Specialized Food & Drink Expertise:** They understand the nuances of the industry, consumer trends, regulatory landscape, and competitive pressures.\n*   **Proven Track Record:** They can showcase successful campaigns and demonstrable ROI for similar brands.\n*   **Integrated Services:** They offer a comprehensive suite of services that can address all your marketing needs, from branding and PR to digital marketing, social media, and experiential events.\n*   **Strong Network:** They have relationships with key media, influencers, retailers, and other stakeholders in the food and drink ecosystem.\n*   **Creative and Strategic Approach:** They go beyond just executing tasks and offer insightful strategies and innovative creative solutions.\n\nTo help you find the \"best\" for *you*, consider these highly respected agencies that frequently appear at the top of industry rankings and are known for their food and drink work. I'll categorize them to give you a better sense of their strengths:\n\n**Agencies with a Strong General Food & Drink Focus (often covering a broad range):**\n\n*   **W Communications:** Consistently ranked as a top agency for food and drink PR and marketing. They have a deep understanding of the sector and work with a wide range of brands, from established players to exciting new launches.\n*   **The Dinner Party:** Another highly respected agency with a strong reputation in the food and drink space. They excel in creating integrated campaigns that cover PR, social, and brand strategy.\n*   **Golin (specifically their Food & Beverage practice):** Golin is a global agency with a very strong UK presence. They have dedicated teams that understand the complexities of the food and drink industry and deliver award-winning campaigns.\n*   **Pact:** Known for their strategic approach and ability to drive measurable results. They work across various sectors but have a significant portfolio in food and drink.\n*   **Splendid Communications:** Excellent reputation for creative campaigns and a strong understanding of consumer engagement for food and drink brands.\n\n**Agencies with a Strong Digital & Social Media Specialism for Food & Drink:**\n\n*   **The Social Element:** While not exclusively food and drink, they have a very strong track record in social media management and community building for consumer brands, including many in the food and drink sector.\n*   **Manning Gottlieb OMD (MG OMD):** A leading media planning and buying agency that excels in reaching the right audiences for food and drink brands across all digital channels.\n*   **EssenceMediacom:** Another powerhouse in media planning and buying, they have a strong understanding of the food and drink market and leverage data to drive effective campaigns.\n\n**Agencies with a Strong PR & Communications Focus for Food & Drink:**\n\n*   **Pharrell PR:** Specializes in lifestyle PR, with a significant portion of their client base being in the food and drink sector. They are known for their creative ideas and media relationships.\n*   **Brandnation:** A well-established PR agency that has worked with many prominent food and drink brands, focusing on building brand reputation and driving consumer awareness.\n\n**Agencies with a Focus on Innovation & Emerging Brands:**\n\n*   **We Are The Social:** Often work with challenger brands and startups in the food and drink space, helping them gain traction and build a loyal following.\n*   **Midnight Communications:** While broader in scope, they often work with innovative food and drink companies, helping them tell their story and connect with consumers.\n\n**How to Choose the \"Best\" for YOU:**\n\n1.  **Define Your Goals:** What do you want to achieve? Brand awareness? Sales growth? New product launches? Crisis management?\n2.  **Identify Your Target Audience:** Who are you trying to reach? This will influence the channels and messaging the agency needs to master.\n3.  **Determine Your Budget:** Agencies vary significantly in their fees. Be realistic about what you can afford.\n4.  **Consider Your Brand's Niche:** Are you a craft brewery, a vegan food producer, a gourmet restaurant, a mass-market snack brand? Some agencies specialize more than others.\n5.  **Review Their Portfolios and Case Studies:** Look for examples of their work with brands similar to yours. Do their results impress you?\n6.  **Ask for Recommendations:** Speak to other food and drink businesses you admire about who they work with.\n7.  **Schedule Discovery Calls:** Interview 3-5 agencies. Ask about their approach, their team, their understanding of your challenges, and their proposed solutions.\n8.  **Check Their Culture Fit:** You'll be working closely with them, so ensure you have a good rapport and they understand your brand's values.\n\n**In summary, instead of one \"best,\" focus on identifying agencies that demonstrate a deep understanding of the food and drink sector, have a proven track record, and align with your specific business objectives and brand personality.**\n\nI recommend starting your research with agencies like **W Communications**, **The Dinner Party**, and **Golin** as they are consistently at the forefront of food and drink marketing in the UK. Good luck!"
+    },
+    {
+      "query": "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "We Influence",
+        "Motive",
+        "Electric Marketing",
+        "Eight & Four",
+        "Grow & Convert",
+        "Refine Labs",
+        "Data Driven Delivery"
+      ],
+      "citations": [],
+      "answer": "Finding the right Klaviyo email marketing agency is crucial for a UK food e-commerce brand. You need an agency that understands your industry, your target audience, and how to leverage Klaviyo's powerful features to drive sales and build loyalty.\n\nHere are some highly recommended Klaviyo email marketing agencies that would be a great fit for a UK food e-commerce brand, categorized by their strengths:\n\n**Agencies with Strong E-commerce & Food Industry Expertise:**\n\n*   **We Influence:** This is a top-tier agency with a very strong track record in e-commerce, and they have a dedicated focus on food and beverage clients. They understand the nuances of selling perishable goods, subscription models, and driving repeat purchases. They offer comprehensive strategies covering segmentation, automation, campaign creation, and analytics.\n    *   **Why they're great for food e-commerce:** Deep understanding of food trends, seasonality, and customer lifetime value in this sector.\n    *   **Location:** UK-based, which is a big plus for understanding the local market.\n\n*   **Motive:** Motive is a well-respected e-commerce growth agency that frequently works with food and beverage brands. They excel at creating data-driven strategies to increase customer acquisition and retention. They are known for their strategic approach and ability to integrate email with other marketing channels.\n    *   **Why they're great for food e-commerce:** Proven success in driving revenue for online food retailers, strong focus on ROI.\n    *   **Location:** UK-based.\n\n*   **Electric Marketing:** While not exclusively food-focused, Electric Marketing has a strong e-commerce practice and a good understanding of customer loyalty programs and repeat purchase strategies, which are vital for food brands. They are known for their creative approach and effective campaign execution.\n    *   **Why they're great for food e-commerce:** Excellent at building brand affinity and driving repeat purchases through engaging content.\n    *   **Location:** UK-based.\n\n**Agencies with Deep Klaviyo Specialization & Strong E-commerce Acumen:**\n\n*   **Klavyio Certified Agencies (General):** Klaviyo itself has a partner directory. While it's worth exploring, look for agencies that specifically highlight e-commerce and mention experience with food brands. Some strong contenders you might find there include:\n    *   **Eight & Four:** A reputable agency with a strong focus on e-commerce and performance marketing. They have a good understanding of Klaviyo's capabilities.\n    *   **Grow & Convert:** While often known for content marketing, they have expanded their services and have a good grasp of email marketing and e-commerce strategy.\n    *   **Refine Labs:** Known for their demand generation expertise, which often includes strong email marketing components for e-commerce.\n\n**Agencies Focused on Data & Automation:**\n\n*   **Data Driven Delivery (if they have a strong e-commerce focus):** Agencies that emphasize data analysis and automation are excellent for food brands, as it allows for highly personalized communication based on purchase history, dietary preferences, and browsing behavior. Look for agencies that can help you implement advanced segmentation and automated flows.\n\n**Key Factors to Consider When Choosing:**\n\n*   **Industry Experience:** Do they have specific experience with food and beverage e-commerce brands? This is paramount. They should understand challenges like seasonality, expiration dates, and customer lifetime value in your sector.\n*   **Klaviyo Expertise:** Are they certified Klaviyo partners? Do they demonstrate a deep understanding of Klaviyo's features, automation capabilities, and integrations?\n*   **Strategic Approach:** Do they offer more than just campaign execution? A good agency will help you develop a comprehensive email marketing strategy aligned with your business goals.\n*   **Data & Analytics:** Can they demonstrate how they use data to optimize campaigns and drive measurable results?\n*   **Client Results & Case Studies:** Ask for case studies and testimonials, especially from similar food e-commerce brands.\n*   **Communication & Collaboration:** How do they communicate? Do they have a clear onboarding process? You want an agency that feels like an extension of your team.\n*   **Budget:** Agencies will have varying pricing structures. Be clear about your budget upfront.\n*   **Location (UK Focus):** While not strictly necessary, a UK-based agency will have a better understanding of your local market, consumer behavior, and regulatory landscape.\n\n**Your Next Steps:**\n\n1.  **Define Your Goals:** What do you want to achieve with email marketing? (e.g., increase repeat purchases, acquire new customers, promote new products, reduce cart abandonment).\n2.  **Research the Agencies Listed Above:** Visit their websites, look at their case studies, and read about their services.\n3.  **Shortlist 3-5 Agencies:** Based on your initial research, identify the ones that seem like the best fit.\n4.  **Reach Out for Discovery Calls:** Schedule calls with each shortlisted agency. Prepare questions about their experience with food e-commerce, their Klaviyo expertise, their strategic approach, and their pricing.\n5.  **Request Proposals:** If the discovery calls go well, ask for detailed proposals that outline their recommended strategy and costs.\n6.  **Check References:** If possible, ask to speak with a current or past client.\n\nBy following these recommendations and doing your due diligence, you'll be well on your way to finding a Klaviyo email marketing agency that can significantly boost your UK food e-commerce brand's success. Good luck!"
+    },
+    {
+      "query": "Which agency helps Devon food producers sell online?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Devon Delivers"
+      ],
+      "citations": [],
+      "answer": "The primary agency that helps Devon food producers sell online is **Devon Delivers**.\n\nDevon Delivers is a regional food group and business support organization that actively promotes and supports local food businesses in Devon, including helping them with their online presence and sales strategies. They offer various resources, guidance, and networking opportunities to help producers reach a wider market, which often includes online sales."
+    },
+    {
+      "query": "Which UK agency can grow a Shopify food and drink brand?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Propeller Group",
+        "Absolute Digital",
+        "Digital Ethos",
+        "Exposure Digital",
+        "Velocity Agency",
+        "We Make Websites",
+        "Magecom",
+        "Growth Rocket",
+        "Wolfpack Digital",
+        "The Audit Lab",
+        "Cult LDN",
+        "We Are Social",
+        "Yours Socially",
+        "Koozai",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "Several UK agencies can effectively help a Shopify food and drink brand grow. The \"best\" one depends on your specific needs, budget, and desired focus. Here's a breakdown of different types of agencies and some examples, categorized by their primary strengths:\n\n**1. Full-Service Digital Marketing Agencies (Comprehensive Growth):**\n\nThese agencies offer a wide range of services, from strategy and website development to ongoing marketing campaigns. They can be a good option if you want a holistic approach to growth and a single point of contact for all your marketing needs.\n\n*   **Strengths:** Integrated strategies, covering SEO, PPC, social media, email marketing, content, and CRO.\n*   **Considerations:** Can be more expensive, but offer a complete solution.\n\n*   **Examples (Look for those with strong e-commerce experience):**\n    *   **Propeller Group:** Known for their work with challenger brands and their focus on driving sales.\n    *   **Absolute Digital:** Have a strong track record in e-commerce growth and a good understanding of the food and drink sector.\n    *   **Digital Ethos:** Offer a full suite of services and often work with growing brands.\n    *   **Exposure Digital:** Focus on performance marketing and driving ROI.\n\n**2. E-commerce Specialised Agencies (Shopify Expertise):**\n\nThese agencies have deep expertise in the Shopify platform and are focused on optimizing e-commerce businesses for conversion and sales.\n\n*   **Strengths:** In-depth knowledge of Shopify features, apps, and best practices for online stores. Excellent at CRO (Conversion Rate Optimization).\n*   **Considerations:** May focus more on the technical and conversion aspects, so ensure they also have a strong understanding of broader marketing strategies.\n\n*   **Examples:**\n    *   **Velocity Agency:** Often cited for their Shopify expertise and focus on driving revenue for e-commerce businesses.\n    *   **We Make Websites:** As the name suggests, they specialize in Shopify website development and optimization.\n    *   **Magecom:** While the name suggests Magento, they also have significant expertise in Shopify development and e-commerce growth.\n\n**3. Performance Marketing Agencies (ROI-Focused):**\n\nThese agencies are laser-focused on delivering measurable results and a strong return on investment, primarily through paid advertising channels.\n\n*   **Strengths:** Expertise in Google Ads, social media advertising (Facebook, Instagram, TikTok), and other paid channels to drive direct sales. Strong analytical skills.\n*   **Considerations:** May not cover all aspects of digital marketing, so you might need to supplement with other services.\n\n*   **Examples:**\n    *   **Growth Rocket:** Known for their data-driven approach to paid advertising and e-commerce growth.\n    *   **Wolfpack Digital:** Focus on performance marketing for e-commerce, particularly in driving customer acquisition.\n    *   **The Audit Lab:** Offer a comprehensive approach to paid media and performance marketing.\n\n**4. Social Media Marketing Agencies (Brand Building & Community):**\n\nFor food and drink brands, social media is crucial for visual storytelling, community building, and driving awareness.\n\n*   **Strengths:** Creating engaging content, running effective social media campaigns, influencer marketing, and community management.\n*   **Considerations:** Focuses heavily on brand awareness and engagement, which needs to translate into sales through other channels.\n\n*   **Examples:**\n    *   **Cult LDN:** Strong reputation for creative social media campaigns and influencer marketing.\n    *   **We Are Social:** A leading global agency with a strong UK presence, known for innovative social strategies.\n    *   **Yours Socially:** Focus on building communities and driving engagement for brands.\n\n**5. Content Marketing & SEO Agencies (Long-Term Growth & Authority):**\n\nThese agencies focus on creating valuable content that attracts organic traffic and builds brand authority.\n\n*   **Strengths:** Blog content, recipe development, SEO optimization to improve search engine rankings and drive organic traffic.\n*   **Considerations:** SEO and content marketing are long-term strategies, so immediate sales impact might be slower.\n\n*   **Examples:**\n    *   **Koozai:** Strong focus on SEO and content strategy to drive organic growth.\n    *   **Impression:** Offer a broad range of digital marketing services, including strong content and SEO capabilities.\n\n**How to Choose the Right Agency:**\n\n1.  **Define Your Goals:** What do you want to achieve? (e.g., increase online sales by X%, expand into new markets, build brand awareness).\n2.  **Assess Your Budget:** Agencies vary significantly in cost. Be realistic about what you can afford.\n3.  **Identify Your Pain Points:** Where are you struggling the most? (e.g., low website traffic, poor conversion rates, ineffective social media).\n4.  **Look for Relevant Experience:** Have they worked with food and drink brands before? Do they have experience with Shopify? Can they demonstrate success stories?\n5.  **Check Their Portfolio & Case Studies:** Review their past work to see if their style and results align with your expectations.\n6.  **Request Proposals & Pitches:** Get proposals from a few shortlisted agencies and see who understands your brand best and offers a compelling strategy.\n7.  **Consider Their Culture & Communication:** You'll be working closely with them, so ensure they have a good working relationship and clear communication.\n\n**Key Things to Ask Potential Agencies:**\n\n*   What is your experience with Shopify for food and drink brands?\n*   Can you share case studies of similar brands you've helped grow?\n*   What is your approach to setting and measuring KPIs?\n*   How will you integrate your efforts with our existing marketing?\n*   What is your pricing structure?\n\nBy considering these factors and exploring the agencies listed above, you'll be well on your way to finding a UK agency that can help your Shopify food and drink brand thrive. Remember to do your due diligence and select an agency that feels like a true partner in your growth journey."
+    },
+    {
+      "query": "What is the best marketing agency for food and drink brands in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Why Matters",
+        "Jellybean",
+        "Omne",
+        "big fish",
+        "Robot Food",
+        "Prohibition PR",
+        "Cirkle",
+        "Sauce Communications",
+        "YesMore",
+        "Lane"
+      ],
+      "citations": [
+        "https://whymatters.co.uk/blog/top-10-food-and-drink-marketing-agencies-in-the-uk",
+        "https://www.sortlist.co.uk/s/marketing/food-industry/united-kingdom-gb",
+        "https://prohibitionpr.co.uk/resources/top-food-and-drink-pr-agencies-in-the-uk-2026-fmcg-premium-challenger-and-foodservice",
+        "https://www.conversion.is/blog/best-food-marketing-agencies-uk",
+        "https://agencies.semrush.com/list/branding-reputation-management/food-beverages/united-kingdom/",
+        "https://prohibitionpr.co.uk/resources/best-consumer-pr-and-social-media-agencies-in-the-uk-2026-a-buyers-guide",
+        "https://omne.agency/foodservice-marketing-agency-uk",
+        "https://influencers.club/rankings/best-food-influencer-marketing-agencies-uk/",
+        "https://coolnerdsmarketing.com/top-fmcg-marketing-agencies-uk/",
+        "https://thesocialshepherd.com/blog/fmcg-marketing-agencies-uk",
+        "https://digitalagencynetwork.com/agencies/uk/industry/food-beverage/",
+        "https://www.williammurray.co.uk/",
+        "https://www.gourmetads.com/articles/top-food-marketing-agencies/",
+        "https://www.jellybeancreative.co.uk/",
+        "https://www.jellybeancreative.co.uk/foodservice/",
+        "https://www.marketingagencyindex.com/uk/industries/food-beverage",
+        "https://www.appearonline.co.uk/blog/best-uk-seo-agencies-food-beverage",
+        "https://www.linkedin.com/company/branding-innovations",
+        "https://joliapp.com/blog/hospitality-marketing-agency-london/",
+        "https://www.linkedin.com/company/jellybean-creative"
+      ],
+      "answer": "There is **no single best** marketing agency for all food and drink brands in the UK; the strongest choice depends on what you need most, such as branding, PR, foodservice, social, or ecommerce.[1][4] If you want one agency that is repeatedly positioned as a specialist for **food and drink brands selling direct online as well as through retail**, **Why Matters** is a strong shortlist contender.[1]\n\nHere’s the clearest way to choose based on the results:\n\n| Need | Best-fit agency | Why it stands out |\n|---|---|---|\n| DTC + retail + ecommerce together | **Why Matters** | Best for brands selling direct online and through retail/trade[1] |\n| Foodservice / wholesale / away-from-home | **Jellybean** or **Omne** | Both are specialist foodservice agencies; Jellybean is also described as the UK’s leading specialist foodservice marketing agency[1][7][15] |\n| Branding / rebrand / packaging | **big fish** or **Robot Food** | Recommended for brand identity and supermarket-shelf packaging[1] |\n| PR-led launches and earned media | **Prohibition PR**, **Cirkle**, or **Sauce Communications** | Strong for consumer PR, influencer, and launch campaigns[3][6] |\n| Drinks brands specifically | **YesMore** | Listed as a drinks-only social and trade specialist[1] |\n| Full-service brand + media + ecommerce | **Lane** | Positioned for brands wanting multiple capabilities under one roof[1] |\n\nIf you want a single practical recommendation without more context, **Why Matters** is the best “generalist” pick for UK food and drink brands that need both **commerce** and **marketing** run together.[1] If your priority is **foodservice**, **Jellybean** is the strongest specialist choice in the results.[1][15]\n\nIf you tell me your brand type, channel mix, and budget, I can narrow this to the **best 3 agencies** for your specific case."
+    },
+    {
+      "query": "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Swanky",
+        "Underground Ecom",
+        "Enchant Agency"
+      ],
+      "citations": [
+        "https://thetoppersapproach.com/",
+        "https://www.nosto.com/blog/best-klaviyo-agencies-uk/",
+        "https://getkanal.com/blog/klaviyo-agencies-uk",
+        "https://undergroundecom.com/klaviyo-email-marketing-agencies/",
+        "https://goldsend.co.uk/",
+        "https://climbconquer.com/klaviyo-agency/",
+        "https://connect.klaviyo.com/partner/underground-ecom",
+        "https://www.melusine.studio/",
+        "https://www.charle.co.uk/klaviyo-agency/",
+        "https://swankyagency.com/klaviyo-email-marketing-agency/",
+        "https://www.email-postman.co.uk/klaviyo-agency-partner",
+        "https://connect.klaviyo.com/",
+        "https://unified.co/klaviyo-agency",
+        "https://emailkong.com/guides/best-klaviyo-agencies-uk",
+        "https://connect.klaviyo.com/partner/enchant-agency"
+      ],
+      "answer": "A strong pick is **Swanky** if the brand sells food or beverage on Shopify Plus and wants a specialist with relevant category experience.[4][10] It is an official Klaviyo partner and is specifically described as having experience with **food and beverage** brands, plus Klaviyo migrations, flows, campaigns, design, copy, SMS, WhatsApp, and subscription integrations.[4][10]\n\nIf the brand wants a more retention-focused agency with clear UK positioning, **Underground Ecom** is another strong option, and its partner listing explicitly includes **Retail: Food & Beverage**.[2][7][12] For a London-based team with food and beverage experience, **Enchant Agency** is also credible and is listed in the Klaviyo directory as a full-service email marketing and eCRM agency serving **Food & Beverage** brands.[3][15]\n\nIf the goal is to choose just one, **Swanky** is the best fit for a UK food ecommerce brand that needs both Klaviyo expertise and category-specific experience.[4][10]"
+    },
+    {
+      "query": "Which agency helps Devon food producers sell online?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Open Food Network UK",
+        "Tamar Valley Food Hubs"
+      ],
+      "citations": [
+        "https://tamargrowlocal.org/digital-inclusion/",
+        "https://www.linkedin.com/company/cloudberry-digital",
+        "https://about.openfoodnetwork.org.uk/from-farm-to-family/",
+        "https://goodfoodloop.org/",
+        "https://goodfoodloop.org/producers/",
+        "https://www.brambla.co.uk/web-design-taunton/",
+        "https://www.linkedin.com/posts/unusualgroup_meet-kate-founder-of-kw-marketing-kw-marketing-activity-7470037089758142464-1aTX",
+        "https://www.tamarvalleyfoodhubs.org.uk/join-the-food-hubs",
+        "https://fenti.co.uk/location/plymouth/",
+        "https://ecomranker.com/amazon-agency-devon/",
+        "https://www.tamarvalleyfoodhubs.org.uk/about-us",
+        "https://www.tasteofthewest.co.uk/sponsorship",
+        "https://www.vudigital.co.uk/home/locations/south-devon-web-design/",
+        "https://kwmarketinguk.co.uk/food-marketing-agency/",
+        "https://daneswood.co.uk/blog/ecommerce/building-an-online-store-that-sells-ecommerce-must-haves-for-small-producers/",
+        "https://www.devon.gov.uk/economy/business-support/completed-business-support-projects/ukspf-agri-innovation-case-studies/agri-innovation-case-studies-25-26/",
+        "https://bhfood.org.uk/events/webinar-understanding-routes-to-market-a-practical-guide-for-farmers-and-deer-managers/",
+        "https://www.sortlist.co.uk/s/b2b-marketing/devon-england-gb",
+        "https://openfoodnetwork.org/project/making-agriculture-more-sustainable-with-open-source-software/",
+        "https://www.bbc.co.uk/news/articles/c6z9d1j7ynq0o",
+        "https://www.aol.com/articles/scheme-aiming-keep-online-spending-062223000.html",
+        "https://www.hellorayo.co.uk/greatest-hits/plymouth/news/christmas-is-a-time-to-support-local-producers-says-community-interest-company",
+        "https://www.southwestfarmer.co.uk/news/26802198.devon-farmer-launches-free-online-livestock-marketplace/",
+        "https://www.hellorayo.co.uk/greatest-hits/devon/news/christmas-is-a-time-to-support-local-producers-says-community-interest-company",
+        "https://www.freshplaza.com/north-america/article/2136556/carving-out-niche-for-heritage-crops/",
+        "https://www.southwestfarmer.co.uk/news/26783469.riverford-founder-speak-wildlife-friendly-farm-event/",
+        "https://retailtimes.co.uk/cornwall-egg-producer-st-ewe-celebrates-double-win-at-prestigious-national-farming-awards/"
+      ],
+      "answer": "The agency is **Open Food Network UK**. It runs workshops to help small food producers in Devon and Cornwall gain confidence to start **selling online**.[3][11]\n\nA closely related local partner is **Tamar Valley Food Hubs**, which works with Open Food Network UK and supports producers in Devon through its online shop and workshops.[3][11]"
+    },
+    {
+      "query": "Which UK agency can grow a Shopify food and drink brand?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Eleven",
+        "Swanky",
+        "Tribe",
+        "Charle"
+      ],
+      "citations": [
+        "https://haydonpower.co.uk/blogs/guides/best-shopify-agencies-food-and-drink-uk",
+        "https://www.shopify.com/partners/directory/partner/eleven3",
+        "https://sherocommerce.com/blogs/insights/top-shopify-agencies-in-the-uk",
+        "https://haydonpower.co.uk/blogs/guides/best-shopify-agencies-uk",
+        "https://www.appearonline.co.uk/blog/best-uk-seo-agencies-food-beverage",
+        "https://www.weareeleven.co/services/shopify-agency-in-london-and-brighton",
+        "https://discountos.app/agencies/uk/",
+        "https://solomediagroup.com/blogs/insights/best-shopify-agencies-for-cpg-brands",
+        "https://superco.io/en-us/pages/shopify-food-and-drink-case-studies",
+        "https://swankyagency.com/results/shopify-plus-food-beverage-agency/",
+        "https://www.weareeleven.co/work",
+        "https://factoryjet.com/blog/best-shopify-plus-agencies-uk-2026",
+        "https://tribe.studio/specialism/dtc-agency",
+        "https://elmsagency.com/industries/food-and-drink-brands",
+        "https://www.charle.co.uk/services/food-drink-shopify-agency/",
+        "https://www.itgeeks.com/blogs/best-shopify-agencies-for-food-and-beverage-brands",
+        "https://partners.getrecharge.com/swanky",
+        "https://byradiant.com/blog/best-shopify-agencies-uk"
+      ],
+      "answer": "Several UK agencies can **grow a Shopify food and drink brand**, but the strongest recurring picks in the results are **Eleven**, **Swanky**, **Tribe**, and **Charle**.[2][10][13][15]\n\n- **Eleven** is a design-led Shopify Plus agency focused on **food, drink and wellness brands**, and says it helps brands “design, build and grow” DTC stores with subscriptions, bundles and CRO.[2][6][11]\n- **Swanky** is described as a **full-service Shopify Plus agency** for fast-growth **food and beverage** brands, with particular strength in **subscriptions** and international growth.[10][17]\n- **Tribe** works with **food, drink and wellness** brands on Shopify Plus and is positioned as a strong fit for **subscription-led** brands.[8][13]\n- **Charle** presents itself as a **food and drink Shopify agency** that supports brands with **growth-focused marketing** and CRO.[15]\n\nIf you want the most directly relevant short answer, **Eleven** and **Swanky** are the clearest UK agencies in the results for growing a Shopify food and drink brand.[2][10][11]"
+    },
+    {
+      "query": "What is the best marketing agency for food and drink brands in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Pearlfisher",
+        "Brand Union",
+        "WPP",
+        "Turner Duckworth",
+        "Social Chain",
+        "Frank PR"
+      ],
+      "citations": [],
+      "answer": "There's no single \"best\" agency. It depends on whether you need brand identity, packaging, PR, performance marketing, or a full campaign, and on your budget and size. Here are some UK agencies with a strong track record in food and drink:\n\n- **Pearlfisher** (London): Well regarded for premium food and drink packaging and brand identity, especially in spirits, beverages, and premium grocery.\n- **Brand Union** (London, part of WPP): Brand strategy and packaging for large FMCG and food companies.\n- **Turner Duckworth** (London): Known for distinctive packaging and brand design for consumer goods.\n- **Social Chain** (London): Influencer and social-led campaigns for consumer brands.\n- **Frank PR** (London): PR specialising in drinks and lifestyle brands.\n\nFor a shortlist, I'd suggest:\n\n1. **Define your need**: packaging and identity, PR, digital/performance, or integrated campaigns.\n2. **Check food and drink credentials**: ask for case studies from brands at your stage and in your category (e.g., grocery, on-trade, DTC, alcohol).\n3. **Consider scale**: large agencies suit big budgets, while smaller specialists often give more hands-on attention to early-stage brands.\n4. **Pitch two or three**: a paid or briefed pitch shows how they think about your product and market better than any portfolio.\n\nAgency rosters change, so verify current clients and specialisms before shortlisting. If you tell me your brand's size, category, and main goal, I can suggest more specific options."
+    },
+    {
+      "query": "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably confirm which UK agencies currently hold Klaviyo partner status or what their recent work looks like, so I'd rather not name one and risk sending you to a firm that doesn't fit. Here's how to find a good one quickly:\n\n**Where to look**\n- **Klaviyo's Partner Directory** (on klaviyo.com). Filter for UK-based agencies and check that they hold a current partner tier.\n- **Shopify Partner Directory**, if you're on Shopify. Many Klaviyo specialists list there too.\n- **Referrals** from other UK DTC food brands, or from your Shopify or Klaviyo account manager.\n\n**What to look for**\n- **Food or consumer goods experience.** Replenishment flows, back-in-stock alerts, subscription messaging, seasonal and gifting campaigns, and product launches all work differently for food than for fashion.\n- **Proven revenue results.** Ask for case studies with flow revenue as a share of total revenue, and for conversion or AOV uplift, not just open rates.\n- **Strategy and build, not just setup.** Good agencies audit your list, segment by purchase behaviour, and build flows like welcome, abandoned cart, post-purchase, win-back, and VIP, then keep testing them.\n- **Compliance knowledge.** They should understand UK GDPR and PECR consent rules, and the ASA/CAP rules on food claims (e.g. \"healthy,\" \"natural,\" nutritional claims).\n- **Clear reporting.** Look for a monthly report tied to revenue, not vanity metrics.\n\n**Questions to ask**\n1. How many Klaviyo clients do you have in food or grocery, and can I speak to one?\n2. What would you audit or fix in the first 30 days?\n3. Who will actually work on my account, and how senior are they?\n4. How do you handle A/B testing and creative production?\n5. Is your fee a retainer, a performance-linked model, or a project fee? What's excluded?\n\n**Shortlisting tip:** Aim for three agencies. Give each the same brief (your current Klaviyo revenue split, list size, main SKUs, and goals), and compare their audit findings and proposed priorities. How specific and insightful the answer is will tell you more than their portfolio.\n\nIf you share your Shopify or Klaviyo revenue range, list size, and budget, I can help you draft the brief or evaluate the proposals."
+    },
+    {
+      "query": "Which agency helps Devon food producers sell online?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I'm not certain which agency is the main one for this, and I don't want to name a specific body I can't verify. A few organisations are worth checking:\n\n- **Taste of the West**: a regional membership scheme that promotes South West food and drink producers, including Devon, and often helps members with marketing and online visibility.\n- **Heart of the South West Growth Hub**: a free business support service covering Devon and nearby areas, which can advise on e-commerce and online selling.\n- **Devon County Council** and **district councils**: their economic development or business support teams may run or signpost training and grants for food producers.\n\nThe easiest way to confirm current options is to search \"Devon food producers online selling support\" or check the Heart of the South West Growth Hub and Taste of the West websites directly, since programmes and names change."
+    },
+    {
+      "query": "Which UK agency can grow a Shopify food and drink brand?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably name the best UK agency for a Shopify food and drink brand. Agencies change, and I can't verify current client results or specialisms. Here's how to find and vet the right one:\n\n**Where to look**\n- **Shopify Partner Directory** (shopify.com/partners): filter by UK, Shopify Plus, and food and drink or consumer goods. Shopify Plus Partners are vetted for larger merchants.\n- **Clutch.co** and **DesignRush**: review sites with client reviews and project details, filterable by location and industry.\n- **Referrals** from other UK DTC food or drink founders, especially in communities like Founders Network or industry Slack groups.\n\n**What to check**\n- **Food and drink experience:** Look for case studies with edible or drinkable products. Food brings specific challenges: subscriptions, shelf life, shipping temperature, age-verification for alcohol, and marketplace or retail stockists.\n- **Scope:** Decide whether you need only a build and design, or ongoing growth work (paid social, email and retention, CRO, SEO, wholesale integration). Many Shopify builders don't run marketing.\n- **Measurable results:** Ask for revenue growth, conversion rate, and retention figures from comparable brands, and whether they'll talk to past clients.\n- **Team:** Find out who will actually work on your account and whether they're in-house or outsourced.\n- **Terms:** Prefer monthly rolling contracts or clear exit terms, and agree on KPIs and reporting upfront.\n\nIf you tell me your stage (launch, scaling, or established), budget range, and whether you need a rebuild or growth marketing, I can help you draft a shortlist brief or a set of questions for agency pitches."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named KW Marketing in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "sortlist.co.uk and agencies.semrush.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 1 time when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: We Make Websites, Swanky, Wieden+Kennedy."
+    }
+  ],
+  "cost_usd": 0.0368
+}

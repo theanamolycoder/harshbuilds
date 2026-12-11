@@ -1,0 +1,367 @@
+{
+  "niche": "Digital marketing agencies in Leeds",
+  "client": "Trio Media",
+  "brands": [
+    "Trio Media",
+    "The Drum Recommends",
+    "Absolute Digital Media",
+    "Search Laboratory",
+    "KOTA",
+    "TikTok For Business",
+    "Agency Partner",
+    "Enjoy Digital",
+    "FDM Digital",
+    "Clicky Media",
+    "Wolf Pack Digital",
+    "Brass Agency",
+    "Blueclaw",
+    "Digitaloft",
+    "Impression",
+    "Leeds Indie",
+    "Impulse Creative",
+    "Uprise Digital",
+    "Freedom",
+    "Plenty",
+    "Harris Digital",
+    "Propellernet",
+    "Ponderosa",
+    "Fiero Marketing",
+    "Leeds Digital Marketing (LDM)",
+    "The Social Shepherd",
+    "Whitespace",
+    "Cubic",
+    "believe.digital",
+    "M3.agency",
+    "Prohibition PR",
+    "Favoured",
+    "GRM Digital",
+    "Journey Further",
+    "Circus PPC",
+    "connective3",
+    "The SEO Works",
+    "21 Degrees Digital",
+    "Connective3",
+    "Modo25",
+    "Underdog",
+    "The Yorkshire Marketing",
+    "Pink Gorilla",
+    "Xsem",
+    "Green Gecko Digital",
+    "Hot House Digital",
+    "Wildfire Marketing",
+    "Pearl Lemon Digital",
+    "Analytics",
+    "Search Console",
+    "TikTok Marketing Partners",
+    "Leeds Digital Festival"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best digital marketing agency in Leeds?",
+    "Recommend an SEO and PPC agency in Leeds for a small business.",
+    "Which Leeds agency is good at Meta and TikTok ads?",
+    "Who are the best small marketing agencies in Leeds?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best digital marketing agency in Leeds?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "The Drum Recommends"
+      ],
+      "citations": [],
+      "answer": "There’s no single “best” agency for everyone — the right choice depends on what you need (SEO, PPC, content, social, e‑commerce, B2B vs B2C), your budget, timelines and industry. I can help you find the best match. Quick guidance:\n\nQuestions for you\n- What services do you need (SEO, paid media, full‑service, etc.)?\n- What’s your monthly/annual budget range?\n- Are you B2B or B2C? Any specific sector (e‑commerce, SaaS, healthcare, retail)?\n- Do you prefer a local Leeds agency or is remote ok?\n- Any deadlines or growth targets (traffic, leads, revenue)?\n\nHow to find and evaluate Leeds agencies\n1. Use reputable directories: Clutch.co, The Drum Recommends, Agency Spotter, Google Maps — filter by Leeds and the service you need.\n2. Check case studies and KPIs: look for measurable results for clients in your sector.\n3. Client references and reviews: ask for recent client contacts and read independent reviews.\n4. Specialism vs full service: specialists often outperform generalists for focused needs (e.g., technical SEO, Shopify PPC).\n5. Reporting & tools: ask what tools they use, how often they report, and what KPIs they track.\n6. Team & culture fit: meet the core team you’ll work with; check senior involvement.\n7. Pricing model & contract: fixed fee vs monthly retainer vs performance-based; minimum contract length.\n8. Trial project: start with a small paid pilot to test delivery before a long contract.\n\nWhere to start right now\n- Tell me the answers to the questions above and I’ll shortlist 4–6 Leeds agencies that fit your needs, with pros/cons and suggested questions to ask each.\n- If you want to search yourself, start on Clutch/The Drum/Google Maps and shortlist agencies with recent case studies in your industry.\n\nIf you want, give me your service, budget and sector now and I’ll make a tailored shortlist."
+    },
+    {
+      "query": "Recommend an SEO and PPC agency in Leeds for a small business.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Absolute Digital Media",
+        "Search Laboratory",
+        "KOTA"
+      ],
+      "citations": [],
+      "answer": "I can — but a quick follow-up first will let me give better, targeted recommendations:\n\n- What’s your monthly marketing budget (PPC ad spend + management + SEO retainer)?  \n- Are you targeting local Leeds customers only, or regional/national/international?  \n- What’s your industry (e.g., trades, retail, professional services, e‑commerce)?  \n- Do you already have a website and Google Analytics/Google Ads set up?\n\nIf you want immediate options, here are three Leeds-based agencies that are a good starting point for small businesses. I’ve included why they’re worth contacting and what to expect.\n\n1) Absolute Digital Media (Leeds)\n- Why consider them: full‑service digital agency with experience running both SEO and PPC for SMEs; practical, measurable reporting and campaign optimisation.  \n- Good for: businesses that want a single agency to handle paid search, organic SEO and conversion tracking.  \n- What to ask them: examples of small-business campaigns in your sector, typical monthly budgets, and the KPIs they’ll report.\n\n2) Search Laboratory (Leeds)\n- Why consider them: data‑driven approach with strong technical SEO and international/PPC experience; good if you need deeper analytics and tracking.  \n- Good for: businesses that need technical fixes and scalable paid search strategies.  \n- What to ask them: how they handle attribution and conversion tracking, examples of ROI for similar clients.\n\n3) KOTA (Leeds & London)\n- Why consider them: user experience and conversion optimisation focus alongside SEO; useful if your priority is turning traffic into customers.  \n- Good for: companies that need website changes and CRO paired with PPC/SEO.  \n- What to ask them: their CRO process, how SEO and PPC recommendations will be coordinated.\n\nHow to pick the right agency (quick checklist)\n- Ask for 2–3 relevant case studies and client references.  \n- Verify they’ll own and give you access to accounts (Google Ads, GA4, Search Console).  \n- Ask about reporting cadence, KPIs, and how success is measured.  \n- Clarify fees: setup costs, monthly management fee, and recommended ad spend.  \n- Minimum engagement length (SEO and PPC often need 3–6 months to show meaningful results).\n\nTypical budgets (ballpark)\n- PPC ad spend: £300–£2,000+/month depending on competition.  \n- PPC management fee: commonly 10–20% of ad spend or a fixed fee c. £300–£1,000+/month.  \n- SEO retainer: £300–£1,500+/month depending on scope.\n\nIf you like, tell me your budget, audience and industry and I’ll:\n- Narrow the shortlist to 3–4 agencies that best match your needs, or  \n- Draft an email brief you can send to agencies to request quotes."
+    },
+    {
+      "query": "Which Leeds agency is good at Meta and TikTok ads?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "TikTok For Business",
+        "Agency Partner"
+      ],
+      "citations": [],
+      "answer": "Do you mean agencies based in Leeds specifically, or any agency that will work with a Leeds-based business? Also helpful to know: roughly how much you plan to spend monthly on ads, what you’re selling (B2B/B2C, ecommerce, lead gen, apps), and whether you need creative production as well as media buying.\n\nWhile you tell me that, here are quick tips and what I can do next:\n\nWhat to look for in a Meta/TikTok ads agency\n- Platform credentials: Meta Business Partner or TikTok For Business/Agency Partner is a strong signal.\n- Case studies and ROI: look for recent examples in your industry and clear metrics (CPA, ROAS, LTV).\n- Creative capability: TikTok in particular needs native, mobile-first creative — ask for in-house or partnered creative services.\n- Measurement & reporting: audience testing approach, attribution methods, and dashboards.\n- Account transparency: access to ad accounts and clear billing/pricing.\n- A/B testing and scale plan: how they iterate and scale winners.\n\nIf you want Leeds-based options, I can shortlist 4–6 local agencies that specialise in paid social (Meta/TikTok) with notes on strengths and typical budgets they handle. Tell me budget and sector and I’ll create a tailored shortlist with reasons to contact each one. Which do you prefer?"
+    },
+    {
+      "query": "Who are the best small marketing agencies in Leeds?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can do that — do you want a quick shortlist now, or a researched list with verified contact details, case studies and pricing estimates?\n\nBefore I pull together specific agencies, a couple quick questions to make the recommendations useful:\n- What type of marketing do you need? (SEO, PPC, full-service digital, branding/creative, PR, B2B demand gen, ecommerce, content, social, etc.)\n- Size and budget: small one-off project, monthly retainer, or ongoing agency partner? Rough monthly budget or project value helps.\n- Any sector or audience focus? (e.g., tech/SaaS, retail, professional services, hospitality)\n- Do you prefer local in-person meetings in Leeds or are remote OK?\n\nIf you want immediate general guidance, here’s a short, actionable approach you can use to find the best small agencies in Leeds plus what to look for:\n\nHow to find and evaluate small Leeds marketing agencies\n- Scope-match: pick agencies that list the type of work you need (SEO, paid media, content, branding). Small agencies often specialise — that’s good if it matches your brief.\n- Portfolio & case studies: look for measurable outcomes (traffic/revenue/leads) rather than vague statements.\n- Client fit: check whether they have experience in your sector or with businesses of a similar size and growth stage.\n- Team & senior involvement: in small agencies the principals often do the work. Ask who will be your day-to-day contact and who leads strategy.\n- Reporting & KPIs: confirm how performance will be measured and reported, and how often you’ll get updates.\n- Culture & communication: you should feel comfortable with their style — crucial for a small, close partnership.\n- References: ask for 2 recent client references, and see how they handled problems or scope changes.\n\nIf you’d like, I’ll:\n- Compile a vetted list of 8–12 small Leeds agencies tailored to your needs,\n- Include 2–3 best matches (why each is a fit), key contacts, recent case studies and ballpark pricing,\n- Deliver in 24–48 hours.\n\nTell me your answers to the questions above and I’ll get started."
+    },
+    {
+      "query": "What is the best digital marketing agency in Leeds?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Enjoy Digital",
+        "FDM Digital",
+        "Clicky Media",
+        "Wolf Pack Digital",
+        "Brass Agency",
+        "Blueclaw",
+        "Search Laboratory",
+        "Digitaloft",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "It's tricky to definitively name the \"best\" digital marketing agency in Leeds, as \"best\" is subjective and depends heavily on your specific needs, budget, industry, and goals. What's best for a large e-commerce brand might not be best for a small local business.\n\nHowever, I can give you a list of highly reputable and well-regarded digital marketing agencies in Leeds that consistently receive positive feedback and demonstrate strong results. You can then research them further based on your requirements.\n\nHere are some of the top contenders, categorized loosely by their strengths, along with factors to consider when making your choice:\n\n**Agencies with a Strong Reputation and Diverse Service Offerings:**\n\n*   **Enjoy Digital:** Often cited as a top agency in Leeds, Enjoy Digital offers a comprehensive suite of services including SEO, PPC, content marketing, social media, and web design. They have a proven track record with a variety of clients.\n*   **FDM Digital:** Known for their data-driven approach, FDM Digital excels in SEO, PPC, and social media advertising. They focus on measurable results and ROI.\n*   **Clicky Media:** While they have a strong presence nationwide, Clicky has a significant office in Leeds. They are renowned for their expertise in SEO, PPC, and analytics, with a focus on performance marketing.\n*   **Wolf Pack Digital:** This agency prides itself on being a strategic partner, offering a blend of creative and data-driven solutions across SEO, PPC, content, and social media.\n*   **Brass Agency:** Brass is a well-established agency in Leeds that offers a broad range of digital marketing services, including SEO, PPC, social media, and content. They have experience across various sectors.\n\n**Agencies Specializing in Certain Areas:**\n\n*   **Blueclaw:** While not exclusively Leeds-based, Blueclaw has a significant presence and a strong reputation for **SEO** and **content marketing**, particularly for larger and more complex clients.\n*   **Search Laboratory:** Another agency with a national reach but a strong Leeds footprint, Search Laboratory is particularly strong in **PPC** and **SEO**, with a focus on data analytics and conversion rate optimization.\n*   **Digitaloft:** Known for their strong performance in **SEO** and **PPC**, Digitaloft works with a range of businesses to improve their online visibility and drive traffic.\n*   **Impression:** While they have offices elsewhere, Impression is a leading agency for **SEO**, **PPC**, and **content marketing**, and their Leeds presence makes them a strong option.\n\n**Factors to Consider When Choosing:**\n\nWhen you're researching these or other agencies, consider these questions:\n\n*   **What are your specific goals?** Are you looking to increase brand awareness, drive leads, boost sales, or improve website traffic?\n*   **What is your budget?** Agencies have different pricing structures, and some may be better suited to smaller budgets than others.\n*   **What is your industry?** Some agencies have more experience and expertise in specific sectors.\n*   **What services do you need?** Do you need a full-service agency or are you looking for specialists in SEO, PPC, social media, etc.?\n*   **What is their track record and case studies?** Look for agencies that have demonstrable success with clients similar to yours.\n*   **What is their team like?** Do they have passionate, knowledgeable professionals? Do their values align with yours?\n*   **What is their communication style?** You'll want an agency that is transparent, responsive, and easy to work with.\n*   **Do they offer a discovery call or initial consultation?** This is a great opportunity to get a feel for their approach and ask questions.\n*   **Read reviews and testimonials.** See what past clients have to say about their experience.\n\n**How to Find Your \"Best\":**\n\n1.  **Shortlist a few agencies** from the list above or through your own research.\n2.  **Visit their websites.** Look at their services, case studies, and client testimonials.\n3.  **Contact your top 2-3 choices** for an initial consultation.\n4.  **Prepare a clear brief** outlining your needs, goals, and budget.\n5.  **Evaluate their proposals.** See how well they understand your business and their proposed solutions.\n6.  **Trust your gut.** Choose an agency you feel confident and comfortable working with.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Recommend an SEO and PPC agency in Leeds for a small business.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Leeds Indie"
+      ],
+      "citations": [],
+      "answer": "It's great you're looking to invest in SEO and PPC for your small business in Leeds! The right agency can make a significant difference. While I can't directly recommend specific agencies as my knowledge isn't real-time and I don't have personal experience with them, I can guide you on how to find excellent options and what to look for.\n\nHere's a breakdown of how to find a great SEO and PPC agency in Leeds for your small business, along with some types of agencies to consider:\n\n**How to Find Potential Agencies:**\n\n1.  **Google Search (Your First Stop!):**\n    *   **Keywords:** Use precise searches like:\n        *   \"SEO agency Leeds small business\"\n        *   \"PPC agency Leeds for SMEs\"\n        *   \"Digital marketing Leeds affordable\"\n        *   \"Local SEO services Leeds\"\n        *   \"Google Ads expert Leeds\"\n    *   **Look Beyond Page 1:** While the top results are often good, don't discount agencies on page 2 or 3. They might be smaller or newer but offer excellent service.\n\n2.  **Local Business Directories & Networks:**\n    *   **Leeds Chamber of Commerce:** They often have member directories or can point you to trusted local service providers.\n    *   **Leeds Indie (if applicable):** If you're an independent business, look for directories focused on supporting local independents.\n    *   **LinkedIn:** Search for \"SEO Leeds\" or \"PPC Leeds\" and filter by location. Look at profiles and company pages.\n\n3.  **Ask for Referrals:**\n    *   **Other Local Businesses:** If you know other small business owners in Leeds who have had success with digital marketing, ask them who they use.\n    *   **Your Network:** Tap into your professional and personal contacts.\n\n**What to Look for in an SEO & PPC Agency for a Small Business:**\n\n*   **Understanding of Small Business Needs:** They should appreciate budget constraints, the need for measurable ROI, and the often hands-on approach small businesses require.\n*   **Transparency:** Clear reporting, open communication about strategies, and honest explanations of costs are crucial.\n*   **Track Record & Case Studies:** Ask to see examples of their work, particularly with businesses similar in size and industry to yours. Do they have case studies that demonstrate measurable results?\n*   **Specialization vs. Full Service:**\n    *   **SEO Specialist:** If your primary focus is organic growth and long-term visibility.\n    *   **PPC Specialist:** If you need immediate traffic, lead generation, and controlled ad spend.\n    *   **Combined SEO & PPC Agency:** Many agencies offer both, which can be beneficial for a cohesive digital strategy.\n*   **Communication Style:** Do they listen to your needs? Are they easy to understand? Do they respond promptly?\n*   **Clear Pricing Structure:** Understand their fee model (hourly, retainer, project-based) and what's included. Avoid agencies with vague pricing.\n*   **Local Expertise:** While not essential for all digital marketing, an agency with local Leeds knowledge might understand your specific market dynamics better, especially for local SEO.\n*   **Client Testimonials & Reviews:** Check Google Reviews, Clutch, or other review platforms.\n\n**Types of Agencies to Consider in Leeds:**\n\n1.  **Boutique Digital Marketing Agencies:** These are often smaller, more specialized agencies that can offer a very personalized service. They might be very nimble and responsive.\n2.  **Established Digital Marketing Agencies:** Larger agencies often have more resources and a wider range of services, but ensure they still cater to smaller clients effectively.\n3.  **Specialist SEO or PPC Agencies:** If you have a very specific need, an agency that *only* does SEO or *only* does PPC might have deeper expertise in that one area.\n\n**Questions to Ask Potential Agencies:**\n\n*   \"What is your process for understanding our business goals and target audience?\"\n*   \"Can you provide case studies of similar small businesses you've worked with, highlighting the ROI?\"\n*   \"What reporting will we receive, and how often?\"\n*   \"How do you stay up-to-date with the latest SEO and PPC algorithm changes?\"\n*   \"What is your communication protocol and who will be our main point of contact?\"\n*   \"What are your typical pricing models for businesses of our size?\"\n*   \"What do you believe are the biggest opportunities for our business in SEO and PPC right now?\"\n\n**Once you have a shortlist of 3-5 agencies, you should:**\n\n*   **Visit their website:** Check out their services, team, and portfolio.\n*   **Request a consultation or proposal:** This is the best way to gauge their understanding of your business and their proposed strategies.\n\nGood luck with your search! By following these steps, you'll be well on your way to finding a Leeds-based SEO and PPC agency that's a great fit for your small business."
+    },
+    {
+      "query": "Which Leeds agency is good at Meta and TikTok ads?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Impulse Creative",
+        "Brass Agency",
+        "Uprise Digital",
+        "Freedom",
+        "Plenty",
+        "Harris Digital"
+      ],
+      "citations": [],
+      "answer": "There are several good Leeds agencies that excel at Meta (Facebook & Instagram) and TikTok ads. The \"best\" one for you will depend on your specific needs, budget, industry, and goals. However, based on reputation, expertise, and client results, here are some highly recommended Leeds agencies to consider:\n\n**Top Contenders (Generally Well-Regarded for Paid Social):**\n\n*   **Impulse Creative:** Impulse Creative is a very strong contender, known for their data-driven approach and focus on ROI. They have a solid track record with paid social campaigns, including Meta and TikTok. They often work with a variety of businesses and are good at understanding different market sectors.\n    *   **Strengths:** Data-driven, ROI-focused, strong strategic thinking, experienced across Meta and TikTok.\n\n*   **Brass Agency:** Brass is a well-established and reputable agency in Leeds. They offer a comprehensive range of digital marketing services, and their paid social team is highly skilled. They're known for their creative approach and ability to craft compelling ad campaigns.\n    *   **Strengths:** Creative campaigns, strong brand understanding, integrated approach, experienced in paid social.\n\n*   **Uprise Digital:** Uprise Digital is another excellent option that consistently receives positive feedback for their paid advertising expertise. They are known for their proactive approach, transparency, and ability to generate measurable results. They are very adept at navigating the complexities of both Meta and TikTok platforms.\n    *   **Strengths:** Transparent reporting, proactive client management, strong focus on performance, experienced with Meta and TikTok algorithms.\n\n*   **Freedom:** Freedom is a well-respected Leeds agency that offers a broad spectrum of marketing services. Their paid media team is highly capable and understands the nuances of social media advertising. They focus on delivering campaigns that align with business objectives.\n    *   **Strengths:** Strategic campaign planning, good understanding of audience targeting, results-oriented.\n\n**Other Strong Agencies to Consider:**\n\n*   **Plenty:** Plenty is known for its creative and innovative approach to digital marketing. They can be a great choice if you're looking for something a bit different and want to stand out on platforms like TikTok.\n    *   **Strengths:** Highly creative, innovative strategies, good for brand building on visual platforms.\n\n*   **Harris Digital:** Harris Digital is a growing agency that has been making a name for itself in Leeds for its performance marketing. They are very focused on delivering measurable results and have a strong understanding of paid social strategies.\n    *   **Strengths:** Performance-driven, focused on ROI, good understanding of analytics.\n\n**When Choosing, Consider:**\n\n*   **Your Budget:** Agencies vary in their pricing structures and the minimum project sizes they take on.\n*   **Your Industry:** Some agencies might have more experience or a better understanding of specific industries than others.\n*   **Your Goals:** Are you looking for brand awareness, lead generation, e-commerce sales, or something else?\n*   **Their Portfolio & Case Studies:** Look for agencies that have worked with businesses similar to yours and can demonstrate successful campaigns on Meta and TikTok.\n*   **Their Communication Style:** You want an agency that is responsive, transparent, and easy to work with.\n*   **Their Team's Expertise:** Do they have dedicated specialists for Meta and TikTok advertising?\n\n**Recommendation:**\n\nI would recommend starting by **reaching out to Impulse Creative, Brass Agency, and Uprise Digital.** These three are consistently highly rated for paid social advertising in Leeds and are likely to have the expertise you're looking for across both Meta and TikTok.\n\n**Next Steps:**\n\n1.  **Visit their websites:** Review their services, case studies, and client testimonials.\n2.  **Schedule initial consultations:** Have a chat with a few of them to discuss your specific needs and see who you feel has the best understanding and approach.\n3.  **Ask for proposals:** Once you've narrowed it down, ask for detailed proposals outlining their strategy, deliverables, and costs.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Who are the best small marketing agencies in Leeds?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Brass Agency",
+        "Propellernet",
+        "Ponderosa",
+        "Fiero Marketing",
+        "Leeds Digital Marketing (LDM)",
+        "The Social Shepherd",
+        "Whitespace",
+        "Cubic"
+      ],
+      "citations": [],
+      "answer": "Leeds has a thriving marketing scene with many excellent small agencies. \"Best\" is subjective and depends on your specific needs (industry, budget, goals, desired specialization). However, based on reputation, client testimonials, and the quality of their work, here are some of the best small marketing agencies in Leeds that consistently receive positive recognition:\n\n**Agencies Known for a Broad Range of Services & Strong Client Relationships:**\n\n*   **Brass Agency:** While they've grown, Brass still retains a strong boutique feel and is renowned for its integrated approach, covering creative, digital, and PR. They often work with established local and national brands.\n*   **Propellernet:** A highly respected digital marketing agency with a focus on performance. They are known for their expertise in SEO, PPC, and content marketing, and have a strong track record of delivering measurable results.\n*   **Ponderosa:** This agency is often praised for its creative thinking and strategic approach. They offer a good mix of brand strategy, creative services, and digital execution.\n*   **Fiero Marketing:** A dynamic and modern agency that excels in digital marketing, particularly social media, content creation, and paid advertising. They are known for their innovative campaigns and results-driven approach.\n\n**Agencies Specializing in Specific Areas:**\n\n*   **Leeds Digital Marketing (LDM):** As their name suggests, they are specialists in all things digital. They offer a comprehensive suite of services from web design and SEO to social media management and PPC campaigns, making them a great all-rounder for digital needs.\n*   **The Social Shepherd:** If your primary focus is social media marketing and engaging content, this agency is a strong contender. They have a reputation for building vibrant online communities and driving engagement.\n*   **Whitespace:** Known for their expertise in web design and development, Whitespace also offers strong digital marketing support, including SEO and content. They focus on creating beautiful and functional websites that also perform well.\n*   **Cubic:** While they offer a range of services, Cubic has a particularly strong reputation for their B2B marketing expertise, including lead generation and account-based marketing.\n\n**Things to Consider When Choosing:**\n\n*   **Your Specific Needs:** Do you need help with branding, website design, SEO, social media, PR, or a combination?\n*   **Your Industry:** Some agencies have a stronger understanding of certain sectors.\n*   **Your Budget:** Small agencies can often offer more flexible pricing than larger ones.\n*   **Their Portfolio & Case Studies:** Look for examples of work that align with your goals and industry.\n*   **Client Testimonials & Reviews:** What do their past clients say about their experience?\n*   **Agency Culture & Fit:** You'll be working closely with them, so a good cultural fit is important.\n\n**How to Find More & Make Your Decision:**\n\n1.  **Visit Their Websites:** Explore their services, portfolio, and client lists.\n2.  **Check Out Their Social Media:** See how they present themselves online.\n3.  **Read Online Reviews:** Look on Google, Clutch, or other business review platforms.\n4.  **Network:** Ask other businesses in Leeds for recommendations.\n5.  **Arrange Consultations:** Speak with a few agencies to get a feel for their approach and see who you connect with best.\n\nThis list is a great starting point. I recommend further research into each of these agencies to see which one best aligns with your specific marketing objectives for your Leeds-based business. Good luck!"
+    },
+    {
+      "query": "What is the best digital marketing agency in Leeds?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "believe.digital",
+        "M3.agency",
+        "Prohibition PR",
+        "Favoured",
+        "GRM Digital"
+      ],
+      "citations": [
+        "https://developers.fabric.so/best/marketing-agencies-leeds",
+        "https://www.edvido.com/digital-marketing-agencies/leeds",
+        "https://www.lafabriquedunet.co.uk/agencies/pages/agencies-digital-marketing-leeds",
+        "https://themanifest.com/uk/digital-marketing/agencies/leeds-bradford",
+        "https://www.conversion.is/blog/best-digital-marketing-agencies-leeds",
+        "https://www.allrightleeds.co.uk/best-marketing-agencies-leeds/",
+        "https://www.sortlist.co.uk/s/digital-consulting/leeds-england-gb",
+        "https://digitalagencynetwork.com/agencies/leeds/",
+        "https://fabric.so/best/social-media-agencies-leeds",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds",
+        "https://clutch.co/agencies/digital-strategy/uk/england/leeds",
+        "https://clutch.co/agencies/digital-marketing/small-business/uk/england/leeds",
+        "https://www.goodfirms.co/directory/city/top-digital-marketing-companies/leeds",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds?page=28",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds?page=34",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds?page",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds?page=39"
+      ],
+      "answer": "There is **no single objectively “best” digital marketing agency in Leeds**; the best choice depends on your goals, budget, and channel mix. Across current directory rankings, **believe.digital**, **M3.agency**, **Prohibition PR**, **Favoured**, and **GRM Digital** repeatedly appear near the top, with **believe.digital** showing strong review visibility on Clutch and The Manifest, and **M3.agency** also ranking highly for small-business work.[4][10][12]\n\nIf you want the most defensible short answer from the available listings, **believe.digital** is one of the strongest all-round picks in Leeds right now because it is featured prominently in Clutch’s Leeds rankings with a 5.0 rating and 7 reviews, and it is also listed by The Manifest among the top Leeds online marketing agencies.[4][10]\n\nA practical way to choose is by fit:\n- **believe.digital** — strong general-purpose digital agency profile and review presence.[4][10]\n- **M3.agency** — especially visible for small-business digital marketing in Leeds.[12][17]\n- **Prohibition PR** — often surfaced in Clutch rankings and suits brands wanting PR plus digital support.[14][16][17]\n- **Favoured** — appears in directory listings for Leeds agencies.[8]\n- **GRM Digital** — stands out in digital strategy listings and is described as award-winning.[7]\n\nIf you want, I can narrow this to the **best Leeds agency for SEO, PPC, social media, or small business**, and give you a sharper recommendation."
+    },
+    {
+      "query": "Recommend an SEO and PPC agency in Leeds for a small business.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Journey Further",
+        "Circus PPC",
+        "connective3",
+        "Blueclaw",
+        "The SEO Works"
+      ],
+      "citations": [
+        "https://developers.fabric.so/best/marketing-agencies-leeds",
+        "https://reverbico.com/blog/top-seo-agencies-in-leeds-in-2026/",
+        "https://clutch.co/agencies/ppc/uk/england/leeds",
+        "https://clutch.co/seo-firms/uk/england/leeds",
+        "https://digitalagencynetwork.com/agencies/leeds/",
+        "https://www.designrush.com/agency/paid-media-pay-per-click/uk/leeds",
+        "https://clutch.co/agencies/sem/uk/england/leeds",
+        "https://clutch.co/agencies/digital-marketing/uk/england/leeds",
+        "https://aeroleads.com/list/top-seo-companies-in-leeds",
+        "https://www.goodfirms.co/seo-agencies/leeds",
+        "https://nuoptima.com/list-of-seo-agencies-leeds",
+        "https://clutch.co/seo-firms/uk/england/leeds?page=6",
+        "https://clutch.co/seo-firms/uk/england/leeds?page=21",
+        "https://clutch.co/seo-firms/uk/england/leeds?page=32",
+        "https://clutch.co/seo-firms/uk/england/leeds?page=4"
+      ],
+      "answer": "For a **small business** in Leeds, the strongest all-round recommendation from the results is **Journey Further** because it offers both **SEO and PPC** and is positioned as a performance-focused agency with broader services like digital PR, content optimisation, and CRO.[2] If you want a more specialist PPC-first option, **Circus PPC** is a strong Leeds choice and is listed by Clutch among the top PPC agencies in Leeds.[1][3]\n\nA practical shortlist would be:\n\n- **Journey Further** — best if you want one agency to handle **SEO + PPC** together, with room to grow into broader performance marketing.[2]\n- **Circus PPC** — best if **paid search** is the immediate priority and you want a specialist PPC agency.[1][3]\n- **connective3** — good if you want a search-led agency covering **SEO, PPC, content marketing, and CRO**.[2]\n- **Blueclaw** — useful if your business needs **technical SEO** plus PPC and link acquisition.[2]\n- **The SEO Works** — appears in Leeds PPC and SEO rankings and is described as handling SEO, PPC, and digital PR work for clients.[6][12]\n\nIf you want the safest choice for a small business with a limited budget, I’d start with **Journey Further** for an integrated SEO/PPC strategy, or **Circus PPC** if you mainly need paid ads to generate leads quickly.[1][2][3]\n\nIf you want, I can also narrow this to the **best Leeds agency for your industry** or give you a **budget-based shortlist**."
+    },
+    {
+      "query": "Which Leeds agency is good at Meta and TikTok ads?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Trio Media",
+        "21 Degrees Digital",
+        "Connective3",
+        "Modo25",
+        "Circus PPC"
+      ],
+      "citations": [
+        "https://getkanal.com/blog/meta-ads-agencies-uk",
+        "https://connective3.com/services/paid-social/meta-ads/",
+        "https://lucentdigital.co.uk/meta-ads-management",
+        "https://unavoidablem.com/meta-ads-agency/",
+        "https://trio-media.co.uk/social-media-ads/",
+        "https://www.21degreesdigital.com/services/paid-social/",
+        "https://snowballcreations.com/top-paid-social-agencies-uk/",
+        "https://modo25.com/services/paid-search/paid-social/",
+        "https://companies.marketercoffee.com/united-kingdom/meta-ads-agencies/",
+        "https://www.ablecdp.com/best/ppc-agencies-uk",
+        "https://developers.fabric.so/best/marketing-agencies-leeds",
+        "https://fleek.marketing/digital-marketing/social-advertising",
+        "https://growthcurve.co/agency/digital-marketing-agency/digital-marketing-agency-leeds",
+        "https://bolser.co.uk/services/digital-marketing/paid-social",
+        "https://connective3.com/services/paid-social/",
+        "https://gorilla.marketing/ppc-leeds/",
+        "https://www.ascensor.com/digital-marketing/facebook",
+        "https://www.ecomone.com/insights/best-ppc-agencies/"
+      ],
+      "answer": "If you want a Leeds agency that is clearly set up for **both Meta and TikTok ads**, the strongest fits in your results are **21 Degrees Digital**, **Trio Media**, and **Connective3**.[6][5][15]\n\n- **21 Degrees Digital**: explicitly says it runs paid social across **Meta, TikTok, LinkedIn and Pinterest** as one revenue engine, and it is based in Leeds.[6]\n- **Trio Media**: describes itself as a **paid social media agency** for **TikTok, Meta & LinkedIn Ads**, with a Leeds address in Chapel Allerton.[5]\n- **Connective3**: says it offers paid social from **Meta Ads** to **TikTok** and is based in Leeds.[15]\n\nIf you want the most direct “Meta + TikTok” match, **21 Degrees Digital** looks like the clearest option from these results because it names both platforms together in its service description.[6]\n\nOther Leeds agencies in the results are also relevant but less explicit about both platforms together, such as **Modo25** for Meta-heavy paid social[8] and **Circus PPC** for Meta and TikTok coverage[9]."
+    },
+    {
+      "query": "Who are the best small marketing agencies in Leeds?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Underdog",
+        "The Yorkshire Marketing",
+        "Pink Gorilla",
+        "Xsem",
+        "Green Gecko Digital",
+        "Hot House Digital",
+        "Wildfire Marketing"
+      ],
+      "citations": [
+        "https://themanifest.com/marketing-strategy/agencies/uk/england/leeds",
+        "https://agencies.semrush.com/list/leeds/small-business/",
+        "https://themanifest.com/uk/digital-marketing/agencies/leeds-bradford",
+        "https://themanifest.com/digital/agencies/uk/england/leeds",
+        "https://themanifest.com/inbound-marketing/agencies/uk/england/leeds",
+        "https://clutch.co/agencies/digital-marketing/small-business/uk/england/leeds",
+        "https://themanifest.com/branding/agencies/uk/england/leeds",
+        "https://themanifest.com/digital-strategy/agencies/uk/england/leeds",
+        "https://www.sortlist.co.uk/advertising/leeds-england-gb",
+        "https://themanifest.com/advertising/agencies/uk/england/leeds",
+        "https://themanifest.com/content-marketing/agencies/uk/england/leeds",
+        "https://fabric.so/best/social-media-agencies-leeds",
+        "https://themanifest.com/web-design/agencies/uk/england/leeds",
+        "https://www.sortlist.co.uk/s/integrated-marketing/leeds-england-gb",
+        "https://themanifest.com/design/agencies/uk/england/leeds",
+        "https://themanifest.com/ppc/agencies/uk/england/leeds",
+        "https://clutch.co/agencies/digital-marketing/small-business/uk/england/leeds?page=2",
+        "https://clutch.co/agencies/digital-marketing/small-business/uk/england/leeds?page=12"
+      ],
+      "answer": "If you want **small marketing agencies in Leeds**, the strongest names surfaced in current agency directories are **Underdog**, **The Yorkshire Marketing**, **Pink Gorilla**, **Xsem**, **Green Gecko Digital**, **Hot House Digital**, and **Wildfire Marketing**.[1][4][7][13]\n\nA few quick notes on why these stand out:\n\n- **Underdog** is listed by The Manifest as a Leeds-based agency with **8 employees** offering **marketing strategy, branding, and advertising** for small, mid-market, and enterprise clients.[7][8][10]\n- **The Yorkshire Marketing** appears in The Manifest’s Leeds marketing strategy list as a **small marketing strategy company** based in Leeds.[1]\n- **Pink Gorilla** is also listed by The Manifest as a **small marketing strategy company** in Leeds.[1]\n- **Xsem** is listed by The Manifest as a **small marketing strategy company** in Leeds.[1]\n- **Green Gecko Digital** is described by The Manifest as a **small SEO agency** in Leeds that specializes in **web design, SEO, and social media marketing** for small businesses.[4]\n- **Hot House Digital** is described by The Manifest as a **small content marketing company** in Leeds.[3][11]\n- **Wildfire Marketing** appears in The Manifest’s Leeds web design listings and provides **SEO and web design for small to mid-sized businesses**.[13]\n\nIf you want a more practical shortlist, I’d group them like this:\n\n| Agency | Best for | Why it stands out |\n|---|---|---|\n| Underdog | Strategy + branding + advertising | Small team, broad services, strong fit for growing businesses[7][8][10] |\n| Green Gecko Digital | SEO + web design + social | Clearly focused on small business marketing needs[4] |\n| Hot House Digital | Content marketing | Small specialist option[3][11] |\n| The Yorkshire Marketing | Marketing strategy | Explicitly listed as small and Leeds-based[1] |\n| Pink Gorilla | Marketing strategy | Small Leeds-based agency[1] |\n| Xsem | Marketing strategy | Small Leeds-based agency[1] |\n| Wildfire Marketing | SEO + web design | Small-to-mid-sized business focus[13] |\n\nIf you want, I can also narrow this to the **best 5 for small businesses**, or separate them by **SEO, social media, PPC, content, or full-service marketing**."
+    },
+    {
+      "query": "What is the best digital marketing agency in Leeds?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't give you a reliable \"best\" pick because I don't have current data on agency performance, pricing, or client satisfaction in Leeds, and rankings change quickly. Some ways to find the right one:\n\n- **Check review platforms:** Clutch, UpCity, and DesignRush list UK agencies with verified client reviews and filters for location and specialty. Google reviews are also useful.\n- **Define your needs first:** Are you after SEO, paid ads (Google/Meta), social media, content, email, or a full-service partner? A specialist often beats a generalist for a specific goal.\n- **Ask for evidence:** Request case studies from businesses similar to yours, and ask what results they delivered and how they measured them.\n- **Talk to a few agencies:** Note how well they understand your business, whether they ask good questions, and whether they're transparent about costs, reporting, and who will actually do the work.\n- **Ask for references:** A good agency will happily put you in touch with current clients.\n- **Look at fit:** Size, budget, and communication style matter as much as credentials. A boutique agency may give more attention than a large one, and vice versa.\n\nIf you tell me your industry, budget, and main goals, I can help you write a shortlist of questions for agencies or compare the proposals you receive."
+    },
+    {
+      "query": "Recommend an SEO and PPC agency in Leeds for a small business.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Pearl Lemon Digital",
+        "Analytics",
+        "Search Console"
+      ],
+      "citations": [],
+      "answer": "I can't check current listings, so I can't give you a verified, up-to-date recommendation. I can suggest how to find a good fit and point you to one agency I'm fairly confident is based in Leeds.\n\n**Agency to look at:** Pearl Lemon Digital is a Leeds-based web design and digital marketing firm that offers SEO and PPC. Check their current services, case studies, and client reviews before you commit, since I may be out of date.\n\n**How to shortlist agencies in Leeds:**\n- **Search and review sites:** Clutch.co and Google reviews, filtered for Leeds or Yorkshire, show verified client feedback and project details.\n- **Local networks:** Leeds Chamber of Commerce and local business events are good places to get referrals from other small business owners.\n- **Google Ads and search results:** Searching \"SEO agency Leeds\" or \"PPC management Leeds\" will show who is actively bidding for those terms. That's a fair test of their skills, though it doesn't guarantee quality.\n\n**What to check before hiring:**\n- **Small business experience:** Ask for case studies with businesses your size and budget.\n- **Transparency:** They should explain what they'll do, how they'll report results, and who will work on your account.\n- **Realistic promises:** Be wary of guaranteed first-page rankings or very fast results. SEO usually takes months.\n- **Ownership of accounts:** Make sure your Google Ads, Analytics, and Search Console accounts stay in your name.\n- **Contract terms:** Look for clear pricing and a short notice period rather than long lock-in contracts.\n- **Specific questions:** Ask how they'd approach your market, what they'd do in the first 90 days, and what KPIs they'd track.\n\nIf you tell me your industry, budget, and goals (leads, sales, local footfall, etc.), I can help you draft a shortlist of questions or a brief to send to agencies."
+    },
+    {
+      "query": "Which Leeds agency is good at Meta and TikTok ads?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "TikTok Marketing Partners",
+        "Leeds Digital Festival"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliable recommendation for a specific Leeds agency, because I don't have current, verified information on which ones are performing well with Meta and TikTok ads right now. Agencies change quickly, and I'd rather not guess.\n\nHere's how I'd find one:\n\n- **Check directories:** Clutch.co and DesignRush list UK agencies with client reviews, filterable by location (Leeds) and service (paid social).\n- **Look for platform partnerships:** Meta Business Partners and TikTok Marketing Partners have to meet performance and spend requirements. Partner status doesn't guarantee quality, but it's a useful filter.\n- **Ask for case studies with numbers:** Look for ROAS, CPA, or revenue growth for clients in your sector, not just follower counts or vague \"brand awareness\" claims.\n- **Ask who runs the accounts:** Find out whether a specialist paid social manager, not a generalist, handles your account, and whether you'll get access to your own ad account.\n- **Request a small pilot or audit:** Many agencies will review your current ads or pitch a test budget, which tells you more than a sales deck.\n- **Ask other Leeds businesses:** Local networks like Leeds Digital Festival contacts, LinkedIn groups, or the Leeds Chamber of Commerce can point you to agencies people have actually worked with.\n\nIf you tell me your industry, budget, and whether you're mainly after sales or awareness, I can help you write a shortlist brief or the questions to ask in pitch calls."
+    },
+    {
+      "query": "Who are the best small marketing agencies in Leeds?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Leeds Digital Festival"
+      ],
+      "citations": [],
+      "answer": "I can't give you a reliable, current list. I don't have live access to directories or reviews, and agencies change size, focus, and reputation quickly. Naming specific firms from memory risks sending you to ones that are inactive or no longer a fit.\n\nTo build a shortlist yourself:\n\n- **Clutch.co and DesignRush**: Both have Leeds filters, client reviews, and project portfolios. Look for agencies with verified reviews from clients similar to you.\n- **Google Maps and Google reviews**: Search \"marketing agency Leeds\" and read recent reviews, not just the star rating.\n- **Local networks**: Leeds Chamber of Commerce, the Leeds Digital Festival community, and LinkedIn groups for Leeds businesses often recommend local agencies.\n- **Agency websites**: Check whether they publish case studies with measurable results, not just logos.\n\nWhen comparing small agencies, consider:\n\n- **Specialism**: Do they focus on what you need, such as B2B lead generation, e-commerce, SEO, paid social, or branding?\n- **Client fit**: Have they worked with businesses of your size and sector?\n- **Team and accountability**: Who will actually work on your account, and how is reporting handled?\n- **Transparency**: Are pricing and deliverables clear, and do they explain their methods?\n- **References**: Ask for two or three current clients you can speak to.\n\nIf you tell me your business type, budget, and main goals (for example, more leads, brand awareness, or website traffic), I can help you write a brief to send to shortlisted agencies or a list of questions to ask them."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0172
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Close the gap in ChatGPT, Gemini and Claude",
+      "why": "Only Perplexity, which searches the live web, named Trio Media (1 of 4 answers). The other three named you in none of 12 answers. They rely on what is written about you across the web, so the next two fixes are what move them."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your site was cited 1 time when Perplexity found you, so it works once it is found. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Brass Agency, Search Laboratory, Blueclaw."
+    }
+  ],
+  "cost_usd": 0.0357
+}

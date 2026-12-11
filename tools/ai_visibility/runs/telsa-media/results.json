@@ -1,0 +1,331 @@
+{
+  "niche": "Digital marketing agencies in south London",
+  "client": "Telsa Media",
+  "brands": [
+    "Telsa Media",
+    "Digital NRG",
+    "The SEO Works",
+    "FSharp Digital",
+    "SEO & PPC Agency London",
+    "Digivate",
+    "Absolute Digital",
+    "Search Engine People",
+    "Blue Array",
+    "The Drum Recommends",
+    "Google My Business",
+    "Digital Gypsy",
+    "Creative Spark Agency",
+    "The Marketing Collective",
+    "Local SEO Experts (Croydon)",
+    "Brightbulb Design",
+    "Momentum Digital Marketing",
+    "The Agency Collective",
+    "Social Bee Marketing",
+    "Thrive Internet Marketing Agency",
+    "Immersive Media",
+    "Nutcracker Agency",
+    "Network Intellect",
+    "LocalMark",
+    "SBC Marketing",
+    "Improve My Search Ranking (IMSR)",
+    "JJ",
+    "True SEO",
+    "SME Local CIC",
+    "Nurture Digital Marketing",
+    "Black Grape Marketing",
+    "Market Your Web",
+    "MarketingNest",
+    "Pathway-World",
+    "Just Realistic Marketing",
+    "Hummingbird Local Marketing Agency"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best digital marketing agency in Sutton or Wallington?",
+    "Recommend an SEO agency in south London for a small business.",
+    "Which south London agency offers a free first month of SEO?",
+    "Who are good small marketing agencies in Croydon and Sutton?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best digital marketing agency in Sutton or Wallington?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "“Best” depends on what you need. I can find and compare local agencies for you, but first a few quick questions so I give you useful options:\n\n1. What services do you need? (SEO, PPC/Google Ads, social media, content, web design, ecommerce, all of the above)\n2. What is your monthly budget range?\n3. Do you want a local agency you can meet in person (Sutton/Wallington), or are you happy with a London/remote agency?\n4. Any industry specifics or goals (lead gen, footfall to a shop, online sales, brand awareness)?\n\nIf you’d like me to search now, say yes and I’ll provide a short, ranked shortlist (3–6 agencies) with: services, strengths, recent reviews/case study highlights and an estimate of likely costs.\n\nIf you want to decide on your own, here’s a quick checklist and the top questions to ask agencies so you can identify the “best” one for you:\n\nChecklist (what to look for)\n- Relevant experience in your industry or with similar goals\n- Clear KPIs and reporting cadence (monthly dashboards, phone calls)\n- Transparent pricing and contract terms (no long lock-ins without performance clauses)\n- Proven case studies and client references\n- Up-to-date technical skills (Google/Meta certifications, analytics, CRO)\n- Good communication and account management (responsiveness, single point of contact)\n\nQuestions to ask any agency\n1. Which results have you achieved for businesses like mine? Can I see a case study?\n2. Which channels do you recommend first and why?\n3. What KPIs will you track, and how often will you report?\n4. Who will be my day-to-day contact and what’s their experience?\n5. What is your onboarding process and timeline to see results?\n6. What are the costs (setup, monthly retainer, ad spend) and minimum contract length?\n7. How do you measure ROI and attribute conversions?\n8. Can you provide references from current or recent clients?\n\nIf you want, I’ll now search for the top-rated digital marketing agencies specifically in Sutton and Wallington and return a ranked shortlist with pros/cons and estimated pricing. Which option do you prefer?"
+    },
+    {
+      "query": "Recommend an SEO agency in south London for a small business.",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can do that — first a couple quick questions so I can recommend the best fit:\n\n1. Do you need local (footfall) SEO or broader/national SEO?\n2. What’s your monthly budget (rough ballpark)?\n3. What industry is the business in and do you have a website already?\n4. Do you prefer a small boutique/local agency or are you OK with a London-wide agency/freelancer?\n\nWhile you answer, here are immediate, practical options and how to choose:\n\n- Where to find south-London SEO help:\n  - Google Maps / “SEO agency near [Brixton / Clapham / Croydon / Wimbledon]” for local specialists and reviews.\n  - Clutch.co and The Manifest to compare small agencies and client reviews.\n  - Local business networks (South London Chamber, Meetups) and referrals from fellow small businesses.\n  - Freelance platforms (Upwork, PeoplePerHour, Bark) for lower-budget options.\n\n- What to ask any agency/consultant:\n  - Have you worked with similar businesses/industry? Can you show anonymised results?\n  - What local SEO experience do you have (Google Business Profile, local citations, schema)?\n  - What will you deliver month-to-month? (technical fixes, content, link building, reporting)\n  - KPIs, reporting cadence, and minimum contract length.\n  - References or case studies and a sample audit.\n\n- Typical small-business pricing (England, indicative):\n  - One-off technical/local SEO audit: £300–£1,000+\n  - Ongoing monthly retainer: £300–£2,000+ depending on scope\n  - Pay-for-performance is rare and often limited\n\nIf you tell me the answers to those questions I’ll shortlist 3–5 south-London agencies or freelancers (with quick notes on fit, likely cost, and why I recommend each)."
+    },
+    {
+      "query": "Which south London agency offers a free first month of SEO?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I don’t know which agency you mean from that one line — I’ll need more context (where you saw it, a link or screenshot, or the agency name if you’ve got part of it).\n\nIf you want to find/verify this yourself, try these quick steps:\n- Google search: \"south London SEO free first month\" or \"SEO agency south London free first month\".\n- Check local agency directories (Clutch, DesignRush) and filter by London/south London.\n- Look at agency websites and landing pages — offers like that are usually on the home page or pricing/consultation pages.\n- Verify with reviews (Google Reviews, Trustpilot) and ask the agency for the written terms (is it a true free month or a discounted trial tied to a contract?).\n- If you have a screenshot/advert, paste it here and I can help identify the agency or evaluate the offer.\n\nTell me where you saw it or share the ad and I’ll help track it down."
+    },
+    {
+      "query": "Who are good small marketing agencies in Croydon and Sutton?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can help — do you mean Croydon and Sutton (Greater London)? Do you want digital marketing (SEO/PPC/social), brand/creative, or full-service agencies? And what’s your budget and timeline?\n\nI don’t have live web browsing here, so I can’t pull current contact info or recent reviews. I can either:\n- give a curated shortlist if you tell me the service type + budget, or\n- show how to find and vet local small agencies yourself and draft outreach messages you can send.\n\nQuick practical help now: how to find good small agencies locally, what to look for, and a ready message to request proposals.\n\nHow to find agencies\n- Google Maps / Google search: search “small marketing agency Croydon” or “digital marketing Sutton” and filter by rating/reviews.\n- Local directories: Yell, Thomson Local, FreeIndex.\n- Industry directories: Clutch, DesignRush, Agency Spotter (filter by location).\n- LinkedIn: search for agencies in Croydon/Sutton and check team size and recent posts.\n- Local business groups: Croydon Chamber, Sutton Chamber, local networking events or Facebook groups — often recommend reliable local suppliers.\n- Ask local businesses you trust for referrals.\n\nHow to vet them (quick checklist)\n- Relevant experience: case studies in your industry or with similar goals.\n- Measurable results: examples of KPI improvements (traffic, leads, conversion rates).\n- Size & culture fit: small agency should match the hands-on level you want.\n- Services & specialties: eg. SEO, paid ads, social content, web dev, email.\n- Reporting & communication cadence: what dashboards and how often.\n- Contract flex: short trial or month-to-month preferable for small projects.\n- Reviews & references: Google reviews, Trustpilot, or ask for client contacts.\n- Pricing transparency: retainer vs project vs performance fees.\n\nSample short outreach message to send to 5–6 agencies\nHi [Name],\nI run [your business] in [sector]. We’re looking for a small local agency to handle [services wanted — e.g., SEO + social ads] with a monthly budget of about £X and an initial 3‑month trial. Could you send:\n- a short proposal of services and deliverables,\n- 1–2 relevant case studies,\n- typical reporting and your fees?\nWe’d like to shortlist and meet (remote or in person) next week. Thanks, [Your name & contact]\n\nIf you want, tell me:\n- which services you need,\n- your monthly budget,\n- whether you need them to be physically local (in-person meetings),\nand I’ll produce a targeted shortlist and suggested questions to ask each agency."
+    },
+    {
+      "query": "What is the best digital marketing agency in Sutton or Wallington?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Digital NRG",
+        "The SEO Works",
+        "FSharp Digital"
+      ],
+      "citations": [],
+      "answer": "It's tricky to definitively name the *absolute best* digital marketing agency in Sutton or Wallington without knowing your specific needs and budget. What's \"best\" for one business might not be ideal for another.\n\nHowever, I can give you a strategy to find the best fit for *you*, and highlight some of the strong contenders in the area.\n\n**How to Find the \"Best\" Digital Marketing Agency for You:**\n\n1.  **Define Your Goals:** What do you want to achieve with digital marketing? (e.g., increase website traffic, generate leads, boost online sales, improve brand awareness, rank higher on Google).\n2.  **Determine Your Budget:** How much are you willing to invest?\n3.  **Identify Your Needs:** Do you need a full-service agency or someone specializing in a particular area like SEO, PPC, social media, or content marketing?\n4.  **Research Local Agencies:** Start with a Google search for terms like:\n    *   \"Digital marketing agency Sutton\"\n    *   \"SEO agency Wallington\"\n    *   \"Social media marketing Sutton\"\n    *   \"PPC agency Wallington\"\n    *   \"Web design Sutton\" (often digital marketing agencies offer this)\n5.  **Check Their Websites:** Look for:\n    *   **Services Offered:** Do they match your needs?\n    *   **Case Studies/Portfolio:** Do they have experience with businesses similar to yours or in your industry? Do their results impress you?\n    *   **Testimonials/Reviews:** What are past clients saying? Look for consistent positive feedback.\n    *   **About Us Page:** Do you resonate with their team and their approach?\n    *   **Blog/Resources:** Do they share valuable insights and demonstrate their expertise?\n6.  **Read Reviews:** Look beyond their website. Check platforms like Google My Business, Clutch, or industry-specific review sites.\n7.  **Shortlist and Contact:** Select 3-5 agencies that seem like a good fit.\n    *   **Prepare questions:** Ask about their process, reporting, communication, team structure, and how they measure success.\n    *   **Request proposals:** This will give you a clearer picture of their costs and proposed strategies.\n8.  **Evaluate Proposals and Chemistry:** Compare the proposals, paying attention to:\n    *   **Understanding of your business:** Did they grasp your challenges and goals?\n    *   **Clarity of strategy:** Is their proposed plan well-defined and actionable?\n    *   **Cost-effectiveness:** Does the price align with your budget and the expected ROI?\n    *   **Communication and rapport:** Do you feel comfortable and confident working with them?\n\n**Potential Digital Marketing Agencies in or near Sutton/Wallington (Based on general reputation and online presence):**\n\nIt's difficult to give a definitive \"best\" without more context, but here are a few that frequently appear and have a good reputation. You'll need to do your own due diligence!\n\n*   **Digital NRG:** Often mentioned for their comprehensive digital marketing services and based in the South East. They focus on measurable results.\n*   **The SEO Works:** While they have a broader reach, they are a well-established SEO agency and often have clients across the UK. If SEO is your primary focus, they are worth investigating.\n*   **FSharp Digital:** Located in the wider London area, they offer a range of digital marketing services and often work with SMEs.\n*   **A few smaller, local agencies:** You might find some excellent boutique agencies that are more niche-focused. These can sometimes offer a more personalized service. Searching specifically for services like \"Sutton SEO consultant\" or \"Wallington social media manager\" might uncover these.\n\n**Important Considerations When Choosing:**\n\n*   **Specialization vs. Full-Service:** If you have very specific needs (e.g., only need PPC), a specialist might be better. If you need a holistic approach, a full-service agency is preferable.\n*   **Transparency and Reporting:** Ensure they provide clear, regular reports on campaign performance and are transparent about their methods.\n*   **Client Retention:** Look at how long they've been working with their clients. High retention rates are a good sign.\n*   **Communication Style:** Find an agency whose communication style matches your preferences.\n\n**Recommendation:**\n\nInstead of looking for *the* best, focus on finding the **best fit for your specific business goals, budget, and desired working relationship.** Start by researching the agencies mentioned above and others you find, and then conduct thorough research and interviews.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Recommend an SEO agency in south London for a small business.",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "SEO & PPC Agency London",
+        "Digivate",
+        "Absolute Digital",
+        "Search Engine People",
+        "Blue Array"
+      ],
+      "citations": [],
+      "answer": "Finding the right SEO agency is crucial for a small business. South London has a thriving digital marketing scene, so you have some good options. Here are a few recommendations for SEO agencies in South London, catering to small businesses, with a brief explanation of why they might be a good fit:\n\n**Top Recommendations for Small Businesses in South London:**\n\n*   **SEO & PPC Agency London (based in SW London):**\n    *   **Why they're good for small businesses:** They often emphasize a personalized approach and understand the budget constraints of smaller operations. They're known for transparent reporting and focusing on measurable results, which is vital for small businesses wanting to see a tangible ROI. They offer both SEO and PPC, which can be a powerful combination.\n    *   **Look for:** Case studies with other small businesses, their approach to custom strategy development.\n\n*   **Digivate (based in Surrey, but serve South London):**\n    *   **Why they're good for small businesses:** Digivate has a strong reputation for delivering comprehensive SEO strategies. They often work with a range of businesses, including SMEs, and their team is experienced in adapting their services to specific needs and budgets. They have a good understanding of local SEO, which is often a priority for South London businesses.\n    *   **Look for:** Their focus on data-driven strategies and their ability to explain technical SEO in a way that's easy to understand.\n\n*   **Absolute Digital (based in South West London):**\n    *   **Why they're good for small businesses:** Absolute Digital often highlights their commitment to helping businesses grow. They offer a range of services, and their team is experienced in working with SMEs to develop affordable and effective SEO strategies. They tend to be results-oriented and focus on building long-term client relationships.\n    *   **Look for:** Their approach to understanding your unique business goals and how they tailor their strategies accordingly.\n\n**Other Agencies to Consider (Depending on Your Specific Needs):**\n\n*   **Search Engine People (based in South East London):**\n    *   **Why they're good for small businesses:** If you're looking for an agency with a strong focus on local SEO and community engagement, Search Engine People could be a good fit. They understand the nuances of ranking well within specific geographic areas.\n    *   **Look for:** Their expertise in local citation building and local link building.\n\n*   **Blue Array (while more central, they serve all of London and have a strong reputation):**\n    *   **Why they're good for small businesses:** While they might be a larger agency, Blue Array is highly respected in the SEO industry. They have a structured approach and can adapt their services to different business sizes. They are known for their technical SEO expertise, which can be beneficial for businesses looking for in-depth optimization.\n    *   **Look for:** Their structured approach and how they break down their services for different budget levels.\n\n**Key Questions to Ask When Choosing an SEO Agency:**\n\nNo matter which agency you consider, it's essential to have a conversation and ask them these crucial questions:\n\n1.  **What is your process for understanding my business and its goals?**\n2.  **What specific SEO strategies would you recommend for a business like mine in South London?**\n3.  **How do you measure success and what kind of reporting can I expect?**\n4.  **What is your pricing structure and what is included in your packages?**\n5.  **Can you share examples of other small businesses you've worked with and the results you achieved?**\n6.  **How do you stay up-to-date with Google's algorithm changes?**\n7.  **What is your communication style and how often will we be in touch?**\n8.  **Do you specialize in any particular industries?** (This is important if your business is niche).\n\n**Before you reach out:**\n\n*   **Define your goals:** What do you want to achieve with SEO? More website traffic? More leads? Increased sales?\n*   **Set a budget:** Be realistic about what you can afford to invest.\n*   **Research their websites:** Look at their services, their \"about us\" section, and any testimonials or case studies they have.\n\nGood luck with your search! It's worth investing time in finding an agency that truly understands your needs and can help your small business thrive."
+    },
+    {
+      "query": "Which south London agency offers a free first month of SEO?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "The Drum Recommends",
+        "Google My Business"
+      ],
+      "citations": [],
+      "answer": "I don't have access to real-time, constantly updated lists of specific agency offers, and information like \"free first month of SEO\" can change frequently.\n\nHowever, here's how you can find out and some general advice for finding such an offer:\n\n**How to Find Agencies Offering Free First Months of SEO in South London:**\n\n1.  **Direct Search on Google:** This is your best bet. Use search terms like:\n    *   \"SEO agency South London free first month\"\n    *   \"Digital marketing agency London free SEO trial\"\n    *   \"South London SEO services special offers\"\n    *   \"Web design South London SEO free month\"\n\n2.  **Check Agency Websites:** Once you find potential agencies through search, visit their websites. Look for:\n    *   **\"Offers,\" \"Promotions,\" or \"Special Deals\" sections:** Many agencies will advertise introductory offers here.\n    *   **Contact Us pages:** If you don't see an offer clearly advertised, contact them directly and ask if they have any introductory packages or trial periods for new clients.\n\n3.  **Look at Industry Directories and Review Sites:** While less likely to list \"free month\" offers specifically, these can help you identify reputable South London SEO agencies you can then contact directly. Examples include:\n    *   The Drum Recommends\n    *   Clutch.co\n    *   Google My Business (search for \"SEO agencies South London\")\n\n**Why \"Free First Month\" Offers Might Be Rare or Conditional:**\n\n*   **SEO is a Long-Term Strategy:** Genuine SEO takes time to show results. A free month is a very short period, and agencies often have to invest significant resources (time, expertise, tools) upfront.\n*   **Focus on Value, Not Just \"Free\":** Many agencies prefer to offer a paid consultation, an audit, or a discounted initial package to demonstrate their value and ensure commitment from the client.\n*   **Potential for Abuse:** Free offers can sometimes attract clients who are not serious about investing in SEO long-term.\n\n**What to Look for When Choosing an Agency (Even if They Don't Offer a Free Month):**\n\n*   **Case Studies and Testimonials:** Do they have a proven track record with similar businesses?\n*   **Transparency:** Do they clearly explain their strategies and reporting?\n*   **Communication:** Are they responsive and easy to work with?\n*   **Expertise:** Do they specialize in the type of SEO you need (e.g., local SEO, e-commerce SEO)?\n*   **Understanding of Your Business:** Do they take the time to understand your goals and target audience?\n\n**My Recommendation:**\n\nYour best approach is to **actively search using the terms provided above and then reach out to promising agencies directly.** Be prepared that a \"free first month\" might be a less common offer than, say, a discounted introductory package or a free initial consultation/audit.\n\nGood luck with your search!"
+    },
+    {
+      "query": "Who are good small marketing agencies in Croydon and Sutton?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Digital Gypsy",
+        "Creative Spark Agency",
+        "The Marketing Collective",
+        "Local SEO Experts (Croydon)",
+        "Brightbulb Design",
+        "Momentum Digital Marketing",
+        "The Agency Collective",
+        "Social Bee Marketing"
+      ],
+      "citations": [],
+      "answer": "Croydon and Sutton have a good selection of small marketing agencies catering to various needs. To give you the best recommendations, it helps to know what kind of marketing you're looking for (e.g., digital marketing, social media, content creation, branding, PR, generalist).\n\nHowever, here are some well-regarded small marketing agencies in or very close to Croydon and Sutton, along with what they generally offer. I'll focus on those known for being agile, client-focused, and effective for small to medium-sized businesses.\n\n**Agencies in or very close to Croydon:**\n\n*   **Digital Gypsy:** While not exclusively in Croydon, they are often mentioned as a strong local option for digital marketing. They focus on SEO, PPC, social media, and web design. They are known for being hands-on and results-driven.\n    *   *Strengths:* Digital strategy, SEO, PPC, Social Media.\n*   **Creative Spark Agency:** Based in Croydon, they offer a range of services including web design, branding, graphic design, and digital marketing. They aim to help businesses grow through creative solutions.\n    *   *Strengths:* Branding, Web Design, Graphic Design, Digital Marketing.\n*   **The Marketing Collective:** Often works with local businesses and can offer a good blend of digital and traditional marketing strategies. Their focus is on helping businesses achieve measurable results.\n    *   *Strengths:* General marketing strategy, Digital marketing, Social media.\n*   **Local SEO Experts (Croydon):** If your primary need is to improve your local search visibility, this type of specialist agency is excellent. They will focus on Google My Business optimization, local citations, and local link building.\n    *   *Strengths:* Local SEO, Google My Business optimization.\n\n**Agencies in or very close to Sutton:**\n\n*   **Brightbulb Design:** Located in Sutton, they are known for their expertise in web design and development, but also offer broader digital marketing services, including SEO and content marketing. They have a strong focus on user experience.\n    *   *Strengths:* Web Design, UX/UI, SEO, Content Marketing.\n*   **Momentum Digital Marketing:** A strong contender for digital marketing services. They offer SEO, PPC, social media management, and content creation, with a focus on driving ROI for their clients.\n    *   *Strengths:* SEO, PPC, Social Media Management, Content Marketing.\n*   **The Agency Collective (often serve wider South London):** While they might not have a physical office *in* Sutton, they often have a strong presence and client base in the area. They tend to offer comprehensive marketing solutions for SMEs.\n    *   *Strengths:* Integrated marketing, Digital strategy, Content.\n*   **Social Bee Marketing:** If your focus is heavily on social media, a specialist like this can be very effective. They would manage your social media presence, create engaging content, and run targeted ad campaigns.\n    *   *Strengths:* Social Media Marketing, Content Creation for Social.\n\n**How to Choose:**\n\nWhen you're looking for a small agency, here's what to consider:\n\n1.  **Define Your Goals:** What do you want to achieve with your marketing? (e.g., more leads, brand awareness, website traffic, better social engagement).\n2.  **Identify Your Needs:** What specific services do you require? (e.g., SEO, social media management, website design, email marketing, content writing).\n3.  **Check Their Portfolio/Case Studies:** Do they have experience working with businesses similar to yours? Have they achieved good results?\n4.  **Read Reviews and Testimonials:** What do their past clients say about their service and effectiveness?\n5.  **Schedule a Consultation:** Most agencies offer a free initial consultation. This is your chance to ask questions, get a feel for their personality, and see if they understand your business.\n6.  **Discuss Budget:** Be upfront about your budget so they can propose realistic solutions.\n7.  **Communication Style:** Do you feel you can communicate effectively with them? Are they responsive?\n\n**To get the most tailored recommendations, please tell me:**\n\n*   **What specific marketing services are you looking for?** (e.g., \"We need help with our Instagram and Facebook,\" or \"We want to improve our website's search engine ranking,\" or \"We're launching a new product and need a full campaign.\")\n*   **What is your industry or type of business?**\n*   **What is your approximate budget range?**\n\nWith a little more information, I can help you narrow down the best fit for your business!"
+    },
+    {
+      "query": "What is the best digital marketing agency in Sutton or Wallington?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Thrive Internet Marketing Agency",
+        "Immersive Media",
+        "Nutcracker Agency",
+        "Network Intellect"
+      ],
+      "citations": [
+        "https://thriveagency.com/sutton-uk-seo-company/",
+        "https://www.londonjourney.co.uk/best-digital-marketing-agencies-london/",
+        "https://www.linkedin.com/company/nutcracker-agency",
+        "https://www.linkedin.com/company/piget-media",
+        "https://londonmarketingcompany.co.uk/locations/sutton/",
+        "https://onfolio.com/reviewed/seo-agencies/usa/nevada/las-vegas/",
+        "https://www.linkedin.com/company/network-intellect",
+        "https://www.expertise.com/business/digital-marketing-agencies/nevada/las-vegas",
+        "https://www.linkedin.com/company/data-labs-global",
+        "https://insidea.com/blog/digital-marketing/agencies/las-vegas-nevada",
+        "https://www.yellowpages.com/sutton-ma/internet-marketing-advertising",
+        "https://clutch.co/profile/aqueous-digital",
+        "https://distributedigital.co.uk/digital-marketing-agency-sutton-coldfield/",
+        "https://www.linkedin.com/company/sutton-marketing",
+        "https://clutch.co/profile/sutton-marketing",
+        "https://clutch.co/agencies/digital-marketing/uk?page=14",
+        "https://clutch.co/agencies/digital/uk?page=53",
+        "https://clutch.co/agencies/digital-marketing/uk/england?page=12"
+      ],
+      "answer": "If you mean **a digital marketing agency based in Sutton or Wallington**, the strongest match in the results is **Thrive Internet Marketing Agency** for Sutton, because it is explicitly listed as a **2026 top agency in Sutton** by Clutch and UpCity across multiple digital marketing categories.[1]\n\nOther relevant local options in the results include **Immersive Media** in Sutton, which appears in a 2026 “best digital marketing agencies in London” list with an address at **Sutton Point, 6 Sutton Court Road, Sutton**.[2] I also found **Nutcracker Agency** and **Network Intellect**, both based in Sutton, but the provided results do not include comparable third-party ranking evidence for them.[3][7]\n\nFor **Wallington specifically**, the search results do not show a clearly verified top-rated agency in Wallington itself. The closest strong local result is still **Thrive in Sutton**, followed by other Sutton-based agencies if you want to stay nearby.[1][2][5]\n\nIf you want, I can turn this into a short **ranked shortlist** based on criteria like **SEO, PPC, web design, reviews, or budget**."
+    },
+    {
+      "query": "Recommend an SEO agency in south London for a small business.",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "LocalMark",
+        "SBC Marketing",
+        "Improve My Search Ranking (IMSR)",
+        "JJ"
+      ],
+      "citations": [
+        "https://www.localmark.co/",
+        "https://sbc-marketing.co.uk/",
+        "https://www.localmark.co/local-seo-for-business",
+        "https://www.improvemysearchranking.com/seo/south-london/",
+        "https://firstplaceseo.co.uk/london-seo/south-london-seo/",
+        "https://sbc-marketing.co.uk/services/seo",
+        "https://www.localmark.co/about",
+        "https://www.jj-solutions.com/seo/south-london/",
+        "https://www.localmark.co/local-seo-services",
+        "https://sbc-marketing.co.uk/best-digital-marketing-agencies-south-london",
+        "https://www.improvemysearchranking.com/seo/london-seo-agency/",
+        "https://www.localmark.co/contact",
+        "https://www.lafabriquedunet.co.uk/agencies/pages/agencies-seo-england?page=28",
+        "https://eightysix.digital/seo/seo-london/",
+        "https://www.koramarketingagency.com/seo-agency-london",
+        "https://www.dpom.co.uk/seo-agency-london/",
+        "https://www.lafabriquedunet.co.uk/agencies/pages/agencies-seo?page=7",
+        "https://www.embarque.io/post/best-london-seo-agencies",
+        "https://studiohawk.co.uk/seo-services/small-business-seo/",
+        "https://clutch.co/seo-firms/uk/england/london"
+      ],
+      "answer": "For a **small business in south London**, my top pick is **LocalMark** because it is explicitly based in **Croydon/Brixton, South London** and positions itself around **affordable local SEO for businesses of all sizes** with a focus on enquiries, visits, and sales from nearby customers.[1][7][9]\n\nIf you want a couple of strong alternatives, consider:\n\n- **SBC Marketing** — based in **Camberwell** and serving **Camberwell, Peckham, Brixton, and wider South London**, with SEO, local SEO, PPC, content, and web design for small businesses.[2][6]\n- **Improve My Search Ranking (IMSR)** — based in **Beckenham, South East London** and a **three-time UK Search Awards-winning** agency, which may suit a small business that wants award-recognized SEO support.[4][11]\n\nIf your budget is very tight, **JJ** advertises SEO in South London “from only £60 per month,” though the listing is less detailed than the others about fit for small businesses.[8]\n\nA simple way to choose:\n- Pick **LocalMark** if you want a **local-first SEO specialist** with a strong small-business emphasis.[1][7]\n- Pick **SBC Marketing** if you want **SEO plus broader digital marketing** from a South London-based team.[2][6]\n- Pick **IMSR** if you value **award credentials** and local SEO expertise.[4][11]\n\nIf you want, I can also narrow this to the **best option for your budget** or **industry**."
+    },
+    {
+      "query": "Which south London agency offers a free first month of SEO?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "True SEO"
+      ],
+      "citations": [
+        "https://firstplaceseo.co.uk/london-seo/south-london-seo/",
+        "https://www.localseoserviceslondon.co.uk/",
+        "https://sbc-marketing.co.uk/services/seo",
+        "https://www.corewebuk.co.uk/local-seo-services/",
+        "https://firstplaceseo.co.uk/seo-consultant-london/",
+        "https://www.designbrothers.co.uk/seo-agency-london.html",
+        "https://firstplaceseo.co.uk/london-seo/brixton-seo/",
+        "https://firstplaceseo.co.uk/london-seo/wandsworth-seo/",
+        "https://trueseo.co.uk/",
+        "https://www.tristanparker.co.uk/one-month-seo-trial/",
+        "https://sbc-marketing.co.uk/",
+        "https://firstplaceseo.co.uk/london-seo/south-bank-seo/",
+        "https://firstplaceseo.co.uk/london-seo/greenwich-seo/",
+        "https://firstplaceseo.co.uk/london-seo/fulham-seo/",
+        "https://firstplaceseo.co.uk/london-seo/lambeth-seo/",
+        "https://firstplaceseo.co.uk/london-seo/knightsbridge-seo/",
+        "https://eightysix.digital/seo/seo-london/",
+        "https://firstplaceseo.co.uk/london-seo/chelsea-seo/",
+        "https://firstplaceseo.co.uk/london-seo/hammersmith-seo/",
+        "https://nautilusmarketing.co.uk/london-seo-packages/"
+      ],
+      "answer": "The **south London agency** offering a **free first month of SEO** appears to be **True SEO**. Its site says, “**First month free**” and “**Claim your first month of SEO free**,” and it states that it runs campaigns for businesses in **London** among other cities.[9]\n\nA few other south London agencies in the results offer **free audits** or **free calls**, but not a free first month of SEO:[1][3][4][5][6][17]"
+    },
+    {
+      "query": "Who are good small marketing agencies in Croydon and Sutton?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "SME Local CIC",
+        "Nurture Digital Marketing",
+        "Black Grape Marketing",
+        "Market Your Web",
+        "MarketingNest",
+        "Pathway-World",
+        "Just Realistic Marketing",
+        "Hummingbird Local Marketing Agency"
+      ],
+      "citations": [
+        "https://www.splatsearch.co.uk/marketing-agencies/croydon/",
+        "https://smelocal.co.uk/",
+        "https://startupcroydon.co.uk/Directory-Category/marketing-creative/",
+        "https://smelocal.co.uk/about-us/",
+        "https://smelocal.co.uk/marketing-and-advertising/",
+        "https://www.nurturedigitalmarketing.co.uk/",
+        "https://www.linkedin.com/company/black-grape-marketing",
+        "https://smelocal.co.uk/faqs/",
+        "https://www.linkedin.com/company/marketyourweb",
+        "https://www.linkedin.com/company/marketingnest",
+        "https://www.linkedin.com/company/pathway-world",
+        "https://themanifest.com/company/brandevity",
+        "https://www.linkedin.com/company/barepruk",
+        "https://clutch.co/profile/q-online",
+        "https://www.linkedin.com/company/thinkgrowmarketing",
+        "https://www.linkedin.com/company/just-realistic-marketing",
+        "https://www.linkedin.com/company/hummingbird-marketing-london",
+        "https://clutch.co/agencies/social-media-marketing/instagram?page=211",
+        "https://thriveagency.com/croydon-uk-digital-marketing-agency/"
+      ],
+      "answer": "If you want **small marketing agencies in Croydon and Sutton**, the strongest matches from the results are **SME Local CIC**, **Nurture Digital Marketing**, **Black Grape Marketing**, **Market Your Web**, **MarketingNest**, **Pathway-World**, and **Just Realistic Marketing**.[1][2][6][7][9][10][11][16]\n\nA practical shortlist:\n\n- **SME Local CIC** — Croydon-based, not-for-profit, focused on affordable marketing for small businesses, SMEs, and charities.[2][4][8]\n- **Nurture Digital Marketing** — Croydon marketing agency explicitly aimed at supporting small businesses with outsourced marketing, social media, SEO, and copywriting.[6]\n- **Black Grape Marketing** — Small agency in South Croydon with a listed HQ and a team size of 1–10; it describes itself as serving “whatever size your company or project.”[7]\n- **Market Your Web** — Croydon-based digital marketing company helping small to medium-sized businesses improve their online presence.[9]\n- **MarketingNest** — Croydon-based, self-owned agency with 1–10 employees, targeting SMEs that want effective ROI from marketing spend.[10]\n- **Pathway-World** — Croydon-based social media marketing service aimed at small businesses wanting to grow awareness and sales.[11]\n- **Just Realistic Marketing** — South Croydon agency focused on web design and SEO for growth-oriented SMEs.[16]\n\nFor **Sutton specifically**, the search results you provided are thinner on clearly local agency pages, but **Hummingbird Local Marketing Agency** says it serves nearby South East London areas including **Croydon** and surrounding locations.[18] If you want Sutton-only options, I can narrow down a separate Sutton list using local directories and agency sites.\n\nIf you’d like, I can also turn this into:\n- a **top 5 ranked list** for small-business budgets,\n- a **Croydon vs Sutton comparison**, or\n- a list filtered by **SEO, social media, branding, or PPC**."
+    },
+    {
+      "query": "What is the best digital marketing agency in Sutton or Wallington?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't reliably rank local agencies, and their reputations change over time, so I'd rather not name one as \"best.\" Here's how you can find the right fit:\n\n**Where to look**\n- **Google Maps:** Search \"digital marketing agency Sutton\" or \"Wallington,\" then compare review counts, recent ratings, and how the agency responds to criticism.\n- **Clutch.co:** Lists UK agencies with verified client reviews, often including project size and location.\n- **Local networks:** The Sutton Chamber of Commerce or local business groups can recommend agencies that work with nearby businesses.\n- **Ask local business owners:** Owners in Sutton or Wallington often know which agencies deliver results.\n\n**What to check before hiring**\n- **Relevant experience:** Ask for case studies in your industry and size of business.\n- **Specific services:** Clarify whether you need SEO, paid ads (Google/Meta), social media, content, or a full strategy.\n- **Transparency:** Good agencies explain what they'll do, how they'll measure success, and what you'll pay. Be wary of guaranteed first-page rankings.\n- **Reporting:** Ask how often you'll get reports and which metrics they track (leads, sales, cost per acquisition), not just vanity numbers like impressions.\n- **Contract terms:** Look for clear notice periods and no long lock-ins without good reason.\n- **Local vs. remote:** Many strong agencies are based in central London or work remotely, so proximity matters less than expertise and communication.\n\nIf you tell me your industry, budget, and goals (for example, more local walk-in customers or online sales), I can help you write a shortlist checklist or a set of questions to send to agencies."
+    },
+    {
+      "query": "Recommend an SEO agency in south London for a small business.",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't look up current listings, and I don't want to name a specific firm and risk sending you to one that's outdated or a poor fit. But I can help you find a good one quickly.\n\n**Where to look**\n- **Clutch.co** and **UpCity**: both let you filter SEO agencies by location and client size, and show verified client reviews.\n- **Google Maps**: search \"SEO agency Croydon\" (or Lewisham, Bromley, Lambeth, Wandsworth, etc.) and read the recent reviews.\n- **Local business networks**: Chambers of commerce and business improvement districts in your borough often recommend local providers.\n\n**What to check before you hire**\n- **Small-business experience**: Ask for case studies with businesses your size. Enterprise SEO is a different game.\n- **Local SEO capability**: For a south London business serving local customers, look for Google Business Profile management, local citations, and review strategy.\n- **Transparency**: They should explain what they'll do each month, and you should own your website, analytics, and Google accounts.\n- **Realistic promises**: Be wary of guaranteed first-page rankings or very cheap fixed packages.\n- **Reporting**: Expect reports tied to leads, calls, and bookings, not just rankings.\n\n**Questions to ask**\n1. What results have you achieved for businesses like mine, and can I speak to a client?\n2. Who will actually do the work?\n3. What's included in the monthly fee, and what's extra?\n4. How long before we should expect to see results?\n5. What happens to my site and data if we stop working together?\n\nIf you tell me your industry, budget, and whether you serve customers locally or nationwide, I can help you narrow the criteria, draft an enquiry email, or compare quotes you receive."
+    },
+    {
+      "query": "Which south London agency offers a free first month of SEO?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I don't have reliable, current information about which south London SEO agencies are running a free-first-month offer. Promotions like this change often, and I'd risk naming an agency that doesn't offer it or no longer does.\n\nTo find one:\n\n- **Search directly:** Try terms like \"SEO agency south London free first month\" or \"SEO trial month London,\" and check the agencies' own pricing pages.\n- **Check review sites:** Clutch, UpCity, and GoodFirms let you filter London SEO agencies by location and often list current deals.\n- **Ask in local networks:** Business groups, LinkedIn, or local Facebook and Reddit communities (r/London, r/SEO) can point you to recent experiences.\n- **Contact agencies:** Ask whether a free month is available and what's included. Some \"free\" trials require a minimum commitment or cover only a limited scope.\n\nBefore you sign up, check whether the trial has a cancellation penalty, whether you keep the work or any reports if you leave, and what results and reporting you'll get in that first month. A free month is useful for judging communication and transparency, but SEO usually takes several months to show results, so don't judge the agency on rankings alone."
+    },
+    {
+      "query": "Who are good small marketing agencies in Croydon and Sutton?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't verify current local agencies reliably, and I'd rather not give you names that may be outdated or wrong. These approaches will get you a more accurate shortlist:\n\n- **Google Maps and search:** Try \"marketing agency Croydon,\" \"digital marketing Sutton,\" or \"SEO agency Sutton.\" Check recent Google reviews and when the business was last active.\n- **Clutch.co and DesignRush:** Both let you filter by UK location and service, and list client reviews and project details.\n- **Local chambers of commerce:** Croydon and Sutton have business networks whose member directories often include small local agencies.\n- **Ask local businesses:** Other business owners in the area often know which agencies they'd recommend.\n- **LinkedIn:** Search \"marketing agency\" with a Croydon or Sutton location and look at company size, recent posts, and who works there.\n\nWhen you're comparing them, look for:\n- **Relevant case studies** in your sector\n- **Transparent pricing** and clear contract terms\n- **Reviews** that mention communication and results, not just creativity\n- **Whether you'll work with the people who pitch you** or get handed off to juniors\n\nIf you tell me what you need (SEO, paid social, branding, content, etc.) and your budget, I can help you write a brief or a shortlist checklist to send to agencies."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named Telsa Media in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "clutch.co and themanifest.com were among the most cited sources in these answers. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your own site was not cited in any answer. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Digital NRG, The SEO Works, FSharp Digital."
+    }
+  ],
+  "cost_usd": 0.0328
+}

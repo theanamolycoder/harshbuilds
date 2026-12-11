@@ -1,0 +1,352 @@
+{
+  "niche": "Marketing agencies for tradespeople in the UK",
+  "client": "We Grow Trades",
+  "brands": [
+    "We Grow Trades",
+    "Hibu",
+    "Brainlabs",
+    "Jellyfish",
+    "Impression",
+    "NICEIC",
+    "FMB",
+    "Yell Pro",
+    "Digitaloft",
+    "Guerilla Marketing",
+    "Reflex Agency",
+    "Hooch",
+    "Local Webmasters",
+    "Trades Digital",
+    "Riley Marketing",
+    "Built for Local",
+    "Unavoidable Marketing",
+    "One Base Media",
+    "The Plumbers Marketing Company",
+    "BlackBird Marketing",
+    "SearchHawk",
+    "DPOM",
+    "JDR Group",
+    "Heavyweight Digital",
+    "Impact Digital",
+    "BW-Digital",
+    "Social Gravity",
+    "Zainfy",
+    "PositionWorks",
+    "Dandy Marketing",
+    "Edge Digital",
+    "PhD Networks",
+    "TradeAds",
+    "Keystone Agency",
+    "Trustmark Trades",
+    "Trade Accelerate",
+    "BUILD YOUR TRADE",
+    "Roofer Leads",
+    "Pura Media",
+    "Builders Branding",
+    "Get Work",
+    "Lead Gems",
+    "Local Services Ads"
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "queries": [
+    "What is the best marketing agency for plumbers in the UK?",
+    "Who does Google Ads for electricians and builders in the UK?",
+    "Is there a UK marketing agency that only works with trade businesses?",
+    "Which agency can help a roofer get more leads online in the UK?"
+  ],
+  "run_date": "2026-12-11",
+  "sample": false,
+  "answers": [
+    {
+      "query": "What is the best marketing agency for plumbers in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Hibu"
+      ],
+      "citations": [],
+      "answer": "There isn’t a single “best” marketing agency for plumbers in the UK — the right one depends on your goals, budget, location and whether you want national or local growth. I can help pick the best fit if you tell me a bit about your business, but here’s a practical way to decide and what to look for.\n\nKey questions to answer first\n- Do you want more local leads (within a town/city) or to expand regionally/nationally?\n- Monthly marketing budget (rough range)?\n- Main priority: SEO/Google Business Profile, paid ads (Google/Facebook), website & conversion, online reputation/reviews, or a mix?\n- Size of business (sole trader, small team, multi-van/covering many towns)?\n- Do you already have a website and Google Business Profile?\n\nWhat a great plumber-focused marketing agency should offer\n- Proven local SEO and Google Business Profile optimisation for trades\n- Strong track record of generating phone/call-leads and booked jobs (case studies)\n- Transparent reporting and lead attribution (how many real leads/calls)\n- Reputation/review management and local citation building\n- Conversion-focused website design (mobile-first, clear call-to-action)\n- PPC management tuned for high-intent local searches (call extensions, location targeting)\n- Fair pricing model: performance-focused or clear deliverables rather than vague promises\n\nTypes of providers to consider\n- Specialist trade/contractor agencies: know how trades get customers and show relevant case studies.\n- Local digital agencies: good for local targeting and personal contact.\n- National SME marketing firms (e.g., Hibu/Yell-style providers): can scale but sometimes less hands-on.\n- Freelance/local consultants: cheaper and flexible if you have a small budget and want one-to-one support.\n\nHow to evaluate agencies\n- Ask for 2–3 plumbing or trades case studies + references.\n- Request examples of measurable results (leads/month, cost-per-lead, organic traffic increases).\n- Confirm what “lead” means (phone call, form, booked job) and how they track it.\n- Minimum contract length, cancellation terms and any setup fees.\n- Who does the work (in-house team or outsourced freelancers)?\n\nTypical monthly budgets (ballpark)\n- Very small/local: £300–£800 (basic SEO/GMB + local citations)\n- Growth/competitive local: £800–£2,000 (strong SEO + some PPC + CRO)\n- Aggressive expansion/lead-buying: £2,000+ (heavy PPC + regional SEO + conversion optimisation)\n\nIf you want, I can:\n- Recommend 4–6 UK agencies that specialise in plumbers/trades based on your budget and region, with quick pros/cons for each.\n- Draft a shortlist of questions to send to agencies for quotes.\n\nTell me: your location, monthly budget, and top priority (local leads, more booked jobs, website redesign, etc.), and I’ll make a tailored shortlist."
+    },
+    {
+      "query": "Who does Google Ads for electricians and builders in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Brainlabs",
+        "Jellyfish",
+        "Impression"
+      ],
+      "citations": [],
+      "answer": "Do you mean you want actual agency names or help finding someone local for your area and budget? I can shortlist options if you tell me where in the UK you are and how much you’d plan to spend monthly on ads.\n\nMeanwhile, here’s a quick, practical way to find reliable Google Ads managers who work with electricians and builders, plus what to check when choosing one.\n\nWhere to find them\n- Google Partners directory — filter by region and “Search Ads” specialists.  \n- Search Google for “Google Ads for tradespeople / electricians / builders + [town/region]”.  \n- Lead-generation platforms (Rated People, MyBuilder, Checkatrade) — many also offer managed PPC or can recommend marketing partners.  \n- Freelance platforms (Upwork, Bark) for independent PPC specialists.  \n- LinkedIn — search for PPC specialists who list “trades” or “construction” in their case studies.  \n- Local digital agencies — many will run trade-focused PPC even if not niche.\n\nRed flags and vetting checklist\n- Ask for case studies showing measurable results for electricians/builders (leads, cost-per-lead, conversion rates).  \n- Check Google Partner / Google Ads certifications.  \n- Request examples of landing pages, call-tracking setup and conversion tracking.  \n- Ask about local geo-targeting experience and negative keyword strategies (to avoid irrelevant clicks).  \n- Get clear pricing (management fee vs % of ad spend) and minimum contract length.  \n- Ask for reporting cadence and KPIs (leads, CPL, ROI).  \n- Look for transparent billing and access to the Ads account (you should be able to see it).\n\nTypical providers you’ll find\n- National PPC agencies that handle trade clients (e.g., Brainlabs, Jellyfish, Impression) — good for bigger budgets.  \n- Specialist/smaller agencies or freelancers who focus on local trades — better for more hands-on, lower-budget work.  \n- Lead-gen platforms (Rated People, MyBuilder, Checkatrade) — pay-per-lead rather than pure Google Ads management.\n\nIf you tell me your town/city and monthly ad budget I’ll shortlist 4–6 agencies/freelancers (with links and why each might fit) and suggested interview questions tailored to electricians/builders."
+    },
+    {
+      "query": "Is there a UK marketing agency that only works with trade businesses?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "NICEIC",
+        "FMB"
+      ],
+      "citations": [],
+      "answer": "Short answer: Yes — there are UK marketing agencies that specialise in, and some that only take, trade businesses (plumbers, electricians, builders, plasterers, landscapers, etc.). Many agencies position themselves as “marketing for trades” or “tradespeople marketing” and focus purely on lead generation and local marketing for trade firms.\n\nIf you want to find one quickly, options and next steps:\n\n1. Search phrases to use\n   - “marketing agency for trades UK”\n   - “marketing for tradespeople”\n   - “trade marketing agency [your town/region]”\n   - “plumber marketing agency UK”, “electrician marketing agency UK” (insert your trade)\n\n2. Where to look\n   - Google (look for case studies and client lists)\n   - LinkedIn (search agencies that list “trades” or “contractors” as specialism)\n   - Facebook groups and forums for UK tradespeople (members often recommend agencies)\n   - Trade bodies (NICEIC, FMB, Federation of Master Builders) or aggregator sites (Rated People, Checkatrade) — some partner with specialist marketers\n   - Trustpilot/Google Reviews for reputation checks\n\n3. How to vet them (questions to ask)\n   - Do you only work with trade businesses, or do you take other industries?\n   - Can you send case studies and client contactable references in my trade?\n   - What typical results do you deliver (cost per lead, conversion rates, average job value)?\n   - Do you offer exclusivity in my local area or for my trade?\n   - What’s included (website, SEO, Google Ads, Facebook, CRM/lead handling)?\n   - How are leads tracked and reported?\n   - Contract length, fees, and exit terms\n\n4. Other tips\n   - Ask for proof of trade-specific experience (e.g., before/after results for plumbers/electricians).\n   - Be wary of agencies promising fixed numbers of “guaranteed” leads without clear tracking.\n   - Consider whether you want a UK-wide specialist or a local agency that knows your local markets.\n\nIf you’d like, tell me:\n- the specific trade (e.g., plumber, roofer),\n- your region (e.g., London, Manchester),\nand I can draft a shortlist of likely specialist agencies and a short outreach email you can send to them."
+    },
+    {
+      "query": "Which agency can help a roofer get more leads online in the UK?",
+      "engine": "ChatGPT",
+      "model": "openai/gpt-5-mini",
+      "mentioned": [
+        "Yell Pro",
+        "Hibu"
+      ],
+      "citations": [],
+      "answer": "Short answer\n- It depends what you want (long‑term SEO, pay‑per‑lead, or paid ads). If you want immediate, bookable leads use lead marketplaces (Bark, Rated People, Checkatrade, MyBuilder, TrustATrader). If you want sustainable online enquiries, use a UK digital agency that specialises in local trades/roofers (local SEO + Google Ads + reputation management + conversion optimisation).\n\nWhich kinds of agencies/platforms to consider\n1. Lead marketplaces (fast leads)\n   - Bark, Rated People, MyBuilder, Checkatrade, TrustATrader, Yell Pro.\n   - Pros: quick leads; cons: leads can be competitive/expensive and variable quality.\n\n2. Local SEO / PPC agencies that work with trades\n   - These run Google Business Profile optimisation, local SEO, Google Ads, and conversion improvements for roofer websites.\n   - Pros: sustainable, builds organic traffic and local visibility; cons: takes time and needs investment.\n\n3. Specialist trade-marketing agencies\n   - Some agencies focus on tradespeople (roofers, plumbers, builders). They understand industry-specific conversions: gallery projects, warranties, reviews, emergency callouts.\n\n4. Full-service digital agencies\n   - Website, SEO, content, paid social (Facebook/Instagram), review management and CRM integration.\n\nPractical, UK‑specific options (platforms + well-known suppliers)\n- For immediate leads: Bark, Rated People, MyBuilder, Checkatrade, TrustATrader, Yell.\n- For ongoing marketing help: look for local SEO/PPC agencies that explicitly mention “roofers”, “building trades” or “local trades”. Many reputable local agencies exist regionally; Yell/Hibu offer managed marketing packages too.\n\nHow to choose an agency (quick checklist)\n- Do they have case studies for roofers or other trades?\n- Can they show local SEO results (rankings, organic lead numbers) and PPC ROAS examples?\n- Do they manage Google Business Profile and review generation?\n- What’s the reporting cadence and KPIs (leads, cost per lead, phone calls)?\n- What’s the contract length and cancellation terms?\n- Do they integrate with your CRM or job-management software?\n- Ask for references from other roofers in the UK.\n\nTypical budgets (ballpark)\n- Lead marketplaces: pay per lead from ~£10–£100+ depending on job size/competition.\n- Google Ads (managed): expect monthly ad spend of £500+ and management fees £250–£1,000+ depending on agency.\n- Local SEO + website: initial setup £800–£4,000; ongoing £200–£1,000+/month.\n- Review management, social and CRO will add further costs.\n\nSuggested next steps (fast)\n1. If you need immediate work: sign up to 1–2 lead platforms (Bark, Rated People) and set a budget for a week to test lead quality.\n2. For long term: shortlist 3 local agencies that show roofing case studies. Ask for a free audit and 90‑day plan.\n3. Ensure Google Business Profile is claimed and optimised, get 5+ recent customer reviews, add project photos and clear CTAs on your site.\n\nIf you want, tell me:\n- your town/region in the UK,\n- monthly budget for marketing,\n- whether you prefer pay‑per‑lead or long‑term growth,\n\nand I’ll shortlist a few agencies/platforms that are a good fit."
+    },
+    {
+      "query": "What is the best marketing agency for plumbers in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Pinpointing the \"best\" marketing agency for plumbers in the UK is tricky because the ideal agency depends on your specific needs, budget, location, and growth goals. What works for a large national chain might not be suitable for a solo plumber in a rural area.\n\nHowever, I can guide you on how to find the **best-fit** agency and highlight common characteristics and types of agencies that tend to perform well for plumbing businesses.\n\n**What to Look For in a Marketing Agency for Plumbers:**\n\n*   **Industry Specialization or Proven Success in Trade Services:** Agencies that understand the unique challenges and opportunities for plumbers (e.g., local SEO, emergency call-out marketing, customer trust, seasonal demand) will be more effective. Look for case studies and testimonials from other trade businesses.\n*   **Local SEO Expertise:** This is crucial for plumbers. Customers usually search for \"plumber near me\" or \"emergency plumber [your town]\". An agency strong in local SEO will help you rank high in Google Maps and local search results.\n*   **Reputation Management:** Online reviews (Google, Trustpilot, etc.) are vital for plumbers. The agency should have a strategy for encouraging positive reviews and managing any negative feedback.\n*   **Website Design & Development:** Your website is your online storefront. It needs to be professional, mobile-friendly, easy to navigate, and clearly showcase your services, emergency contact, and service area.\n*   **Pay-Per-Click (PPC) Advertising Experience:** Google Ads can be highly effective for capturing immediate demand, especially for emergency services. The agency should have experience managing campaigns for local service businesses.\n*   **Content Marketing & Blogging:** While not always a top priority, relevant blog content (e.g., \"how to fix a leaky tap,\" \"signs you need a new boiler\") can attract organic traffic and establish you as an expert.\n*   **Social Media Marketing (Strategic):** While not as critical as SEO for immediate lead generation, a strategic social media presence can build brand awareness and community engagement.\n*   **Clear Reporting & Transparency:** You should understand what the agency is doing, what results they're achieving, and how your budget is being spent.\n*   **Understanding of Your Target Audience:** Do they understand who your ideal customer is and how to reach them?\n*   **Scalability:** Can they grow with your business?\n\n**Types of Agencies to Consider:**\n\n1.  **Specialist Trade Marketing Agencies:** These agencies focus *solely* on marketing for tradespeople (plumbers, electricians, roofers, etc.). They have a deep understanding of the industry and often have established processes and tools for these businesses.\n    *   **Pros:** Highly relevant expertise, likely to have existing relationships with trade publications or platforms, understand the sales cycle.\n    *   **Cons:** May be more expensive due to specialization, might not be as innovative in broader marketing strategies.\n\n2.  **Full-Service Digital Marketing Agencies with Trade Experience:** Many general digital marketing agencies have teams that specialize in specific industries. If they have a strong portfolio of successful trade clients, they can be a great option.\n    *   **Pros:** Broader range of digital marketing services, potentially more cost-effective than highly specialized agencies, may bring fresh perspectives.\n    *   **Cons:** You need to ensure they truly understand the nuances of plumbing marketing, not just \"general lead generation.\"\n\n3.  **Local Marketing Agencies:** These agencies focus on helping local businesses in a specific geographic area. If you operate in a particular region, a strong local agency can be very effective, especially for SEO.\n    *   **Pros:** Deep understanding of the local market, strong relationships with local media, excellent for local SEO.\n    *   **Cons:** May lack broader digital marketing expertise if you plan to expand nationally.\n\n**How to Find and Vet Agencies:**\n\n1.  **Ask for Recommendations:**\n    *   **Other Plumbers:** Talk to successful plumbers in your area or network. What marketing are they using? Who do they recommend?\n    *   **Industry Associations:** Plumbing associations might have partnerships or recommendations.\n    *   **Business Networks:** Local chambers of commerce or BNI groups can be good sources.\n\n2.  **Search Online:**\n    *   **Keywords:** Use terms like \"plumbing marketing UK,\" \"digital marketing for plumbers,\" \"local SEO for trades UK,\" \"marketing agency for tradespeople.\"\n    *   **Check their websites:** Look for case studies, client testimonials (especially from plumbers or similar trades), and evidence of their expertise in local SEO and lead generation.\n\n3.  **Review Their Own Marketing:** How well do they market themselves? Is their website professional? Do they rank well in search results for their own services?\n\n4.  **Request Proposals & Consultations:**\n    *   **Don't just ask for a price.** Have a detailed conversation about your business, your goals, and your challenges.\n    *   **See if they ask good questions.** A good agency will want to understand your business inside and out.\n    *   **Ask for specific strategies.** How will they improve your local search rankings? What kind of ad campaigns would they run? How will they track results?\n    *   **Ask for examples of their work** and for references from similar clients.\n\n**Important Considerations:**\n\n*   **Budget:** Marketing costs vary significantly. Be realistic about what you can afford and what results you can expect for that investment.\n*   **Your Involvement:** You'll still need to be involved. Your knowledge of your business and your customers is invaluable.\n*   **Long-Term Partnership:** Marketing is an ongoing process. Look for an agency you can build a long-term relationship with.\n\n**Agencies You Might Encounter (Examples to Illustrate Types, NOT Endorsements):**\n\nWhile I can't definitively name *the* best, here are types of agencies and things to look for in their offerings. You'll find many agencies will fall into these categories.\n\n*   **Agencies specializing in local service businesses:** Search for agencies that explicitly mention \"home services marketing,\" \"trades marketing,\" or \"local lead generation.\" They often have packages tailored to businesses like yours.\n*   **Agencies with strong SEO and PPC departments:** Look for those that highlight their expertise in these areas. Many digital marketing agencies offer these as core services.\n\n**Instead of asking \"Who is the best?\", ask yourself:**\n\n*   \"What are my top marketing priorities right now (e.g., more emergency calls, building brand awareness, getting more boiler installations)?\"\n*   \"What is my marketing budget?\"\n*   \"What kind of relationship do I want with an agency (hands-on, hands-off)?\"\n\nBy answering these questions, you'll be much better equipped to identify the agency that is the **best fit for *your* plumbing business in the UK.** Good luck!"
+    },
+    {
+      "query": "Who does Google Ads for electricians and builders in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Google Ads is a platform that **any electrician or builder in the UK can use** to advertise their services. It's not a service provided by a specific company for these professions.\n\nInstead, it's a **self-serve advertising system** where businesses create their own ad campaigns.\n\nHowever, to help electricians and builders effectively use Google Ads, many **digital marketing agencies and freelancers specialize in this area.** These professionals offer services to:\n\n*   **Set up and manage Google Ads campaigns** specifically for tradespeople.\n*   **Target local customers** who are searching for electrical or building services.\n*   **Optimize campaigns** for better results and ROI.\n*   **Create compelling ad copy and landing pages.**\n*   **Track performance** and provide reports.\n\n**So, to answer your question more directly:**\n\n*   **Google Ads itself:** Is the platform used by electricians and builders.\n*   **Who uses Google Ads for them:**\n    *   **The electricians and builders themselves** (if they have the expertise or time).\n    *   **Digital marketing agencies and freelance specialists** who focus on helping tradespeople grow their business online.\n\n**If you are an electrician or builder in the UK looking for help with Google Ads, you would typically search for:**\n\n*   \"Google Ads management for electricians UK\"\n*   \"Digital marketing for builders UK\"\n*   \"Local SEO for tradespeople UK\"\n*   \"PPC agency for construction companies UK\"\n\nThese searches will lead you to companies and individuals who offer these specialized services."
+    },
+    {
+      "query": "Is there a UK marketing agency that only works with trade businesses?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Yes, there are likely UK marketing agencies that *specialize* in or have a *strong focus* on working with trade businesses. While it's less common to find an agency that *exclusively* works with trade businesses and turns away all other clients, many agencies build significant expertise and a client base within this sector.\n\nHere's how to approach finding them and what to look for:\n\n**What to Look For:**\n\n*   **Specialization in B2B or Industrial Sectors:** Many agencies that focus on Business-to-Business (B2B) marketing or specific industrial sectors will naturally include trade businesses in their clientele.\n*   **Case Studies and Testimonials:** Look for agencies that prominently showcase their work with tradespeople (plumbers, electricians, builders, roofers, landscapers, HVAC engineers, etc.). Their case studies should demonstrate measurable results relevant to trade businesses (e.g., lead generation, website traffic, local search ranking improvements).\n*   **Understanding of Trade Business Challenges:** A good agency for trade businesses will understand your specific needs, such as:\n    *   Local SEO (getting found by customers in your service area)\n    *   Reputation management (reviews are crucial)\n    *   Lead generation (how to get qualified inquiries)\n    *   Targeting specific demographics\n    *   The importance of clear, practical communication\n    *   Budget constraints common in smaller trade businesses\n*   **Services Offered:** They should offer services that are particularly beneficial for trades, such as:\n    *   Website design and development (mobile-friendly is essential)\n    *   Search Engine Optimization (SEO) - especially local SEO\n    *   Pay-Per-Click (PPC) advertising (Google Ads for local searches)\n    *   Social media marketing (often focused on visual proof of work)\n    *   Content marketing (blog posts, guides relevant to home improvement)\n    *   Email marketing\n    *   Reputation management and review generation\n*   **Agency Size and Structure:** Smaller, more agile agencies might be more attuned to the needs of individual trade businesses, while larger agencies might have dedicated teams for specific sectors.\n\n**How to Find Them:**\n\n1.  **Google Search (Targeted Keywords):**\n    *   \"Marketing for plumbers UK\"\n    *   \"Digital marketing for electricians UK\"\n    *   \"Trade business marketing agency UK\"\n    *   \"Local SEO for tradespeople UK\"\n    *   \"Marketing for builders UK\"\n    *   \"B2B marketing for construction UK\"\n\n2.  **Industry Associations:** Check the websites of trade associations in the UK (e.g., Federation of Master Builders, NICEIC for electricians, CIPHE for plumbers). They sometimes have lists of recommended suppliers or partners.\n\n3.  **Referrals:** Ask other successful trade businesses in your area who they use for marketing. Word-of-mouth is powerful in the trades.\n\n4.  **LinkedIn:** Search for marketing agencies and filter by industry or location. Look at the people who work there and what their specialties are.\n\n**Examples of Agencies (This is not an endorsement, but rather types of agencies you might find):**\n\nYou'll find agencies that explicitly state they work with trades, or those with a strong portfolio in B2B or local service businesses. Some examples of the *types* of agencies that focus on this sector might include:\n\n*   **Digital Marketing Agencies with a Local SEO/Service Area Focus:** Many agencies excel at driving local leads, which is directly applicable to trades.\n*   **Agencies Specializing in Home Services Marketing:** Some agencies specifically target businesses within the home improvement and maintenance sectors.\n*   **B2B Marketing Agencies with Experience in Industrial/Trade Clients:** These agencies understand how to market to other businesses, which can be relevant for trades supplying to other trades or commercial clients.\n\n**When you find potential agencies, always:**\n\n*   **Check their website thoroughly.**\n*   **Look at their client list or case studies.**\n*   **Read testimonials.**\n*   **Request a consultation to discuss your specific needs.** This is the best way to gauge their understanding and suitability.\n\nWhile a \"trade-only\" agency might be rare, there are definitely many UK marketing agencies highly experienced and successful in working with trade businesses. Your goal should be to find one that understands your sector and can deliver results for you."
+    },
+    {
+      "query": "Which agency can help a roofer get more leads online in the UK?",
+      "engine": "Gemini",
+      "model": "google/gemini-2.5-flash-lite",
+      "mentioned": [
+        "Impression",
+        "Digitaloft",
+        "Guerilla Marketing",
+        "Reflex Agency",
+        "Hooch",
+        "Local Webmasters",
+        "Trades Digital"
+      ],
+      "citations": [],
+      "answer": "There are many agencies in the UK that can help a roofer get more leads online. The best choice for you will depend on your specific needs, budget, and what you're looking for in a partner.\n\nHere's a breakdown of the types of agencies and some examples, along with factors to consider:\n\n**Types of Agencies and Their Services:**\n\n*   **Digital Marketing Agencies (General):** These agencies offer a broad range of services, including:\n    *   **Search Engine Optimization (SEO):** Improving your website's visibility in search engine results (like Google) for relevant keywords (e.g., \"roof repairs London,\" \"new roof installer Manchester\").\n    *   **Pay-Per-Click (PPC) Advertising:** Running targeted ads on Google and other platforms to reach people actively searching for roofing services.\n    *   **Social Media Marketing:** Creating engaging content and running targeted ads on platforms like Facebook and Instagram to build brand awareness and generate leads.\n    *   **Content Marketing:** Creating valuable content (blog posts, guides, case studies) that attracts and educates potential customers.\n    *   **Website Design & Development:** Ensuring you have a professional, user-friendly, and conversion-optimized website.\n    *   **Local SEO:** Focusing on optimizing your online presence for local searches, which is crucial for roofers.\n\n*   **Specialist Trades Marketing Agencies:** These agencies focus specifically on marketing for tradespeople like roofers, plumbers, electricians, etc. They often have a deep understanding of the industry's challenges and opportunities. They might offer:\n    *   All the services of a general digital marketing agency but with a trade-specific slant.\n    *   Specific lead generation packages tailored for roofers.\n    *   Partnerships with trade directories or platforms.\n\n*   **SEO Agencies:** If your primary goal is to rank higher organically in search results, an SEO-focused agency will be a good fit.\n\n*   **PPC/Advertising Agencies:** If you want immediate visibility and are willing to pay for clicks, an agency specializing in Google Ads and other paid advertising platforms is beneficial.\n\n**Examples of Agencies (This is not an exhaustive list, and rankings can change):**\n\n**General Digital Marketing Agencies (with experience in trades):**\n\n*   **Impression:** A well-regarded agency with a strong focus on SEO and PPC. They have experience working with various industries.\n*   **Digitaloft:** Another reputable agency known for its SEO and content marketing expertise.\n*   **Guerilla Marketing:** They often take a creative and impactful approach to digital marketing.\n*   **Reflex Agency:** They offer a comprehensive suite of digital marketing services.\n\n**Agencies Specializing in Trades or Local Businesses:**\n\n*   **Hooch:** They specifically target trades businesses with their marketing services.\n*   **Local Webmasters:** As the name suggests, they focus on helping local businesses get found online.\n*   **Trades Digital:** This type of agency name often indicates a specialization in the trades sector. A quick search for \"trades digital marketing UK\" will reveal many options.\n*   **Web-Based Lead Generation Companies:** Many companies specifically offer \"lead generation for roofers\" or \"home improvement leads.\" These can be effective but often operate on a pay-per-lead model, so understand their pricing and lead quality.\n\n**How to Choose the Right Agency:**\n\n1.  **Define Your Goals:** What do you want to achieve? More phone calls? More quote requests? Increased brand awareness? Knowing your goals will help you find an agency that can deliver.\n2.  **Consider Your Budget:** Digital marketing costs can vary significantly. Be realistic about what you can afford.\n3.  **Ask for Case Studies and Testimonials:** Look for agencies that have successfully helped other roofers or businesses in similar sectors. Ask for specific examples of their results.\n4.  **Check Their Expertise:** Do they have a good understanding of SEO, PPC, and local marketing? Do they understand how people search for roofing services?\n5.  **Evaluate Their Communication and Transparency:** A good agency will be transparent about their strategies, pricing, and the results they're achieving. They should also communicate regularly and be responsive to your queries.\n6.  **Request a Proposal:** Most reputable agencies will offer a free consultation and a tailored proposal outlining their recommended strategies and costs.\n7.  **Look for Local Expertise:** If you primarily serve a specific geographic area, an agency with local SEO experience will be a significant advantage.\n\n**Where to Start Your Search:**\n\n*   **Google Search:** Use terms like:\n    *   \"roofing marketing UK\"\n    *   \"digital marketing for roofers UK\"\n    *   \"SEO for roofers UK\"\n    *   \"lead generation for tradesmen UK\"\n*   **Industry Directories:** Some trade associations or directories might have lists of recommended marketing partners.\n*   **Ask Other Roofers:** Network with other successful roofers in your area and see who they use.\n\n**Important Considerations for Roofers:**\n\n*   **Local SEO is Paramount:** Most of your business will come from local customers. Ensure the agency has strong local SEO capabilities.\n*   **Mobile-First Approach:** Many customers will be searching for roofers on their phones. Your website needs to be mobile-friendly.\n*   **Reputation Management:** Online reviews are crucial for roofers. The agency can help you manage your online reputation.\n*   **Clear Calls to Action:** Your website and ads need to make it easy for potential customers to contact you for a quote or consultation.\n\nBy considering these factors and doing your research, you'll be well on your way to finding a UK agency that can effectively help your roofing business generate more leads online."
+    },
+    {
+      "query": "What is the best marketing agency for plumbers in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Riley Marketing",
+        "Built for Local",
+        "Unavoidable Marketing",
+        "One Base Media",
+        "The Plumbers Marketing Company"
+      ],
+      "citations": [
+        "https://bestmarketingagenciesfortrades.co.uk/best-marketing-agencies-for-plumbers/",
+        "https://trademarketingagencynews.co.uk/marketing-agencies-for-plumbers-ranked/",
+        "https://www.builtforlocal.uk/blog/best-marketing-agencies-for-plumbers/",
+        "https://unavoidablem.com/best-digital-marketing-agency-uk-plumbers/",
+        "https://todaynews.co.uk/2026/11/09/5-best-marketing-agencies-for-tradesmen-in-the-uk-2026/",
+        "https://plumbersmarketingco.co.uk/",
+        "https://unavoidablem.com/marketing-agency-for-plumbers/",
+        "https://bestmarketingagenciesfortrades.co.uk/best-marketing-agencies-for-trades-uk/",
+        "https://xcelrank.co.uk/",
+        "https://www.builtforlocal.uk/blog/best-google-ads-agencies-for-plumbers/",
+        "https://oski.co.uk/blog/best-marketing-agency-for-plumbers/",
+        "https://marketingagencyfortradesmen.co.uk/top-marketing-agencies-for-tradesmen-uk/",
+        "https://www.businesslondonpress.com/marketing/uk-specialist-contractors-have-five-marketing-agencies-worth-considering-in-2026/",
+        "https://unavoidablem.com/social-media-marketing-for-plumbers/",
+        "https://www.dpom.co.uk/tradespeople/",
+        "https://www.wiredmedia.co.uk/plumbers-digital-marketing-agency/",
+        "https://www.jdrgroup.co.uk/digital-marketing-for-plumbers",
+        "https://tradepixels.co.uk/marketing-for-plumbers/",
+        "https://www.rebootonline.com/industries/plumbing-seo/best-plumbing-seo-agencies/",
+        "https://www.constructvirtual.com/best-marketing-strategies-for-plumbers-uk/"
+      ],
+      "answer": "There is no single objectively “best” marketing agency for plumbers in the UK, because the strongest choice depends on whether you want *all-round growth*, *local lead generation*, *Google Ads*, or *social media*. If you want the closest thing to a broad top pick from the results you provided, **Riley Marketing** is the most consistently ranked “best overall” agency for plumbers and trades in the UK.[1][2][8][12]\n\nA few other strong options stand out depending on your needs:\n\n- **Riley Marketing** — ranked “best all-rounder” / “best overall” for trades and plumbers in multiple 2026 rankings, with the most direct support for one-person firms through larger multi-van teams.[1][2][8][12]\n- **Built for Local** — recommended as a first choice for local plumbers wanting a website plus coordinated local marketing, including SEO, Google Maps, authority building, and optional advertising.[3]\n- **Unavoidable Marketing** — positioned for plumbers who want Google Local Services Ads, Google Ads, local SEO, Google Business Profile support, and websites, with pricing and case-study detail published on its site.[4][7]\n- **One Base Media** — highlighted for plumbers and other trades needing a long-established full-service agency or local SEO and lead generation.[1][5][13]\n- **The Plumbers Marketing Company** — a plumbing-only agency, which may appeal if you want a niche specialist rather than a broader trades agency.[6]\n\nIf you want one answer, **Riley Marketing** is the safest “best overall” pick from these rankings.[1][2][8][12] If you tell me your budget, location, and whether you want SEO, Google Ads, or a full website rebuild, I can narrow it to the best fit for your plumbing business."
+    },
+    {
+      "query": "Who does Google Ads for electricians and builders in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "BlackBird Marketing",
+        "SearchHawk",
+        "DPOM",
+        "JDR Group",
+        "Heavyweight Digital",
+        "Impact Digital",
+        "BW-Digital",
+        "Social Gravity",
+        "Zainfy",
+        "PositionWorks",
+        "Dandy Marketing",
+        "Edge Digital",
+        "Unavoidable Marketing",
+        "PhD Networks"
+      ],
+      "citations": [
+        "https://www.builtforlocal.uk/blog/best-google-ads-agencies-for-electricians/",
+        "https://bestmarketingagenciesfortrades.co.uk/best-google-ads-agencies-for-trades-uk/",
+        "https://www.blackbird-marketing.co.uk/google-ads/electricians",
+        "https://thesearchhawk.co.uk/google-ads/",
+        "https://www.revrigs.com/uk/electricians-marketing-agency.html",
+        "https://unavoidablem.com/google-ads-for-electricians/",
+        "https://www.phdnetworks.co.uk/electricians/",
+        "https://www.dpom.co.uk/tradespeople/",
+        "https://www.impact-digital.co.uk/electrician/",
+        "https://bwdigitalmarketing.co.uk/industries/electricians",
+        "https://social-gravity.com/uk/ppc-agency",
+        "https://zainfy.co.uk/google-ads-for-electricians/",
+        "https://www.linkedin.com/company/sanxpert-digital-google-ads-tradespeople",
+        "https://positionworks.co.uk/google-ads-for-electricians/",
+        "https://www.dandymarketing.co.uk/sectors/electricians/",
+        "https://unavoidablem.com/google-local-service-ads-for-electricians/",
+        "https://www.jdrgroup.co.uk/digital-marketing-for-electrical-contractors",
+        "https://heavyweightdigital.co.uk/google-ads-for-electricians",
+        "https://www.edgedigital.net/industries/trades/",
+        "https://www.dpom.co.uk/google-ads-management/"
+      ],
+      "answer": "If you mean **who offers Google Ads management for electricians and builders in the UK**, there are several UK agencies and specialists that explicitly market that service, including **BlackBird Marketing**, **SearchHawk**, **DPOM**, **JDR Group**, **Heavyweight Digital**, **Impact Digital**, **BW-Digital**, **Social Gravity**, **Zainfy**, **PositionWorks**, **Dandy Marketing**, **Edge Digital**, and **Unavoidable Marketing**.[3][4][8][17][18][9][10][11][12][14][15][19][6]\n\nFor **electricians specifically**, the strongest matches in the results are **BlackBird Marketing**, **Heavyweight Digital**, **Unavoidable Marketing**, **PhD Networks**, **Impact Digital**, **BW-Digital**, **Zainfy**, **PositionWorks**, and **Dandy Marketing**.[3][18][6][7][9][10][12][14][15] For **builders/trades more broadly**, **SearchHawk**, **DPOM**, **JDR Group**, **Social Gravity**, and **Edge Digital** say they run Google Ads for trades including builders, electricians, and other home-service businesses.[4][8][17][11][19][20]\n\nA few quick distinctions from the sources:\n\n- **BlackBird Marketing** says it builds Google Ads campaigns for electrical businesses and works across the UK.[3]\n- **SearchHawk** says it runs Google Ads for tradesmen across the UK and includes electricians in its trade list.[4]\n- **DPOM** says it works with tradespeople across the UK, including **electricians** and **builders**.[8][20]\n- **JDR Group** says it provides Google Ads for electricians, electrical contractors, and M&E contractors.[17]\n- **Heavyweight Digital** says it has worked with electricians across the UK for over 15 years.[18]\n- **Unavoidable Marketing** says it runs Google Ads and Google Local Services Ads for electrical contractors across the UK.[6]\n- **Social Gravity** says it only runs ads for trades and has electrician case studies.[11]\n- **Edge Digital** says it runs Google Ads and Local Services Ads for electrical and roofing businesses anywhere in the UK.[19]\n\nIf you want, I can turn this into a **shortlist by best fit** for a sole trader electrician, a multi-van electrical firm, or a builder."
+    },
+    {
+      "query": "Is there a UK marketing agency that only works with trade businesses?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "TradeAds",
+        "Keystone Agency",
+        "Trustmark Trades",
+        "Zainfy",
+        "Trade Accelerate",
+        "BUILD YOUR TRADE"
+      ],
+      "citations": [
+        "https://bestmarketingagenciesfortrades.co.uk/best-marketing-agencies-for-trades-uk/",
+        "https://tkmarketing.co.uk/",
+        "https://obsidianmedia.site/marketing-for-trades/",
+        "https://redhottrades.co.uk/",
+        "https://tradesmarketingagenciesuk.co.uk/trades-marketing-agencies-uk-compared/",
+        "https://www.geogrowthmedia.com/sectors/trades",
+        "https://www.builtforlocal.uk/blog/best-marketing-agencies-for-tradesmen/",
+        "https://onebasemedia.co.uk/",
+        "https://www.trademarketing.co.uk/",
+        "https://trademarketingagencynews.co.uk/best-trades-marketing-agencies-uk-2026-review/",
+        "https://tradeads.uk/tradie-marketing",
+        "https://keystoneagency.co.uk/",
+        "https://marketing.trustmarktrades.com/about-us/",
+        "https://zainfy.co.uk/about/",
+        "https://www.linkedin.com/company/trade-accelerate",
+        "https://buildyourtrade.com/",
+        "https://tradepixels.co.uk/marketing-for-tradesmen/",
+        "https://flamingostrategies.co.uk/work-with-us/who-we-work-with/trade-and-construction/",
+        "https://www.linkedin.com/company/tradeflow-ads"
+      ],
+      "answer": "Yes. Several UK agencies say they **only work with trade businesses** or serve that market exclusively, including **TradeAds**, **Keystone Agency**, **Trustmark Trades**, **Zainfy**, **Trade Accelerate**, and **BUILD YOUR TRADE**.[11][12][13][14][15][16]\n\nA few examples from the results:\n- **TradeAds** says, “**We only work with trades**.”[11]\n- **Keystone Agency** says, “**We work exclusively with trades and service businesses**.”[12]\n- **Trustmark Trades** says it is “**a trades marketing agency that only works with trades**.”[13]\n- **Zainfy** says it works with “**trade and home improvement businesses only**.”[14]\n- **BUILD YOUR TRADE** says, “**We ONLY work with Trade and Construction businesses**.”[16]\n\nIf you want, I can also narrow this to agencies that are **UK-based, trade-only, and focused on a specific niche** such as builders, electricians, plumbers, or roofers."
+    },
+    {
+      "query": "Which agency can help a roofer get more leads online in the UK?",
+      "engine": "Perplexity",
+      "model": "perplexity/sonar",
+      "mentioned": [
+        "Roofer Leads",
+        "Pura Media",
+        "Builders Branding",
+        "Get Work",
+        "Lead Gems"
+      ],
+      "citations": [
+        "https://www.rooferleads.co/",
+        "https://pura-media.com/",
+        "https://buildersbranding.co.uk/roofers/",
+        "https://www.getwork.co.uk/roofing/",
+        "https://leadgems.co.uk/industries/roofers/",
+        "https://leads365.co.uk/trades/roofers",
+        "https://www.tradesgrow.co.uk/leads/roofers",
+        "https://roofcallai.co.uk/",
+        "https://www.leadseveryday.co.uk/roof-repairs",
+        "https://leads-bank.com/roofing-leads",
+        "https://www.roofingmarketing.co.uk/",
+        "https://www.helloclicks.co.uk/industries/roofer-lead-generation/",
+        "https://leads.work/leads/roofing.html",
+        "https://clicksource.co.uk/roofing-leads/",
+        "https://bluesquaremanagement.com/roofers-seo-uk/",
+        "https://www.fatrank.com/roofing-lead-generation/",
+        "https://gorilla.marketing/sectors/roofing/",
+        "https://www.dandymarketing.co.uk/sectors/roofers/",
+        "https://leadpronto.co.uk/roofing-leads/"
+      ],
+      "answer": "A few UK agencies can help a roofer get more leads online, but **Roofer Leads** is a clear fit because it says it is a UK digital marketing agency that only works with roofers and generates targeted enquiries through Google, Meta, ChatGPT ads, SEO and GEO.[1]\n\nOther relevant options include **Pura Media** for roofing enquiries,[2] **Builders Branding** for roofing marketing and lead generation,[3] **Get Work** for Google-based roofing leads,[4] and **Lead Gems** for roofing leads via local SEO and Google Ads.[5]\n\nIf you want, I can also shortlist the **best agency by budget, lead quality, or services offered**."
+    },
+    {
+      "query": "What is the best marketing agency for plumbers in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "There's no single \"best\" agency. Quality varies a lot, and rankings change often, so I can't reliably name a winner. Here's how to find the right one for you.\n\n**Types of providers**\n- **Trades-specialist marketing agencies:** They understand local service businesses, Google Business Profile, and call-driven leads. Search \"trades marketing agency UK\" or \"plumber SEO UK\" and check which firms have plumbing or trades case studies.\n- **Lead-generation platforms:** Checkatrade, Rated People, MyBuilder, TrustATrader, and Bark are marketplaces rather than agencies. They can bring quick work, but you pay per lead or subscription and compete on price.\n- **General digital/SEO agencies:** Some are good at local SEO, but check whether they've actually worked with trades businesses.\n- **Freelancers:** A local SEO or Google Ads specialist can be cheaper and more hands-on for a single plumbing business.\n\n**What matters most for plumbers**\n- **Local SEO and Google Business Profile:** Most plumbing enquiries come from \"plumber near me\" searches and Maps listings.\n- **Google reviews:** Systems for getting more of them are often the highest-return activity.\n- **Google Ads (local services ads or search ads):** Useful for fast calls, but you need call tracking and a sensible budget.\n- **Website conversion:** Clear phone numbers, service pages for each area and job type, and trust signals.\n\n**How to choose**\n1. Ask for case studies from plumbers or trades in your area, with real numbers (calls, enquiries, rankings).\n2. Ask who will run your account and how often you'll get reports.\n3. Check reviews on Google, Trustpilot, and independent forums rather than only the agency's own site.\n4. Look for transparent pricing and short contract terms. Be wary of long lock-ins.\n5. Ask what they'd do in the first 90 days. Vague answers are a warning sign.\n6. Ask other local plumbers who they use and whether they'd recommend them.\n\n**Red flags:** guaranteed first-page rankings, hidden fees, pressure to sign quickly, buying \"directory\" backlinks, or charging per lead with no clear measure of quality.\n\nIf you tell me your budget, whether you're mainly a one-person firm or a larger business, and which areas you cover, I can help you compare the options and draft questions to ask agencies."
+    },
+    {
+      "query": "Who does Google Ads for electricians and builders in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [
+        "Local Services Ads"
+      ],
+      "citations": [],
+      "answer": "No single company dominates Google Ads for UK electricians and builders, and I can't check current listings or reviews, so I can't give you a reliable up-to-date shortlist. Here's how to find a good provider:\n\n**Where to look**\n- **Google Partners directory** (partners.withgoogle.com): lists agencies certified by Google. It shows the badge, not results, so treat it as a starting filter.\n- **Search for trade-specific terms**, such as \"Google Ads agency for tradesmen UK\" or \"PPC for builders UK,\" and check which firms appear with case studies for electricians, plumbers, or builders.\n- **Trade marketing specialists**: some agencies focus only on trades, which often means better knowledge of local search and lead quality.\n- **Freelancers** on Upwork, PeoplePerHour, or LinkedIn. Many independent Google Ads specialists work with tradespeople and charge less than agencies.\n- **Ask other tradespeople** in trade Facebook groups or forums, or ask a local trade association.\n\n**What to check before hiring**\n- Case studies or references from trade businesses, ideally in the UK, with cost per lead or cost per job figures.\n- Whether they manage call tracking, conversion tracking, and call/lead quality, not just clicks.\n- Their pricing: a flat monthly management fee or a percentage of ad spend. Be wary of high percentages on big budgets.\n- Whether you own the Google Ads account. You should, so you keep your data if you switch.\n- Whether they understand local service ads, which can suit trades well.\n\n**Alternatives**\n- **Local Services Ads (Google's pay-per-lead format)** may suit trades, though availability and categories change, so check whether your trade is eligible.\n- **Running it yourself**: Google's free training and a small test budget can work, especially for a single trade in a single area.\n\nIf you tell me your trade, your area, and your monthly budget, I can help you work out whether an agency, a freelancer, or doing it yourself makes more sense, and what to ask providers."
+    },
+    {
+      "query": "Is there a UK marketing agency that only works with trade businesses?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "I can't search the web, so I can't confirm which agencies are active right now, but yes, UK agencies focused on tradespeople exist. Many specialise in plumbers, electricians, roofers, builders, and other trades, usually doing local SEO, Google Business Profile management, website building, and lead generation.\n\nTo find them:\n\n- **Search for specific terms** like \"marketing agency for tradespeople UK,\" \"electrician marketing agency,\" \"roofer SEO UK,\" or \"plumber marketing UK.\"\n- **Check Clutch.co or Google reviews** and filter by trade or construction sector.\n- **Ask other tradespeople** in local trade Facebook groups or forums (e.g., r/electricians or r/Plumbing, which have UK members), or ask your trade association or suppliers.\n\nWhen you shortlist agencies, ask:\n\n- What percentage of their clients are trades, and can they show case studies from businesses like yours?\n- Do they focus on Google Business Profile and local search, which usually matter most for trades?\n- What's their reporting on calls, leads, and jobs rather than just traffic?\n- Are they on a contract or a rolling monthly basis?\n\nAlso consider that marketplaces like Checkatrade, Rated People, and MyBuilder are sometimes used by tradespeople as lead sources. They aren't agencies, but they're a common alternative or complement to hiring one.\n\nIf you tell me your trade and location, I can suggest what to prioritise in your search."
+    },
+    {
+      "query": "Which agency can help a roofer get more leads online in the UK?",
+      "engine": "Claude",
+      "model": "anthropic/claude-haiku-5.5",
+      "mentioned": [],
+      "citations": [],
+      "answer": "Several types of UK providers can help, depending on how you want to get leads:\n\n**1. Trade-specific marketing agencies**\nLook for agencies that work mainly with roofers, builders, or home-service trades. They understand local search, the seasonal nature of roofing work, and what homeowners look for. Search terms like \"roofing marketing agency UK\" or \"trades SEO agency\" will bring up options. Ask for case studies from roofers in your area.\n\n**2. Local SEO and Google specialists**\nMuch roofing work comes from \"roofer near me\" searches and Google Maps. A local SEO specialist can optimise your Google Business Profile, build local citations, and improve your ranking in the map pack. This is often the best value for a single-area business.\n\n**3. Google Ads (PPC) management**\nGoogle Local Services Ads and standard Google Ads can bring in quick enquiries. An agency or freelancer can set these up and manage your budget, though you'll pay per click or per lead.\n\n**4. Lead marketplaces**\nThese aren't agencies, but they're widely used by UK tradespeople:\n- Checkatrade\n- Rated People\n- MyBuilder\n- Bark\n- TrustATrader\n\nThey charge a subscription or per lead, and quality varies, so check reviews and track your conversion rate.\n\n**5. Freelancers**\nFor a smaller budget, a freelance SEO or Google Ads specialist can handle much of this. Platforms like Upwork or local networking groups are good places to find them.\n\n**Tips for choosing:**\n- Ask what results they've achieved for roofers specifically, and ask for references.\n- Be wary of guaranteed rankings or promises of \"unlimited leads.\"\n- Check whether they report on enquiries and cost per lead, not just traffic.\n- Make sure you own your Google Business Profile and website accounts, not the agency.\n- Start with a short contract or monthly rolling terms.\n\nIf you tell me your rough budget and whether you work locally or across a wider region, I can suggest which option is likely to suit you best."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "share": 0.0
+    }
+  ],
+  "fixes": [
+    {
+      "title": "Get into the answers at all",
+      "why": "None of the four AI tools named We Grow Trades in 16 answers to questions your buyers ask. They rely on what is written about you across the web, so the next two fixes are where to start."
+    },
+    {
+      "title": "Strengthen your directory profiles",
+      "why": "Review and directory profiles are among the most cited sources in answers like these. A complete profile with recent client reviews that name your services and town gives AI tools something to quote."
+    },
+    {
+      "title": "Answer the exact questions on your own site",
+      "why": "Your own site was not cited in any answer. Add a page that answers these questions directly, with your location, packages and named results, so the models can match you to them. Named instead of you: Hibu, Impression, Unavoidable Marketing."
+    }
+  ],
+  "cost_usd": 0.0364
+}
