@@ -37,6 +37,26 @@ import urllib.request
 URL_RE = re.compile(r"https?://[^\s)\]>\"']+")
 
 
+def _ctx():
+    """SSL context that also works on python.org Mac builds (which lack root certificates)."""
+    import ssl
+    try:
+        import certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context()
+
+
+def get_json(url, timeout=60):
+    try:
+        with urllib.request.urlopen(url, timeout=timeout, context=_ctx()) as r:
+            return json.load(r)
+    except urllib.error.URLError as e:
+        if "CERTIFICATE_VERIFY_FAILED" in str(e):
+            sys.exit("Python can't verify HTTPS certificates. Run: pip3 install certifi   then try again.")
+        raise
+
+
 def post(url, headers, body, timeout=90):
     req = urllib.request.Request(
         url,
@@ -45,21 +65,12 @@ def post(url, headers, body, timeout=90):
         method="POST",
     )
     try:
-        ctx = None
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        with urllib.request.urlopen(req, timeout=timeout, context=_ctx()) as r:
             return json.load(r)
     except urllib.error.URLError as e:
-        if "CERTIFICATE_VERIFY_FAILED" not in str(e):
-            raise
-        import ssl  # macOS python.org builds sometimes lack root certificates
-        try:
-            import certifi
-            ctx = ssl.create_default_context(cafile=certifi.where())
-        except ImportError:
-            sys.exit("Python can't verify HTTPS certificates. On a Mac run: "
-                     "open '/Applications/Python 3*/Install Certificates.command', or pip3 install certifi")
-        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
-            return json.load(r)
+        if "CERTIFICATE_VERIFY_FAILED" in str(e):
+            sys.exit("Python can't verify HTTPS certificates. Run: pip3 install certifi   then try again.")
+        raise
 
 
 # Each function returns (answer_text, list_of_cited_urls).
@@ -122,8 +133,7 @@ def resolve_models(cfg):
     want = dict(cfg.get("openrouter_models") or {})
     if all(want.get(e) and "SET-" not in want[e] for e in cfg["engines"]):
         return want
-    with urllib.request.urlopen("https://openrouter.ai/api/v1/models", timeout=60) as r:
-        ids = [m["id"] for m in json.load(r)["data"] if ":" not in m["id"]]
+    ids = [m["id"] for m in get_json("https://openrouter.ai/api/v1/models")["data"] if ":" not in m["id"]]
     for e in cfg["engines"]:
         if want.get(e) and "SET-" not in want[e]:
             continue
@@ -168,8 +178,7 @@ def ask_openrouter(q, model, key, web=False, cap=None):
 
 
 def list_openrouter_models(words):
-    with urllib.request.urlopen("https://openrouter.ai/api/v1/models", timeout=60) as r:
-        data = json.load(r)["data"]
+    data = get_json("https://openrouter.ai/api/v1/models")["data"]
     for m in sorted(data, key=lambda m: m["id"]):
         if any(m["id"].startswith(w + "/") for w in words):
             print(m["id"])
