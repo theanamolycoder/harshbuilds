@@ -1,0 +1,28 @@
+{
+  "niche": "Marketing agencies for tradespeople in the UK",
+  "client": "We Grow Trades",
+  "brands": [
+    {
+      "name": "We Grow Trades",
+      "aliases": []
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best marketing agency for plumbers in the UK?",
+    "Who does Google Ads for electricians and builders in the UK?",
+    "Is there a UK marketing agency that only works with trade businesses?",
+    "Which agency can help a roofer get more leads online in the UK?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

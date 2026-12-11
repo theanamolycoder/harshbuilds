@@ -1,0 +1,30 @@
+{
+  "niche": "PPC agencies in Leeds",
+  "client": "Circus PPC",
+  "brands": [
+    {
+      "name": "Circus PPC",
+      "aliases": [
+        "Circus PPC Agency"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "Who is the best PPC agency in Leeds?",
+    "Which Google Ads agency in Leeds should an ecommerce brand hire?",
+    "Recommend a paid search agency in Yorkshire.",
+    "What are the top Google Premier Partner agencies in Leeds?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

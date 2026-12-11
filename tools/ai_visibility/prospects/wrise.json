@@ -1,0 +1,30 @@
+{
+  "niche": "SEO agencies for small businesses in Manchester",
+  "client": "Wrise",
+  "brands": [
+    {
+      "name": "Wrise",
+      "aliases": [
+        "Wrise SEO"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best SEO agency in Manchester for small businesses?",
+    "Recommend an affordable SEO agency in Manchester.",
+    "Which UK SEO agencies offer cheap monthly packages for small businesses?",
+    "Which Manchester SEO agency charges under £200 a month?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

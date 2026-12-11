@@ -1,0 +1,30 @@
+{
+  "niche": "Marketing agencies for food and drink brands in the UK",
+  "client": "KW Marketing",
+  "brands": [
+    {
+      "name": "KW Marketing",
+      "aliases": [
+        "KW Marketing UK"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best marketing agency for food and drink brands in the UK?",
+    "Recommend a Klaviyo email marketing agency for a UK food ecommerce brand.",
+    "Which agency helps Devon food producers sell online?",
+    "Which UK agency can grow a Shopify food and drink brand?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

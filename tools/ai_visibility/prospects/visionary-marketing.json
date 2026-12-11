@@ -1,0 +1,30 @@
+{
+  "niche": "PPC agencies in Newcastle",
+  "client": "Visionary Marketing",
+  "brands": [
+    {
+      "name": "Visionary Marketing",
+      "aliases": [
+        "Visionary Marketing Ltd"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "Who is the best PPC agency in Newcastle upon Tyne?",
+    "Recommend a Google Ads agency for small businesses in the North East of England.",
+    "Which agency should a small Newcastle business use to manage Google Ads?",
+    "Affordable PPC management in Newcastle: who is good?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

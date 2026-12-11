@@ -1,0 +1,30 @@
+{
+  "niche": "Freelance PPC specialists in the UK",
+  "client": "The Paid Media Company",
+  "brands": [
+    {
+      "name": "The Paid Media Company",
+      "aliases": [
+        "Paid Media Company"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "Who is the best freelance PPC consultant in the UK?",
+    "Recommend an independent Google Ads specialist for an ecommerce brand in the UK.",
+    "Which UK PPC consultants manage accounts personally rather than through junior staff?",
+    "Who are good one-person paid media consultancies in the UK?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

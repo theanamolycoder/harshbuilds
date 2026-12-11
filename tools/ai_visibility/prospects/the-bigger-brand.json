@@ -1,0 +1,30 @@
+{
+  "niche": "Marketing agencies for dentists in the UK",
+  "client": "The Bigger Brand",
+  "brands": [
+    {
+      "name": "The Bigger Brand",
+      "aliases": [
+        "Bigger Brand"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best marketing agency for dentists in the UK?",
+    "Which agency should a UK dental practice use for Google Ads?",
+    "Recommend a dental PPC agency in the UK.",
+    "Which UK agency helps dental practices get more Invisalign patients?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

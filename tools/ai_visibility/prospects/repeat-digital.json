@@ -1,0 +1,28 @@
+{
+  "niche": "Google Ads agencies in the East Midlands",
+  "client": "Repeat Digital",
+  "brands": [
+    {
+      "name": "Repeat Digital",
+      "aliases": []
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "Who is the best Google Ads agency in Nottingham?",
+    "Recommend a PPC agency near Long Eaton or Derby.",
+    "Which SEO agency in the East Midlands is good for small businesses?",
+    "Which East Midlands agencies offer a free PPC audit?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

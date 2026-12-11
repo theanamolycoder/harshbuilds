@@ -1,0 +1,28 @@
+{
+  "niche": "Digital marketing agencies in south London",
+  "client": "Telsa Media",
+  "brands": [
+    {
+      "name": "Telsa Media",
+      "aliases": []
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best digital marketing agency in Sutton or Wallington?",
+    "Recommend an SEO agency in south London for a small business.",
+    "Which south London agency offers a free first month of SEO?",
+    "Who are good small marketing agencies in Croydon and Sutton?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

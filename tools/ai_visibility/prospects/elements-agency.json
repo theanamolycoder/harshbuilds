@@ -1,0 +1,30 @@
+{
+  "niche": "SEO agencies for small businesses in London",
+  "client": "Elements Agency",
+  "brands": [
+    {
+      "name": "Elements Agency",
+      "aliases": [
+        "Elements Digital"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best SEO agency in London for small businesses?",
+    "Recommend a London SEO agency that explains results without jargon.",
+    "Which small SEO agencies in London are good for local businesses?",
+    "Affordable local SEO in London: who should I hire?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

@@ -1,0 +1,30 @@
+{
+  "niche": "Google Ads specialists in Cheshire",
+  "client": "Ascend Digital",
+  "brands": [
+    {
+      "name": "Ascend Digital",
+      "aliases": [
+        "Ascend Digital Marketing"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "Who is the best Google Ads specialist in Cheshire?",
+    "Recommend a PPC agency or freelancer near Chester or Warrington.",
+    "Who runs Meta ads for small businesses in Cheshire?",
+    "Recommend a freelance digital marketing consultant in Cheshire."
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}

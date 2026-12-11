@@ -1,0 +1,30 @@
+{
+  "niche": "Digital marketing agencies in Leeds",
+  "client": "Trio Media",
+  "brands": [
+    {
+      "name": "Trio Media",
+      "aliases": [
+        "Trio Media Ltd"
+      ]
+    }
+  ],
+  "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude"
+  ],
+  "provider": "openrouter",
+  "openrouter_models": {},
+  "auto_brands": true,
+  "web_search": false,
+  "queries": [
+    "What is the best digital marketing agency in Leeds?",
+    "Recommend an SEO and PPC agency in Leeds for a small business.",
+    "Which Leeds agency is good at Meta and TikTok ads?",
+    "Who are the best small marketing agencies in Leeds?"
+  ],
+  "pause_seconds": 0.5,
+  "fixes": []
+}
